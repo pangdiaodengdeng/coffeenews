@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="咖啡情报日报：每天 08:00 自动更新，汇总搜索量最高的咖啡豆、新出现的咖啡豆豆种、咖啡豆期货价格、咖啡技术论文和咖啡行业新闻。">
+<title>咖啡情报日报 · 每天 08:00 更新</title>
+<style>
+  :root{
+    --bg:#f5efe6; --bg-2:#ece0d1; --paper:#fffbf5; --paper-2:#fbf2e6;
+    --ink:#2a1c12; --ink-2:#5b4939; --muted:#8a7664;
+    --line:#e3d4c1; --line-2:#d3c0aa;
+    --accent:#a65a22; --accent-2:#7c3f14; --accent-soft:#f3dfcb;
+    --up:#c23b22; --down:#1e7a46; --flat:#8a7664;
+    --shadow:0 12px 30px rgba(80,52,30,.08);
+    --radius:16px;
+    --glow:rgba(210,150,90,.22);
+  }
+  html[data-theme="dark"]{
+    --bg:#16120f; --bg-2:#241c16; --paper:#221a15; --paper-2:#2a211a;
+    --ink:#f2e8dc; --ink-2:#cbbba9; --muted:#9d8d7c;
+    --line:#3a2d23; --line-2:#4c3b2d;
+    --accent:#e09b5f; --accent-2:#f0b57e; --accent-soft:#3a2a1c;
+    --up:#ef6a51; --down:#57b485; --flat:#9d8d7c;
+    --shadow:0 12px 30px rgba(0,0,0,.35);
+    --glow:rgba(200,120,60,.16);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:88px}
+  body{
+    margin:0;background:radial-gradient(1100px 520px at 88% -8%,var(--glow),transparent 62%),var(--bg);
+    color:var(--ink);line-height:1.62;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent)}
+  .container{width:min(1120px,calc(100% - 40px));margin-inline:auto}
+  .serif{font-family:Georgia,"Songti SC","Noto Serif SC",serif}
+
+  /* top bar */
+  .topbar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 84%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .topbar-inner{display:flex;align-items:center;gap:18px;padding:11px 0;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink)}
+  .brand svg{width:30px;height:30px;color:var(--accent)}
+  .brand-name{font-weight:800;font-size:17px;letter-spacing:-.01em}
+  .brand-sub{font-size:10px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase;display:block;line-height:1}
+  .nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{font-size:13px;text-decoration:none;color:var(--ink-2);padding:6px 11px;border-radius:999px;white-space:nowrap}
+  .nav a:hover{background:var(--accent-soft);color:var(--accent-2)}
+  .theme-toggle{border:1px solid var(--line);background:var(--paper);color:var(--ink);width:34px;height:34px;border-radius:50%;font-size:15px;cursor:pointer;flex:none}
+  .theme-toggle:hover{border-color:var(--accent);color:var(--accent)}
+
+  /* hero */
+  .hero{padding:56px 0 10px}
+  .kicker{margin:0;font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--accent);text-transform:uppercase}
+  .hero h1{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:clamp(40px,6.4vw,76px);line-height:1.04;letter-spacing:-.025em;margin:10px 0 14px;font-weight:700}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero-lede{max-width:660px;margin:0 0 18px;font-size:18px;color:var(--ink-2)}
+  .hero-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;font-size:13px;color:var(--muted)}
+  .live-dot{width:8px;height:8px;border-radius:50%;background:var(--down);box-shadow:0 0 0 4px color-mix(in srgb,var(--down) 20%,transparent);display:inline-block;margin-right:6px}
+  .countdown{font-variant-numeric:tabular-nums;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:3px 11px}
+
+  /* sections */
+  .section{padding:46px 0 6px}
+  .sec-head{display:flex;align-items:flex-end;gap:14px;margin-bottom:18px;flex-wrap:wrap}
+  .sec-num{font-family:Georgia,serif;font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--accent);border-top:2px solid var(--accent);padding-top:5px;line-height:1}
+  .sec-head h2{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:clamp(24px,3.2vw,34px);letter-spacing:-.02em;margin:0;line-height:1.15}
+  .sec-sub{margin:4px 0 0;color:var(--muted);font-size:13px}
+  .sec-meta{margin-left:auto;font-size:12px;color:var(--muted);text-align:right}
+  .sec-meta a{text-decoration:none}
+
+  /* overview */
+  .overview-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+  .stat-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px 14px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+  .stat-card::after{content:"";position:absolute;right:-22px;top:-22px;width:74px;height:74px;border-radius:50%;background:var(--accent-soft);opacity:.55}
+  .stat-label{font-size:12px;color:var(--muted);position:relative;z-index:1}
+  .stat-line{display:flex;align-items:baseline;gap:5px;margin-top:5px;position:relative;z-index:1;flex-wrap:wrap}
+  .stat-value{font-family:Georgia,"Songti SC",serif;font-size:32px;font-weight:700;letter-spacing:-.02em;line-height:1.05}
+  .stat-unit{font-size:12px;color:var(--muted)}
+  .stat-delta{font-size:13px;font-weight:700;font-variant-numeric:tabular-nums;margin-top:2px;position:relative;z-index:1}
+  .stat-note{font-size:12px;color:var(--muted);margin-top:5px;position:relative;z-index:1}
+  .lead-note{font-size:14px;color:var(--ink-2);margin:14px 0 0;padding-left:12px;border-left:3px solid var(--accent)}
+  .up{color:var(--up)} .down{color:var(--down)} .flat{color:var(--flat)}
+
+  /* heat */
+  .heat-wrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,.9fr);gap:26px;align-items:start}
+  .heat-list{list-style:none;margin:0;padding:0}
+  .heat-item{display:grid;grid-template-columns:30px minmax(0,1fr) 76px 44px 60px;align-items:center;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line)}
+  .heat-rank{font-family:Georgia,serif;font-size:19px;color:var(--muted);font-weight:700}
+  .heat-item:nth-child(-n+3) .heat-rank{color:var(--accent)}
+  .heat-name{font-weight:650;font-size:16px}
+  .heat-name .en{font-weight:400;font-size:12px;color:var(--muted);margin-left:7px}
+  .heat-cat{font-size:10px;background:var(--accent-soft);color:var(--accent-2);border-radius:999px;padding:1px 7px;margin-left:7px;vertical-align:2px}
+  .heat-bar{height:6px;border-radius:99px;background:var(--bg-2);overflow:hidden;margin-top:5px}
+  .heat-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--accent),#d99a5b)}
+  .heat-note{font-size:12px;color:var(--muted);margin-top:2px}
+  .heat-spark{color:var(--accent)}
+  .heat-spark svg{display:block}
+  .heat-score{font-variant-numeric:tabular-nums;font-weight:700;font-size:19px;text-align:right}
+  .heat-delta{font-size:13px;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+  .heat-aside{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow)}
+  .heat-aside h3{margin:0 0 8px;font-size:15px}
+  .note-item{display:flex;gap:8px;font-size:13px;color:var(--ink-2);margin:8px 0;align-items:flex-start}
+  .note-tag{flex:none;font-size:10px;font-weight:700;background:var(--accent-soft);color:var(--accent-2);padding:1px 7px;border-radius:999px;margin-top:3px}
+  .method{font-size:12px;color:var(--muted);margin:10px 0 0;padding-top:10px;border-top:1px solid var(--line)}
+
+  /* varieties */
+  .card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .var-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .var-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .tag{font-size:11px;font-weight:700;letter-spacing:.02em;background:var(--accent-soft);color:var(--accent-2);border-radius:999px;padding:2px 9px}
+  .var-top time{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .var-card h3{margin:9px 0 0;font-size:20px;letter-spacing:-.01em;line-height:1.25}
+  .var-sub{margin:2px 0 8px;font-size:13px;color:var(--muted)}
+  .var-card ul{margin:0 0 10px;padding-left:18px;font-size:14px;color:var(--ink-2)}
+  .var-card li{margin:2px 0}
+  .var-foot{margin-top:auto;display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:8px}
+  .var-foot a{white-space:nowrap;text-decoration:none;font-weight:600}
+
+  /* futures */
+  .futures-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .quote-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:var(--shadow)}
+  .quote-head{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted)}
+  .q-sym{font-size:11px;border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+  .q-line{display:flex;align-items:baseline;gap:6px;margin-top:4px}
+  .q-price{font-family:Georgia,serif;font-size:50px;font-weight:700;letter-spacing:-.03em;line-height:1}
+  .q-unit{font-size:13px;color:var(--muted)}
+  .q-change{font-size:15px;font-weight:700;font-variant-numeric:tabular-nums}
+  .q-abs{font-weight:500;color:var(--muted);margin-left:4px}
+  .q-extra{font-size:12px;color:var(--muted);margin-top:2px}
+  .rangebar{position:relative;height:6px;border-radius:99px;background:linear-gradient(90deg,var(--down),#e0b25c,var(--up));margin:16px 5px 5px}
+  .rangebar .marker{position:absolute;top:-5px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:2px solid var(--ink);transform:translateX(-50%)}
+  .range-labels{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .q-note{font-size:12px;color:var(--muted);margin-top:8px}
+  .futures-sub{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:22px}
+  .subhead{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 8px;font-weight:700}
+  .curve-table{width:100%;border-collapse:collapse;font-size:13px}
+  .curve-table td,.curve-table th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}
+  .curve-table th{font-weight:600;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+  .curve-table .num{font-variant-numeric:tabular-nums;white-space:nowrap}
+  .signal-list{margin:0;padding-left:18px;font-size:14px;color:var(--ink-2)}
+  .signal-list li{margin:5px 0}
+
+  /* papers */
+  .paper-list{border-top:1px solid var(--line)}
+  .paper{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;padding:15px 0;border-bottom:1px solid var(--line)}
+  .paper .field{font-size:11px;font-weight:700;color:var(--accent-2);background:var(--accent-soft);border-radius:999px;padding:2px 8px;display:inline-block;line-height:1.5}
+  .paper .pdate{display:block;font-size:12px;color:var(--muted);margin-top:6px;font-variant-numeric:tabular-nums}
+  .paper h3{margin:0;font-size:19px;line-height:1.3;letter-spacing:-.01em}
+  .paper h3 a{text-decoration:none;color:var(--ink)}
+  .paper h3 a:hover{color:var(--accent)}
+  .paper .en{font-size:12px;color:var(--muted)}
+  .paper p{margin:4px 0 0;font-size:14px;color:var(--ink-2)}
+  .paper .journal{font-size:12px;color:var(--accent-2);font-weight:600}
+
+  /* news */
+  .news-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+  .filter-btn{border:1px solid var(--line);background:var(--paper);color:var(--ink-2);border-radius:999px;padding:5px 13px;font-size:13px;cursor:pointer}
+  .filter-btn:hover{border-color:var(--accent)}
+  .filter-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+  .news-list{display:flex;flex-direction:column}
+  .news-item{display:grid;grid-template-columns:70px minmax(0,1fr) auto;gap:14px;padding:11px 0;border-bottom:1px dashed var(--line);align-items:baseline}
+  .news-date{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .news-title{font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;display:block;line-height:1.4}
+  .news-title:hover{color:var(--accent)}
+  .news-sum{font-size:13px;color:var(--ink-2);margin:1px 0 0}
+  .news-src{font-size:11px;color:var(--muted);white-space:nowrap}
+  .news-cat{font-size:10px;background:var(--accent-soft);color:var(--accent-2);border-radius:999px;padding:1px 8px;margin-right:6px;vertical-align:1px}
+
+  /* footer */
+  .footer{margin-top:52px;border-top:1px solid var(--line);background:var(--paper-2);padding:26px 0 34px;font-size:12px;color:var(--muted)}
+  .footer strong{color:var(--ink)}
+  .footer p{margin:4px 0}
+  .footer .disclaimer{margin-top:10px}
+  .to-top{position:fixed;right:18px;bottom:18px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:50%;width:40px;height:40px;cursor:pointer;font-size:16px;box-shadow:var(--shadow)}
+
+  @media (max-width:900px){
+    .heat-wrap,.futures-sub{grid-template-columns:1fr}
+    .card-grid,.futures-grid{grid-template-columns:1fr}
+    .nav{order:3;width:100%;margin-left:0}
+  }
+  @media (max-width:620px){
+    .container{width:calc(100% - 28px)}
+    .hero{padding-top:38px}
+    .heat-item{grid-template-columns:22px minmax(0,1fr) 42px 52px;gap:8px}
+    .heat-spark{display:none}
+    .news-item{grid-template-columns:56px minmax(0,1fr)}
+    .news-src{grid-column:2}
+    .paper{grid-template-columns:1fr;gap:4px}
+    .stat-value{font-size:28px}
+    .q-price{font-size:40px}
+  }
+  @media print{ .topbar,.theme-toggle,.to-top,.news-filters{display:none} body{background:#fff} .section{padding-top:20px} }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="brand" href="#top" aria-label="咖啡情报日报 首页">
+      <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><ellipse cx="16" cy="16" rx="10" ry="14" transform="rotate(32 16 16)" stroke="currentColor" stroke-width="2.4" /><path d="M11 24C14 19 18 13 21 8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" /></svg>
+      <span><span class="brand-name">咖啡情报日报</span><span class="brand-sub">Coffee Daily Brief</span></span>
+    </a>
+    <nav class="nav" aria-label="栏目导航">
+      <a href="#heat">搜索热度</a>
+      <a href="#varieties">新豆种</a>
+      <a href="#futures">期货价格</a>
+      <a href="#papers">技术论文</a>
+      <a href="#news">行业新闻</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换深浅色主题">☾</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero container">
+    <p class="kicker" id="kicker">2026 年 12 月 15 日 · 星期二 · 第 1 期</p>
+    <h1>今早的咖啡，<br><em>一杯读懂</em>。</h1>
+    <p class="hero-lede">搜索量最高的咖啡豆、新出现的豆种、期货行情、前沿论文与行业新闻——每天 08:00 自动更新，一页读完。</p>
+    <div class="hero-meta">
+      <span><span class="live-dot"></span>数据快照 <span id="snapTime">2026-12-15 08:00</span>（北京时间）</span>
+      <span class="countdown" id="countdown">距下次更新 —</span>
+      <span>共 <span id="newsCount">0</span> 条新闻 · <span id="paperCount">0</span> 篇论文</span>
+    </div>
+  </section>
+
+  <div class="container">
+    <section class="section" aria-label="今日速览">
+      <div class="overview-grid" id="overviewGrid"></div>
+      <p class="lead-note" id="leadNote"></p>
+    </section>
+
+    <section class="section" id="heat">
+      <div class="sec-head">
+        <span class="sec-num">01</span>
+        <div><h2>搜索量最高的咖啡豆</h2><p class="sec-sub">综合热度指数 0–100 · 近 7 日走势 · 周环比</p></div>
+        <div class="sec-meta">数据日期 2026-12-15<br>Google Trends / Wikimedia Pageviews</div>
+      </div>
+      <div class="heat-wrap">
+        <ol class="heat-list" id="heatList"></ol>
+        <aside class="heat-aside" id="heatAside"></aside>
+      </div>
+    </section>
+
+    <section class="section" id="varieties">
+      <div class="sec-head">
+        <span class="sec-num">02</span>
+        <div><h2>新出现的咖啡豆豆种</h2><p class="sec-sub">新品种发布 · 育种进展 · 品种试验</p></div>
+        <div class="sec-meta">近 60 天 · 共 <span id="varCount">0</span> 条</div>
+      </div>
+      <div class="card-grid" id="varietyGrid"></div>
+    </section>
+
+    <section class="section" id="futures">
+      <div class="sec-head">
+        <span class="sec-num">03</span>
+        <div><h2>咖啡豆期货价格</h2><p class="sec-sub">ICE 阿拉比卡（KC）· 罗布斯塔（RM）· 关键市场信号</p></div>
+        <div class="sec-meta">行情时间 2026-12-15 · 来源 TradingEconomics / ICE</div>
+      </div>
+      <div class="futures-grid" id="futuresGrid"></div>
+      <div class="futures-sub">
+        <div>
+          <p class="subhead">合约曲线</p>
+          <table class="curve-table" id="curveTable"></table>
+        </div>
+        <div>
+          <p class="subhead">市场信号</p>
+          <ul class="signal-list" id="signalList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="papers">
+      <div class="sec-head">
+        <span class="sec-num">04</span>
+        <div><h2>咖啡技术论文</h2><p class="sec-sub">最新咖啡科学研究 · 农艺 · 品质 · 健康</p></div>
+        <div class="sec-meta">共 <span id="paperCount2">0</span> 篇 · 按时间倒序</div>
+      </div>
+      <div class="paper-list" id="paperList"></div>
+    </section>
+
+    <section class="section" id="news">
+      <div class="sec-head">
+        <span class="sec-num">05</span>
+        <div><h2>咖啡行业新闻</h2><p class="sec-sub">Daily Coffee News · Fresh Cup · Perfect Daily Grind 等</p></div>
+        <div class="sec-meta">近 3 周 · 按日期倒序</div>
+      </div>
+      <div class="news-filters" id="newsFilters" role="group" aria-label="新闻分类筛选"></div>
+      <div class="news-list" id="newsList"></div>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p><strong>咖啡情报日报 · Coffee Daily Brief</strong> — 每天 08:00（北京时间）自动更新。本页为离线单文件版，直接双击即可打开。</p>
+    <p>数据来源：<span id="sourceLine">TradingEconomics · ICE · Barchart · MarketWatch · Daily Coffee News · Fresh Cup · Perfect Daily Grind · World Coffee Research · Scientific Reports · Nature · Google Trends 公开报道</span></p>
+    <p class="disclaimer" id="disclaimer">仅为公开信息汇总，不构成投资建议。</p>
+  </div>
+</footer>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script id="coffee-data" type="application/json">{"generated_at":"2026-12-15T08:00:00+08:00","snapshot_date":"2026-12-15","edition":"第 1 期","next_update":"2026-12-16T08:00:00+08:00","lead":"阿拉比卡在 272 美分/磅附近的五个月低位企稳；气候研究警告咖啡品质溢价承压；新品种与育种管线活跃；消费端 flat white 搜索热度大涨。","overview":[{"label":"阿拉比卡 · ICE Coffee C 主力","value":"272.65","unit":"美分/磅","delta":"+0.72%","dir":"up","note":"12-15 · 月 -1.0% / 年 -22.7%"},{"label":"罗布斯塔 · ICE 主力","value":"2,617","unit":"美元/吨","delta":"+0.38%","dir":"up","note":"12-15 · 结算 2,607"},{"label":"搜索热度第一","value":"瑰夏","unit":"Geisha · 指数 100","delta":"+14%","dir":"up","note":"周环比"},{"label":"本期收录","value":"6 个","unit":"品种动态 · 8 篇论文 · 16 条新闻","delta":"","dir":"flat","note":"每天 08:00 更新"}],"search_heat":{"as_of":"2026-12-15","method":"综合指数 0–100：以 Google Trends 关键词相对热度为主、维基百科近 7 日浏览量为校准，最高者记为 100。首次快照为编辑整理，自动更新脚本将按同一口径重算。","items":[{"rank":1,"name":"瑰夏","en":"Geisha","score":100,"wow":14,"category":"品种","note":"巴拿马 / 埃塞俄比亚；竞拍与精品咖啡的常青话题","trend":[62,66,70,74,83,91,100]},{"rank":2,"name":"耶加雪菲","en":"Yirgacheffe","score":86,"wow":7,"category":"产区","note":"埃塞俄比亚标志性产区，柑橘花香调","trend":[72,74,76,77,79,81,86]},{"rank":3,"name":"粉红波旁","en":"Pink Bourbon","score":72,"wow":21,"category":"品种","note":"哥伦比亚人气品种，甜感与花香突出","trend":[48,51,55,60,63,67,72]},{"rank":4,"name":"西德拉","en":"Sidra","score":61,"wow":26,"category":"品种","note":"比赛新宠，2026 年关注度快速蹿升","trend":[35,40,45,48,53,57,61]},{"rank":5,"name":"蓝山","en":"Blue Mountain","score":55,"wow":-2,"category":"产区","note":"牙买加经典名品，礼品需求稳定","trend":[56,57,56,55,54,55,55]},{"rank":6,"name":"曼特宁","en":"Mandheling","score":48,"wow":3,"category":"产区","note":"印尼苏门答腊，醇厚草本调","trend":[44,45,46,47,47,48,48]},{"rank":7,"name":"科纳","en":"Kona","score":41,"wow":5,"category":"产区","note":"夏威夷单一产区，旅游与礼品场景","trend":[37,38,39,39,40,40,41]},{"rank":8,"name":"猫屎咖啡","en":"Kopi Luwak","score":36,"wow":-9,"category":"商品","note":"猎奇搜索仍多，热度持续回落","trend":[43,42,41,40,38,37,36]},{"rank":9,"name":"卡杜拉","en":"Caturra","score":30,"wow":1,"category":"品种","note":"中美洲最常见的传统种植品种","trend":[29,29,30,30,30,30,30]},{"rank":10,"name":"铁皮卡","en":"Typica","score":26,"wow":0,"category":"品种","note":"古老原生种，科普与育种话题","trend":[26,26,26,26,26,26,26]}],"notes":[{"tag":"Google Trends","text":"2026 年意大利咖啡相关搜索量创历史新高，8 月达峰值（Comunicaffe，10-01）"},{"tag":"增速榜","text":"flat white 做法 +140% · café au lait +100% · filter coffee +90% · 燕麦奶 +60%"},{"tag":"口径","text":"指数为相对值，不代表绝对搜索量；每周一重算，最高者 = 100"}]},"varieties":[{"type":"新品种","date":"2026-10-05","title":"MGS Epamig Amarelão","subtitle":"巴西 EPAMIG 发布的新阿拉比卡品种","bullets":["高产、早熟、黄果","抗咖啡叶锈病与根结线虫（M. exigua）","杯测品质佳；四十年育种成果，11 月 SIC 展会正式亮相"],"source":"Crop Breeding and Applied Biotechnology 26(4) · 2026","link":"https://periodicos.ufv.br/CBAB/article/view/25079"},{"type":"研究","date":"2026-11-06","title":"IMLVT 十年全球品种试验结论","subtitle":"32 个品种 × 30 个试点 × 17 个国家（Scientific Reports）","bullets":["产量前四：EC16（Mundo Maya）、H1 Centroamericano、Parainema、Ruiru 11","最新一代 IPR107、Catigua MG2、Parainema 产量与抗锈表现最好","IPR103、Colombia 5、S4808 跨气候最稳定"],"source":"World Coffee Research · Scientific Reports","link":"https://worldcoffeeresearch.org/news/ten-years-17-countries-32-varieties-what-the-worlds-largest-coffee-variety-trial-has-taught-us-about-climate-resilience"},{"type":"田间进展","date":"2026-11","title":"卢旺达 5 个气候韧性品种进入正式区试","subtitle":"部分品种产量达到老品种的两倍以上","bullets":["IMLVT 数据支撑；面向气候变化的本地化选育"],"source":"World Coffee Research","link":"https://worldcoffeeresearch.org/news"},{"type":"育种网络","date":"2026-11","title":"Innovea 育种网络首批材料 2027-01 发运","subtitle":"向加纳、印度等 6 个伙伴国发送克隆苗与组培苗","bullets":["全球阿拉比卡下一代气候韧性品种的育种网络"],"source":"World Coffee Research","link":"https://worldcoffeeresearch.org/programs/next-generation-f1-hybrid-varieties"},{"type":"研究","date":"2026","title":"混种 6 个罗布斯塔品种可增产 86%","subtitle":"Nestlé 科研团队：混种同时提升杯测品质","bullets":["罗布斯塔品种多样性带来的产量与品质红利"],"source":"Nestlé","link":"https://www.nestle.com/media/news/robusta-coffee-varieties-yields-increase"},{"type":"技术","date":"2026-11-16","title":"WCR 推出更快、更便宜的阿拉比卡育种筛选工具","subtitle":"用分子标记加速优良单株选择","bullets":["降低育种门槛，让更多产区参与品种改良"],"source":"World Coffee Research","link":"https://worldcoffeeresearch.org/news"}],"futures":{"as_of":"2026-12-15","headline":"阿拉比卡徘徊五个月低位，罗布斯塔小幅走高","quotes":[{"id":"arabica","name":"阿拉比卡 · ICE 咖啡 C 主力","short":"Arabica C","price":272.65,"unit":"美分/磅","change":"+0.72%","change_abs":"+1.95","dir":"up","month":"-1.0%","year":"-22.7%","range52":[242.7,397.5],"range_label":"242.70 – 397.50","note":"前收 270.70 · 历史最高 440.85（2025-02）"},{"id":"robusta","name":"罗布斯塔 · ICE 主力","short":"Robusta","price":2617,"unit":"美元/吨","change":"+0.38%","change_abs":"+10","dir":"up","month":"","year":"","range52":null,"range_label":"","note":"结算 2,607 · RMH27 2,651（12-14）"}],"curve":[{"contract":"KCZ26","name":"阿拉比卡 2026 年 12 月合约","price":"279.45 美分/磅","time":"12-14 17:23 ET"},{"contract":"RMH27","name":"罗布斯塔 2027 年 3 月合约","price":"2,651 美元/吨","time":"12-14 17:03 ET"}],"signals":["ICE 认证阿拉比卡库存 381,903 袋（12-9），五个半月新高，较 11-16 的 27 年低点翻倍以上","巴西 2026/27 季咖啡销售进度 62%（去年同期 69%，五年均 73%）","11 月咖啡价格环比 -6.6%，连续第 4 个月下跌","巴西主产区降雨改善，2027 年增产预期升温；‘超级厄尔尼诺’或影响 2027 上半年","TradingEconomics 预测：Q4 271.12；12 个月 237.52 美分/磅"]},"papers":[{"field":"农艺 · 气候","date":"2026-12-14","journal":"Frontiers in Plant Science","title":"气候变化或侵蚀咖啡品质与价格溢价","title_en":"Climate change may erode coffee quality and price premiums","summary":"危地马拉安提瓜 17 个农场、+2°C / +4°C 两种情景 × 30 年模型：平均杯测分下降；+4°C 情景下均价约 -15.6%。","link":"https://dailycoffeenews.com/2026/12/14/study-climate-change-may-erode-coffee-quality-and-price-premiums/"},{"field":"农艺 · 品种","date":"2026-11-06","journal":"Scientific Reports","title":"全球最大咖啡品种试验的十年结论","title_en":"Ten years, 17 countries, 32 varieties","summary":"32 个品种 × 30 个试点 × 17 国：昼夜温差等温度格局决定品种表现；暖湿站点锈病更重；改良品种产量与抗锈双优。","link":"https://worldcoffeeresearch.org/news/ten-years-17-countries-32-varieties-what-the-worlds-largest-coffee-variety-trial-has-taught-us-about-climate-resilience"},{"field":"健康 · 肠道","date":"2026-04-21","journal":"Nature Communications","title":"习惯性咖啡摄入塑造肠道微生物组","title_en":"Habitual coffee intake shapes the gut microbiome","summary":"咖啡摄入与肠道微生物组结构及宿主代谢差异相关（Boscaini 等）。","link":"https://www.nature.com/articles/s41467-026-71264-8"},{"field":"健康 · 心血管","date":"2025-01","journal":"European Heart Journal","title":"咖啡饮用时间与死亡率","title_en":"Coffee drinking timing and mortality in US adults","summary":"早晨喝咖啡与更低的全因/心血管死亡风险相关（Wang 等，46(8):749）。","link":"https://academic.oup.com/eurheartj/article/46/8/749/7928425"},{"field":"健康 · 心血管","date":"2026-12-09","journal":"Daily Coffee News","title":"1–2 杯咖啡与更低的血栓复发相关","title_en":"1–2 Cups of Coffee Linked to Lower Blood Clot Recurrence","summary":"新研究：每天 1–2 杯咖啡与静脉血栓栓塞症复发风险降低相关。","link":"https://dailycoffeenews.com/2026/12/09/1-2-cups-of-coffee-linked-to-lower-blood-clot-recurrence/"},{"field":"技术 · 感官","date":"2026-12-08","journal":"Daily Coffee News","title":"印尼实验性电子鼻可分辨阿拉比卡品质差异","title_en":"Experimental E-Nose in Indonesia Sniffs Out Arabica Quality Differences","summary":"用电子鼻快速鉴别阿拉比卡杯测品质差异的探索。","link":"https://dailycoffeenews.com/2026/12/08/experimental-e-nose-in-indonesia-sniffs-out-arabica-quality-differences/"},{"field":"技术 · 发酵","date":"2026-12-04","journal":"Daily Coffee News","title":"咖啡果酵母或可用于益生菌","title_en":"Researchers Explore Coffee Cherry Yeasts for Probiotic Applications","summary":"咖啡果上的酵母被研究用于益生菌与发酵。","link":"https://dailycoffeenews.com/2026/12/04/researchers-explore-coffee-cherry-yeasts-for-probiotic-applications/"},{"field":"健康 · 综述","date":"2026-11-30","journal":"Daily Coffee News","title":"咖啡能保肌？综述：线索有，证据尚不足","title_en":"Can Coffee Help Preserve Muscle? New Review Finds Clues, Not Proof","summary":"关于咖啡与肌肉保留的新综述，证据仍有限。","link":"https://dailycoffeenews.com/2026/11/30/can-coffee-help-preserve-muscle-new-review-finds-clues-not-proof/"}],"news":[{"date":"2026-12-15","source":"Daily Coffee News","category":"行业","title":"Four Perspectives on Italy’s Evolving Coffee Culture","summary":"意大利精品咖啡文化的四个视角","link":"https://dailycoffeenews.com/2026/12/15/four-perspectives-on-italys-evolving-coffee-culture/"},{"date":"2026-12-14","source":"Fresh Cup","category":"行业","title":"Coffee News Club: December 14th","summary":"Caffree 冲煮后脱因；Peace Coffee、Blue Bottle 劳资争议；新研究：咖啡或降低血栓复发风险","link":"https://freshcup.com/coffee-news-club-december-14th/"},{"date":"2026-12-14","source":"Daily Coffee News","category":"研究","title":"Study: Climate Change May Erode Coffee Quality and Price Premiums","summary":"气候变化或侵蚀咖啡品质与价格溢价","link":"https://dailycoffeenews.com/2026/12/14/study-climate-change-may-erode-coffee-quality-and-price-premiums/"},{"date":"2026-12-11","source":"Perfect Daily Grind","category":"行业","title":"Coffee News Recap: PRF Mexico announces first speakers","summary":"PRF 墨西哥首次落地：预计 45 国 4,500+ 咖啡从业者","link":"https://perfectdailygrind.com/2026/12/coffee-news-recap-11-december-2026/"},{"date":"2026-12-09","source":"Daily Coffee News","category":"企业","title":"Post-Brew Decaffeination Startup Caffree Lands $6 Million","summary":"冲煮后脱因初创公司 Caffree 获 600 万美元融资","link":"https://dailycoffeenews.com/2026/12/09/post-brew-decaffeination-startup-caffree-lands-6-million/"},{"date":"2026-12-09","source":"Daily Coffee News","category":"研究","title":"1–2 Cups of Coffee Linked to Lower Blood Clot Recurrence","summary":"每天 1–2 杯咖啡与更低血栓复发风险相关","link":"https://dailycoffeenews.com/2026/12/09/1-2-cups-of-coffee-linked-to-lower-blood-clot-recurrence/"},{"date":"2026-12-08","source":"Daily Coffee News","category":"研究","title":"Experimental E-Nose in Indonesia Sniffs Out Arabica Quality Differences","summary":"印尼实验性电子鼻分辨阿拉比卡品质差异","link":"https://dailycoffeenews.com/2026/12/08/experimental-e-nose-in-indonesia-sniffs-out-arabica-quality-differences/"},{"date":"2026-12-07","source":"Fresh Cup","category":"行业","title":"Nestlé Raises Coffee Payments to MX$53 per Kilo in Mexico","summary":"雀巢把墨西哥罗布斯塔收购价提至 53 比索/公斤（+23%）","link":"https://freshcup.com/coffee-news-club-december-7/"},{"date":"2026-12-07","source":"Daily Coffee News","category":"研究","title":"Ecuador Study Finds Genetic Discrepancies in Premium Seed Lots","summary":"厄瓜多尔研究：高端种子批次存在遗传差异","link":"https://dailycoffeenews.com/2026/12/07/ecuador-study-finds-genetic-discrepancies-in-premium-seed-lots/"},{"date":"2026-12-04","source":"Daily Coffee News","category":"研究","title":"Researchers Explore Coffee Cherry Yeasts for Probiotic Applications","summary":"咖啡果酵母的益生菌应用探索","link":"https://dailycoffeenews.com/2026/12/04/researchers-explore-coffee-cherry-yeasts-for-probiotic-applications/"},{"date":"2026-11-30","source":"Daily Coffee News","category":"市场","title":"Coffee Production in India Down Nearly 7% as Arabica Declines","summary":"印度咖啡产量下降近 7%，阿拉比卡减产为主","link":"https://dailycoffeenews.com/2026/11/30/coffee-production-in-india-down-nearly-7-as-arabica-declines/"},{"date":"2026-11-25","source":"Daily Coffee News","category":"市场","title":"Indonesia Coffee Production Down 8.2% Due to Weather","summary":"印尼咖啡产量因天气下降 8.2%","link":"https://dailycoffeenews.com/2026/11/25/indonesia-coffee-production-down-8-2-due-to-weather/"},{"date":"2026-11-24","source":"Daily Coffee News","category":"市场","title":"USDA Cuts Colombia Coffee Export Forecast by 760,000 Bags","summary":"USDA 下调哥伦比亚咖啡出口预测 76 万袋","link":"https://dailycoffeenews.com/2026/11/24/usda-cuts-colombia-coffee-export-forecast-by-760000-bags/"},{"date":"2026-12","source":"Anadolu Agency","category":"市场","title":"Coffee prices fall for 4th straight month on supply, growth concerns","summary":"11 月咖啡价格跌 6.6%，连续第四个月下跌","link":"https://www.aa.com.tr/en/economy/coffee-prices-fall-for-4th-straight-month-on-supply-growth-concerns/4146380"},{"date":"2026-12-15","source":"TradingEconomics","category":"市场","title":"Arabica Coffee Futures Remain Rangebound","summary":"阿拉比卡期货在 2.70 美元/磅附近区间震荡","link":"https://tradingeconomics.com/commodity/coffee"},{"date":"2026-12","source":"Bloomberg","category":"市场","title":"Robusta Coffee Futures Rise as Roasters Buy Dip, Farmers Limit Sales","summary":"罗布斯塔期货走高：烘焙商逢低买入，农户惜售","link":"https://www.bloomberg.com/"}],"sources":["TradingEconomics · ICE · Barchart · MarketWatch · FT","Daily Coffee News · Fresh Cup · Perfect Daily Grind · Comunicaffe","World Coffee Research · Scientific Reports · Frontiers in Plant Science · Nature Communications · European Heart Journal","Google Trends 公开报道 · Wikimedia Pageviews · Crossref"],"disclaimer":"仅为公开信息汇总，不构成投资建议。数据快照 2026-12-15 08:00（北京时间）。"}</script>
+<script>
+(function () {
+  'use strict';
+
+  var DATA = JSON.parse(document.getElementById('coffee-data').textContent);
+
+  function $(id) { return document.getElementById(id); }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+    });
+  }
+  function fmtNum(n) { return Number(n).toLocaleString('en-US'); }
+  function deltaClass(v) { return v > 0 ? 'up' : (v < 0 ? 'down' : 'flat'); }
+  function signedPct(v) { return v > 0 ? '+' + v + '%' : (v < 0 ? v + '%' : '—'); }
+
+  function spark(vals) {
+    var w = 72, h = 24, pad = 2;
+    var max = Math.max.apply(null, vals), min = Math.min.apply(null, vals);
+    var span = (max - min) || 1;
+    var pts = vals.map(function (v, i) {
+      var x = pad + (w - 2 * pad) * i / (vals.length - 1);
+      var y = h - pad - (h - 2 * pad) * (v - min) / span;
+      return x.toFixed(1) + ',' + y.toFixed(1);
+    }).join(' ');
+    return '<svg width="' + w + '" height="' + h + '" viewBox="0 0 ' + w + ' ' + h + '" aria-hidden="true">' +
+      '<polyline points="' + pts + '" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  }
+
+  function renderOverview() {
+    $('overviewGrid').innerHTML = DATA.overview.map(function (o) {
+      var dc = o.delta && o.delta.charAt(0) === '+' ? 'up' : (o.delta && o.delta.charAt(0) === '-' ? 'down' : 'flat');
+      var arrow = dc === 'up' ? '▲ ' : (dc === 'down' ? '▼ ' : '');
+      return '<article class="stat-card">' +
+        '<div class="stat-label">' + esc(o.label) + '</div>' +
+        '<div class="stat-line"><span class="stat-value">' + esc(o.value) + '</span><span class="stat-unit">' + esc(o.unit) + '</span></div>' +
+        (o.delta ? '<div class="stat-delta ' + dc + '">' + arrow + esc(o.delta) + '</div>' : '') +
+        '<div class="stat-note">' + esc(o.note) + '</div>' +
+        '</article>';
+    }).join('');
+    $('leadNote').textContent = DATA.lead || '';
+  }
+
+  function renderHeat() {
+    $('heatList').innerHTML = DATA.search_heat.items.map(function (it) {
+      var dc = deltaClass(it.wow);
+      return '<li class="heat-item">' +
+        '<span class="heat-rank">' + it.rank + '</span>' +
+        '<div class="heat-main">' +
+          '<div class="heat-name">' + esc(it.name) + '<span class="en">' + esc(it.en) + '</span><span class="heat-cat">' + esc(it.category) + '</span></div>' +
+          '<div class="heat-bar" role="img" aria-label="热度指数 ' + it.score + ' / 100"><i style="width:' + it.score + '%"></i></div>' +
+          '<div class="heat-note">' + esc(it.note) + '</div>' +
+        '</div>' +
+        '<span class="heat-spark">' + spark(it.trend || []) + '</span>' +
+        '<span class="heat-score">' + it.score + '</span>' +
+        '<span class="heat-delta ' + dc + '">' + signedPct(it.wow) + '</span>' +
+        '</li>';
+    }).join('');
+
+    $('heatAside').innerHTML = '<h3>热度速读</h3>' +
+      (DATA.search_heat.notes || []).map(function (n) {
+        return '<div class="note-item"><span class="note-tag">' + esc(n.tag) + '</span><span>' + esc(n.text) + '</span></div>';
+      }).join('') +
+      '<p class="method">' + esc(DATA.search_heat.method) + '</p>';
+  }
+
+  function renderVarieties() {
+    $('varietyGrid').innerHTML = DATA.varieties.map(function (v) {
+      return '<article class="var-card">' +
+        '<div class="var-top"><span class="tag">' + esc(v.type) + '</span><time>' + esc(v.date) + '</time></div>' +
+        '<h3>' + esc(v.title) + '</h3>' +
+        '<p class="var-sub">' + esc(v.subtitle) + '</p>' +
+        '<ul>' + (v.bullets || []).map(function (b) { return '<li>' + esc(b) + '</li>'; }).join('') + '</ul>' +
+        '<div class="var-foot"><span>' + esc(v.source) + '</span><a href="' + esc(v.link) + '" target="_blank" rel="noopener">原文 ↗</a></div>' +
+        '</article>';
+    }).join('');
+    $('varCount').textContent = DATA.varieties.length;
+  }
+
+  function renderFutures() {
+    $('futuresGrid').innerHTML = DATA.futures.quotes.map(function (q) {
+      var rangeHtml = '';
+      if (q.range52) {
+        var p = ((q.price - q.range52[0]) / (q.range52[1] - q.range52[0]) * 100).toFixed(1);
+        rangeHtml = '<div class="rangebar" aria-hidden="true"><span class="marker" style="left:' + p + '%"></span></div>' +
+          '<div class="range-labels"><span>' + fmtNum(q.range52[0]) + '</span><span>52 周区间</span><span>' + fmtNum(q.range52[1]) + '</span></div>';
+      }
+      return '<article class="quote-card">' +
+        '<div class="quote-head"><span class="q-name">' + esc(q.name) + '</span><span class="q-sym">' + esc(q.short) + '</span></div>' +
+        '<div class="q-line"><span class="q-price">' + fmtNum(q.price) + '</span><span class="q-unit">' + esc(q.unit) + '</span></div>' +
+        '<div class="q-change ' + (q.dir === 'up' ? 'up' : 'down') + '">' + (q.dir === 'up' ? '▲' : '▼') + ' ' + esc(q.change) + '<span class="q-abs">' + esc(q.change_abs) + '</span></div>' +
+        (q.month ? '<div class="q-extra">月 ' + esc(q.month) + ' · 年 ' + esc(q.year) + '</div>' : '') +
+        rangeHtml +
+        '<div class="q-note">' + esc(q.note) + '</div>' +
+        '</article>';
+    }).join('');
+
+    $('curveTable').innerHTML = '<thead><tr><th>合约</th><th>名称</th><th>最新</th><th>时间</th></tr></thead><tbody>' +
+      DATA.futures.curve.map(function (c) {
+        return '<tr><td class="num"><strong>' + esc(c.contract) + '</strong></td><td>' + esc(c.name) + '</td><td class="num">' + esc(c.price) + '</td><td class="num">' + esc(c.time) + '</td></tr>';
+      }).join('') + '</tbody>';
+
+    $('signalList').innerHTML = DATA.futures.signals.map(function (s) {
+      return '<li>' + esc(s) + '</li>';
+    }).join('');
+  }
+
+  function renderPapers() {
+    $('paperList').innerHTML = DATA.papers.map(function (p) {
+      return '<article class="paper">' +
+        '<div><span class="field">' + esc(p.field) + '</span><span class="pdate">' + esc(p.date) + '</span></div>' +
+        '<div><h3><a href="' + esc(p.link) + '" target="_blank" rel="noopener">' + esc(p.title) + '</a></h3>' +
+        '<span class="en">' + esc(p.title_en) + '</span>' +
+        '<p>' + esc(p.summary) + ' <span class="journal">' + esc(p.journal) + '</span></p></div>' +
+        '</article>';
+    }).join('');
+    $('paperCount').textContent = DATA.papers.length;
+    $('paperCount2').textContent = DATA.papers.length;
+  }
+
+  function renderNews(cat) {
+    var items = DATA.news.filter(function (n) { return !cat || cat === '全部' || n.category === cat; });
+    $('newsList').innerHTML = items.map(function (n) {
+      return '<article class="news-item">' +
+        '<span class="news-date">' + esc(n.date) + '</span>' +
+        '<div><a class="news-title" href="' + esc(n.link) + '" target="_blank" rel="noopener"><span class="news-cat">' + esc(n.category) + '</span>' + esc(n.title) + '</a>' +
+        '<p class="news-sum">' + esc(n.summary) + '</p></div>' +
+        '<span class="news-src">' + esc(n.source) + '</span>' +
+        '</article>';
+    }).join('');
+  }
+
+  function initNewsFilters() {
+    var cats = ['全部'];
+    DATA.news.forEach(function (n) { if (cats.indexOf(n.category) < 0) cats.push(n.category); });
+    $('newsFilters').innerHTML = cats.map(function (c, i) {
+      return '<button class="filter-btn' + (i === 0 ? ' active' : '') + '" type="button" data-cat="' + esc(c) + '">' + esc(c) + ' <span style="opacity:.6">' + (c === '全部' ? DATA.news.length : DATA.news.filter(function (n) { return n.category === c; }).length) + '</span></button>';
+    }).join('');
+    Array.prototype.forEach.call($('newsFilters').querySelectorAll('.filter-btn'), function (btn) {
+      btn.addEventListener('click', function () {
+        Array.prototype.forEach.call($('newsFilters').querySelectorAll('.filter-btn'), function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        renderNews(btn.getAttribute('data-cat'));
+      });
+    });
+    renderNews('全部');
+    $('newsCount').textContent = DATA.news.length;
+  }
+
+  function countdownTick() {
+    var now = Date.now();
+    var cst = new Date(now + 8 * 3600 * 1000);
+    var target = Date.UTC(cst.getUTCFullYear(), cst.getUTCMonth(), cst.getUTCDate(), 0, 0, 0);
+    if (target <= now) target += 86400000;
+    var diff = Math.max(0, target - now);
+    var h = Math.floor(diff / 3600000), m = Math.floor((diff % 3600000) / 60000);
+    var el = $('countdown');
+    if (el) el.textContent = '距下次更新 ' + h + ' 小时 ' + m + ' 分';
+  }
+
+  function setTheme(t) {
+    document.documentElement.setAttribute('data-theme', t);
+    var b = $('themeToggle');
+    if (b) b.textContent = t === 'dark' ? '☀' : '☾';
+  }
+
+  function initTheme() {
+    var saved = null;
+    try { saved = localStorage.getItem('coffee-theme'); } catch (e) {}
+    if (!saved) {
+      saved = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+    }
+    setTheme(saved);
+    $('themeToggle').addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      setTheme(next);
+      try { localStorage.setItem('coffee-theme', next); } catch (e) {}
+    });
+  }
+
+  function renderAll() {
+    renderOverview();
+    renderHeat();
+    renderVarieties();
+    renderFutures();
+    renderPapers();
+    initNewsFilters();
+    var d = DATA.snapshot_date || '';
+    var parts = d.split('-');
+    if (parts.length === 3) {
+      var WD = ['星期日', '星期一', '星期二', '星期三', '星期四', '星期五', '星期六'];
+      var wd = WD[new Date(Date.UTC(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]))).getUTCDay()];
+      $('kicker').textContent = parts[0] + ' 年 ' + Number(parts[1]) + ' 月 ' + Number(parts[2]) + ' 日 · ' + wd + (DATA.edition ? ' · ' + DATA.edition : '');
+      $('snapTime').textContent = parts[0] + '-' + parts[1] + '-' + parts[2] + ' 08:00';
+    }
+    $('disclaimer').textContent = DATA.disclaimer || '';
+  }
+
+  initTheme();
+  renderAll();
+  countdownTick();
+  setInterval(countdownTick, 30000);
+
+  $('toTop').addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+  // 若同目录存在 data.json（部署到网站后），用它刷新内嵌快照
+  if (typeof fetch === 'function') {
+    fetch('./data.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      if (d && d.generated_at && (!DATA.generated_at || d.generated_at >= DATA.generated_at)) {
+        DATA = d;
+        renderAll();
+      }
+    }).catch(function () {});
+  }
+})();
+</script>
+</body>
+</html>
