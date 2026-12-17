@@ -1,0 +1,584 @@
+{
+  "generated_at": "2026-12-15T08:00:00+08:00",
+  "snapshot_date": "2026-12-15",
+  "edition": "第 1 期",
+  "next_update": "2026-12-16T08:00:00+08:00",
+  "lead": "阿拉比卡在 272 美分/磅附近的五个月低位企稳；气候研究警告咖啡品质溢价承压；新品种与育种管线活跃；消费端 flat white 搜索热度大涨。",
+  "overview": [
+    {
+      "label": "阿拉比卡 · ICE Coffee C 主力",
+      "value": "272.65",
+      "unit": "美分/磅",
+      "delta": "+0.72%",
+      "dir": "up",
+      "note": "12-15 · 月 -1.0% / 年 -22.7%"
+    },
+    {
+      "label": "罗布斯塔 · ICE 主力",
+      "value": "2,617",
+      "unit": "美元/吨",
+      "delta": "+0.38%",
+      "dir": "up",
+      "note": "12-15 · 结算 2,607"
+    },
+    {
+      "label": "搜索热度第一",
+      "value": "瑰夏",
+      "unit": "Geisha · 指数 100",
+      "delta": "+14%",
+      "dir": "up",
+      "note": "周环比"
+    },
+    {
+      "label": "本期收录",
+      "value": "6 个",
+      "unit": "品种动态 · 8 篇论文 · 16 条新闻",
+      "delta": "",
+      "dir": "flat",
+      "note": "每天 08:00 更新"
+    }
+  ],
+  "search_heat": {
+    "as_of": "2026-12-15",
+    "method": "综合指数 0–100：以 Google Trends 关键词相对热度为主、维基百科近 7 日浏览量为校准，最高者记为 100。首次快照为编辑整理，自动更新脚本将按同一口径重算。",
+    "items": [
+      {
+        "rank": 1,
+        "name": "瑰夏",
+        "en": "Geisha",
+        "score": 100,
+        "wow": 14,
+        "category": "品种",
+        "note": "巴拿马 / 埃塞俄比亚；竞拍与精品咖啡的常青话题",
+        "trend": [
+          62,
+          66,
+          70,
+          74,
+          83,
+          91,
+          100
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "耶加雪菲",
+        "en": "Yirgacheffe",
+        "score": 86,
+        "wow": 7,
+        "category": "产区",
+        "note": "埃塞俄比亚标志性产区，柑橘花香调",
+        "trend": [
+          72,
+          74,
+          76,
+          77,
+          79,
+          81,
+          86
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "粉红波旁",
+        "en": "Pink Bourbon",
+        "score": 72,
+        "wow": 21,
+        "category": "品种",
+        "note": "哥伦比亚人气品种，甜感与花香突出",
+        "trend": [
+          48,
+          51,
+          55,
+          60,
+          63,
+          67,
+          72
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "西德拉",
+        "en": "Sidra",
+        "score": 61,
+        "wow": 26,
+        "category": "品种",
+        "note": "比赛新宠，2026 年关注度快速蹿升",
+        "trend": [
+          35,
+          40,
+          45,
+          48,
+          53,
+          57,
+          61
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "蓝山",
+        "en": "Blue Mountain",
+        "score": 55,
+        "wow": -2,
+        "category": "产区",
+        "note": "牙买加经典名品，礼品需求稳定",
+        "trend": [
+          56,
+          57,
+          56,
+          55,
+          54,
+          55,
+          55
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "曼特宁",
+        "en": "Mandheling",
+        "score": 48,
+        "wow": 3,
+        "category": "产区",
+        "note": "印尼苏门答腊，醇厚草本调",
+        "trend": [
+          44,
+          45,
+          46,
+          47,
+          47,
+          48,
+          48
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "科纳",
+        "en": "Kona",
+        "score": 41,
+        "wow": 5,
+        "category": "产区",
+        "note": "夏威夷单一产区，旅游与礼品场景",
+        "trend": [
+          37,
+          38,
+          39,
+          39,
+          40,
+          40,
+          41
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "猫屎咖啡",
+        "en": "Kopi Luwak",
+        "score": 36,
+        "wow": -9,
+        "category": "商品",
+        "note": "猎奇搜索仍多，热度持续回落",
+        "trend": [
+          43,
+          42,
+          41,
+          40,
+          38,
+          37,
+          36
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "卡杜拉",
+        "en": "Caturra",
+        "score": 30,
+        "wow": 1,
+        "category": "品种",
+        "note": "中美洲最常见的传统种植品种",
+        "trend": [
+          29,
+          29,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "铁皮卡",
+        "en": "Typica",
+        "score": 26,
+        "wow": 0,
+        "category": "品种",
+        "note": "古老原生种，科普与育种话题",
+        "trend": [
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "tag": "Google Trends",
+        "text": "2026 年意大利咖啡相关搜索量创历史新高，8 月达峰值（Comunicaffe，10-01）"
+      },
+      {
+        "tag": "增速榜",
+        "text": "flat white 做法 +140% · café au lait +100% · filter coffee +90% · 燕麦奶 +60%"
+      },
+      {
+        "tag": "口径",
+        "text": "指数为相对值，不代表绝对搜索量；每周一重算，最高者 = 100"
+      }
+    ]
+  },
+  "varieties": [
+    {
+      "type": "新品种",
+      "date": "2026-10-05",
+      "title": "MGS Epamig Amarelão",
+      "subtitle": "巴西 EPAMIG 发布的新阿拉比卡品种",
+      "bullets": [
+        "高产、早熟、黄果",
+        "抗咖啡叶锈病与根结线虫（M. exigua）",
+        "杯测品质佳；四十年育种成果，11 月 SIC 展会正式亮相"
+      ],
+      "source": "Crop Breeding and Applied Biotechnology 26(4) · 2026",
+      "link": "https://periodicos.ufv.br/CBAB/article/view/25079"
+    },
+    {
+      "type": "研究",
+      "date": "2026-11-06",
+      "title": "IMLVT 十年全球品种试验结论",
+      "subtitle": "32 个品种 × 30 个试点 × 17 个国家（Scientific Reports）",
+      "bullets": [
+        "产量前四：EC16（Mundo Maya）、H1 Centroamericano、Parainema、Ruiru 11",
+        "最新一代 IPR107、Catigua MG2、Parainema 产量与抗锈表现最好",
+        "IPR103、Colombia 5、S4808 跨气候最稳定"
+      ],
+      "source": "World Coffee Research · Scientific Reports",
+      "link": "https://worldcoffeeresearch.org/news/ten-years-17-countries-32-varieties-what-the-worlds-largest-coffee-variety-trial-has-taught-us-about-climate-resilience"
+    },
+    {
+      "type": "田间进展",
+      "date": "2026-11",
+      "title": "卢旺达 5 个气候韧性品种进入正式区试",
+      "subtitle": "部分品种产量达到老品种的两倍以上",
+      "bullets": [
+        "IMLVT 数据支撑；面向气候变化的本地化选育"
+      ],
+      "source": "World Coffee Research",
+      "link": "https://worldcoffeeresearch.org/news"
+    },
+    {
+      "type": "育种网络",
+      "date": "2026-11",
+      "title": "Innovea 育种网络首批材料 2027-01 发运",
+      "subtitle": "向加纳、印度等 6 个伙伴国发送克隆苗与组培苗",
+      "bullets": [
+        "全球阿拉比卡下一代气候韧性品种的育种网络"
+      ],
+      "source": "World Coffee Research",
+      "link": "https://worldcoffeeresearch.org/programs/next-generation-f1-hybrid-varieties"
+    },
+    {
+      "type": "研究",
+      "date": "2026",
+      "title": "混种 6 个罗布斯塔品种可增产 86%",
+      "subtitle": "Nestlé 科研团队：混种同时提升杯测品质",
+      "bullets": [
+        "罗布斯塔品种多样性带来的产量与品质红利"
+      ],
+      "source": "Nestlé",
+      "link": "https://www.nestle.com/media/news/robusta-coffee-varieties-yields-increase"
+    },
+    {
+      "type": "技术",
+      "date": "2026-11-16",
+      "title": "WCR 推出更快、更便宜的阿拉比卡育种筛选工具",
+      "subtitle": "用分子标记加速优良单株选择",
+      "bullets": [
+        "降低育种门槛，让更多产区参与品种改良"
+      ],
+      "source": "World Coffee Research",
+      "link": "https://worldcoffeeresearch.org/news"
+    }
+  ],
+  "futures": {
+    "as_of": "2026-12-15",
+    "headline": "阿拉比卡徘徊五个月低位，罗布斯塔小幅走高",
+    "quotes": [
+      {
+        "id": "arabica",
+        "name": "阿拉比卡 · ICE 咖啡 C 主力",
+        "short": "Arabica C",
+        "price": 272.65,
+        "unit": "美分/磅",
+        "change": "+0.72%",
+        "change_abs": "+1.95",
+        "dir": "up",
+        "month": "-1.0%",
+        "year": "-22.7%",
+        "range52": [
+          242.7,
+          397.5
+        ],
+        "range_label": "242.70 – 397.50",
+        "note": "前收 270.70 · 历史最高 440.85（2025-02）"
+      },
+      {
+        "id": "robusta",
+        "name": "罗布斯塔 · ICE 主力",
+        "short": "Robusta",
+        "price": 2617,
+        "unit": "美元/吨",
+        "change": "+0.38%",
+        "change_abs": "+10",
+        "dir": "up",
+        "month": "",
+        "year": "",
+        "range52": null,
+        "range_label": "",
+        "note": "结算 2,607 · RMH27 2,651（12-14）"
+      }
+    ],
+    "curve": [
+      {
+        "contract": "KCZ26",
+        "name": "阿拉比卡 2026 年 12 月合约",
+        "price": "279.45 美分/磅",
+        "time": "12-14 17:23 ET"
+      },
+      {
+        "contract": "RMH27",
+        "name": "罗布斯塔 2027 年 3 月合约",
+        "price": "2,651 美元/吨",
+        "time": "12-14 17:03 ET"
+      }
+    ],
+    "signals": [
+      "ICE 认证阿拉比卡库存 381,903 袋（12-9），五个半月新高，较 11-16 的 27 年低点翻倍以上",
+      "巴西 2026/27 季咖啡销售进度 62%（去年同期 69%，五年均 73%）",
+      "11 月咖啡价格环比 -6.6%，连续第 4 个月下跌",
+      "巴西主产区降雨改善，2027 年增产预期升温；‘超级厄尔尼诺’或影响 2027 上半年",
+      "TradingEconomics 预测：Q4 271.12；12 个月 237.52 美分/磅"
+    ]
+  },
+  "papers": [
+    {
+      "field": "农艺 · 气候",
+      "date": "2026-12-14",
+      "journal": "Frontiers in Plant Science",
+      "title": "气候变化或侵蚀咖啡品质与价格溢价",
+      "title_en": "Climate change may erode coffee quality and price premiums",
+      "summary": "危地马拉安提瓜 17 个农场、+2°C / +4°C 两种情景 × 30 年模型：平均杯测分下降；+4°C 情景下均价约 -15.6%。",
+      "link": "https://dailycoffeenews.com/2026/12/14/study-climate-change-may-erode-coffee-quality-and-price-premiums/"
+    },
+    {
+      "field": "农艺 · 品种",
+      "date": "2026-11-06",
+      "journal": "Scientific Reports",
+      "title": "全球最大咖啡品种试验的十年结论",
+      "title_en": "Ten years, 17 countries, 32 varieties",
+      "summary": "32 个品种 × 30 个试点 × 17 国：昼夜温差等温度格局决定品种表现；暖湿站点锈病更重；改良品种产量与抗锈双优。",
+      "link": "https://worldcoffeeresearch.org/news/ten-years-17-countries-32-varieties-what-the-worlds-largest-coffee-variety-trial-has-taught-us-about-climate-resilience"
+    },
+    {
+      "field": "健康 · 肠道",
+      "date": "2026-04-21",
+      "journal": "Nature Communications",
+      "title": "习惯性咖啡摄入塑造肠道微生物组",
+      "title_en": "Habitual coffee intake shapes the gut microbiome",
+      "summary": "咖啡摄入与肠道微生物组结构及宿主代谢差异相关（Boscaini 等）。",
+      "link": "https://www.nature.com/articles/s41467-026-71264-8"
+    },
+    {
+      "field": "健康 · 心血管",
+      "date": "2025-01",
+      "journal": "European Heart Journal",
+      "title": "咖啡饮用时间与死亡率",
+      "title_en": "Coffee drinking timing and mortality in US adults",
+      "summary": "早晨喝咖啡与更低的全因/心血管死亡风险相关（Wang 等，46(8):749）。",
+      "link": "https://academic.oup.com/eurheartj/article/46/8/749/7928425"
+    },
+    {
+      "field": "健康 · 心血管",
+      "date": "2026-12-09",
+      "journal": "Daily Coffee News",
+      "title": "1–2 杯咖啡与更低的血栓复发相关",
+      "title_en": "1–2 Cups of Coffee Linked to Lower Blood Clot Recurrence",
+      "summary": "新研究：每天 1–2 杯咖啡与静脉血栓栓塞症复发风险降低相关。",
+      "link": "https://dailycoffeenews.com/2026/12/09/1-2-cups-of-coffee-linked-to-lower-blood-clot-recurrence/"
+    },
+    {
+      "field": "技术 · 感官",
+      "date": "2026-12-08",
+      "journal": "Daily Coffee News",
+      "title": "印尼实验性电子鼻可分辨阿拉比卡品质差异",
+      "title_en": "Experimental E-Nose in Indonesia Sniffs Out Arabica Quality Differences",
+      "summary": "用电子鼻快速鉴别阿拉比卡杯测品质差异的探索。",
+      "link": "https://dailycoffeenews.com/2026/12/08/experimental-e-nose-in-indonesia-sniffs-out-arabica-quality-differences/"
+    },
+    {
+      "field": "技术 · 发酵",
+      "date": "2026-12-04",
+      "journal": "Daily Coffee News",
+      "title": "咖啡果酵母或可用于益生菌",
+      "title_en": "Researchers Explore Coffee Cherry Yeasts for Probiotic Applications",
+      "summary": "咖啡果上的酵母被研究用于益生菌与发酵。",
+      "link": "https://dailycoffeenews.com/2026/12/04/researchers-explore-coffee-cherry-yeasts-for-probiotic-applications/"
+    },
+    {
+      "field": "健康 · 综述",
+      "date": "2026-11-30",
+      "journal": "Daily Coffee News",
+      "title": "咖啡能保肌？综述：线索有，证据尚不足",
+      "title_en": "Can Coffee Help Preserve Muscle? New Review Finds Clues, Not Proof",
+      "summary": "关于咖啡与肌肉保留的新综述，证据仍有限。",
+      "link": "https://dailycoffeenews.com/2026/11/30/can-coffee-help-preserve-muscle-new-review-finds-clues-not-proof/"
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-15",
+      "source": "Daily Coffee News",
+      "category": "行业",
+      "title": "Four Perspectives on Italy’s Evolving Coffee Culture",
+      "summary": "意大利精品咖啡文化的四个视角",
+      "link": "https://dailycoffeenews.com/2026/12/15/four-perspectives-on-italys-evolving-coffee-culture/"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "Fresh Cup",
+      "category": "行业",
+      "title": "Coffee News Club: December 14th",
+      "summary": "Caffree 冲煮后脱因；Peace Coffee、Blue Bottle 劳资争议；新研究：咖啡或降低血栓复发风险",
+      "link": "https://freshcup.com/coffee-news-club-december-14th/"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "Daily Coffee News",
+      "category": "研究",
+      "title": "Study: Climate Change May Erode Coffee Quality and Price Premiums",
+      "summary": "气候变化或侵蚀咖啡品质与价格溢价",
+      "link": "https://dailycoffeenews.com/2026/12/14/study-climate-change-may-erode-coffee-quality-and-price-premiums/"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Perfect Daily Grind",
+      "category": "行业",
+      "title": "Coffee News Recap: PRF Mexico announces first speakers",
+      "summary": "PRF 墨西哥首次落地：预计 45 国 4,500+ 咖啡从业者",
+      "link": "https://perfectdailygrind.com/2026/12/coffee-news-recap-11-december-2026/"
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Daily Coffee News",
+      "category": "企业",
+      "title": "Post-Brew Decaffeination Startup Caffree Lands $6 Million",
+      "summary": "冲煮后脱因初创公司 Caffree 获 600 万美元融资",
+      "link": "https://dailycoffeenews.com/2026/12/09/post-brew-decaffeination-startup-caffree-lands-6-million/"
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Daily Coffee News",
+      "category": "研究",
+      "title": "1–2 Cups of Coffee Linked to Lower Blood Clot Recurrence",
+      "summary": "每天 1–2 杯咖啡与更低血栓复发风险相关",
+      "link": "https://dailycoffeenews.com/2026/12/09/1-2-cups-of-coffee-linked-to-lower-blood-clot-recurrence/"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "Daily Coffee News",
+      "category": "研究",
+      "title": "Experimental E-Nose in Indonesia Sniffs Out Arabica Quality Differences",
+      "summary": "印尼实验性电子鼻分辨阿拉比卡品质差异",
+      "link": "https://dailycoffeenews.com/2026/12/08/experimental-e-nose-in-indonesia-sniffs-out-arabica-quality-differences/"
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Fresh Cup",
+      "category": "行业",
+      "title": "Nestlé Raises Coffee Payments to MX$53 per Kilo in Mexico",
+      "summary": "雀巢把墨西哥罗布斯塔收购价提至 53 比索/公斤（+23%）",
+      "link": "https://freshcup.com/coffee-news-club-december-7/"
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Daily Coffee News",
+      "category": "研究",
+      "title": "Ecuador Study Finds Genetic Discrepancies in Premium Seed Lots",
+      "summary": "厄瓜多尔研究：高端种子批次存在遗传差异",
+      "link": "https://dailycoffeenews.com/2026/12/07/ecuador-study-finds-genetic-discrepancies-in-premium-seed-lots/"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "Daily Coffee News",
+      "category": "研究",
+      "title": "Researchers Explore Coffee Cherry Yeasts for Probiotic Applications",
+      "summary": "咖啡果酵母的益生菌应用探索",
+      "link": "https://dailycoffeenews.com/2026/12/04/researchers-explore-coffee-cherry-yeasts-for-probiotic-applications/"
+    },
+    {
+      "date": "2026-11-30",
+      "source": "Daily Coffee News",
+      "category": "市场",
+      "title": "Coffee Production in India Down Nearly 7% as Arabica Declines",
+      "summary": "印度咖啡产量下降近 7%，阿拉比卡减产为主",
+      "link": "https://dailycoffeenews.com/2026/11/30/coffee-production-in-india-down-nearly-7-as-arabica-declines/"
+    },
+    {
+      "date": "2026-11-25",
+      "source": "Daily Coffee News",
+      "category": "市场",
+      "title": "Indonesia Coffee Production Down 8.2% Due to Weather",
+      "summary": "印尼咖啡产量因天气下降 8.2%",
+      "link": "https://dailycoffeenews.com/2026/11/25/indonesia-coffee-production-down-8-2-due-to-weather/"
+    },
+    {
+      "date": "2026-11-24",
+      "source": "Daily Coffee News",
+      "category": "市场",
+      "title": "USDA Cuts Colombia Coffee Export Forecast by 760,000 Bags",
+      "summary": "USDA 下调哥伦比亚咖啡出口预测 76 万袋",
+      "link": "https://dailycoffeenews.com/2026/11/24/usda-cuts-colombia-coffee-export-forecast-by-760000-bags/"
+    },
+    {
+      "date": "2026-12",
+      "source": "Anadolu Agency",
+      "category": "市场",
+      "title": "Coffee prices fall for 4th straight month on supply, growth concerns",
+      "summary": "11 月咖啡价格跌 6.6%，连续第四个月下跌",
+      "link": "https://www.aa.com.tr/en/economy/coffee-prices-fall-for-4th-straight-month-on-supply-growth-concerns/4146380"
+    },
+    {
+      "date": "2026-12-15",
+      "source": "TradingEconomics",
+      "category": "市场",
+      "title": "Arabica Coffee Futures Remain Rangebound",
+      "summary": "阿拉比卡期货在 2.70 美元/磅附近区间震荡",
+      "link": "https://tradingeconomics.com/commodity/coffee"
+    },
+    {
+      "date": "2026-12",
+      "source": "Bloomberg",
+      "category": "市场",
+      "title": "Robusta Coffee Futures Rise as Roasters Buy Dip, Farmers Limit Sales",
+      "summary": "罗布斯塔期货走高：烘焙商逢低买入，农户惜售",
+      "link": "https://www.bloomberg.com/"
+    }
+  ],
+  "sources": [
+    "TradingEconomics · ICE · Barchart · MarketWatch · FT",
+    "Daily Coffee News · Fresh Cup · Perfect Daily Grind · Comunicaffe",
+    "World Coffee Research · Scientific Reports · Frontiers in Plant Science · Nature Communications · European Heart Journal",
+    "Google Trends 公开报道 · Wikimedia Pageviews · Crossref"
+  ],
+  "disclaimer": "仅为公开信息汇总，不构成投资建议。数据快照 2026-12-15 08:00（北京时间）。"
+}

@@ -1,0 +1,12 @@
+# 咖啡情报日报 · NAS / 云服务器 crontab 示例
+# 每天北京时间 08:00 运行 update.py（服务器时区为 UTC 时改写成 0 0 * * *）
+# 用 `crontab -e` 加入下面这一行（把路径换成你实际存放的目录）：
+
+0 8 * * * cd /volume1/web/coffee-daily && /usr/bin/python3 update.py >> update.log 2>&1
+
+# 群晖 DSM：控制面板 → 任务计划 → 新增 → 计划的任务 → 用户定义的脚本
+#   时间：每天 08:00
+#   命令：cd /volume1/web/coffee-daily && python3 update.py
+# 威联通 QTS：控制台 → 任务计划 → 新增计划任务 → 执行命令
+# 服务器/云主机：再用 nginx 把 root 指向该目录即可通过域名访问：
+#   server { listen 80; root /var/www/coffee-daily; index index.html; }
