@@ -58,6 +58,11 @@
   .hero h1 em{font-style:normal;color:var(--accent)}
   .hero-lede{max-width:660px;margin:0 0 18px;font-size:18px;color:var(--ink-2)}
   .hero-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;font-size:13px;color:var(--muted)}
+  .stale-banner{margin:16px 0 0;padding:12px 16px;border:1px solid #d99a3f;border-radius:12px;background:#fdf0dc;color:#7a4413;font-size:13px;line-height:1.5}
+  .stale-banner strong{display:block;font-size:15px;margin-bottom:2px}
+  .stale-banner span{display:block}
+  .stale-banner[hidden]{display:none}
+  html[data-theme="dark"] .stale-banner{background:#3b2a14;border-color:#8a6528;color:#f0c98b}
   .live-dot{width:8px;height:8px;border-radius:50%;background:var(--down);box-shadow:0 0 0 4px color-mix(in srgb,var(--down) 20%,transparent);display:inline-block;margin-right:6px}
   .countdown{font-variant-numeric:tabular-nums;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:3px 11px}
 
@@ -222,6 +227,7 @@
       <span class="countdown" id="countdown">距下次更新 —</span>
       <span>共 <span id="newsCount">0</span> 条新闻 · <span id="paperCount">0</span> 篇论文</span>
     </div>
+    <div class="stale-banner" id="staleBanner" hidden></div>
   </section>
 
   <div class="container">
@@ -497,6 +503,23 @@
       $('snapTime').textContent = parts[0] + '-' + parts[1] + '-' + parts[2] + ' 08:00';
     }
     $('disclaimer').textContent = DATA.disclaimer || '';
+    updateStaleBanner();
+  }
+
+  function updateStaleBanner() {
+    var el = $('staleBanner');
+    if (!el || !DATA.generated_at) return;
+    var gen = new Date(DATA.generated_at).getTime();
+    if (isNaN(gen)) return;
+    var hours = (Date.now() - gen) / 3600000;
+    if (hours >= 30) {
+      var label = hours >= 24 ? Math.floor(hours / 24) + ' 天' : Math.floor(hours) + ' 小时';
+      el.hidden = false;
+      el.innerHTML = '<strong>⚠ 数据已 ' + label + ' 未更新</strong><span>上次成功更新：' + esc((DATA.generated_at || '').replace('T', ' ').slice(0, 16)) +
+        ' · 自动更新可能没有运行成功 → 到 GitHub 仓库的 Actions 页查看最近一次运行日志；也可以手动触发：Actions → 「咖啡情报日报 · 每日更新」→ Run workflow。</span>';
+    } else {
+      el.hidden = true;
+    }
   }
 
   initTheme();

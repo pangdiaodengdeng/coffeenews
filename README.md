@@ -33,14 +33,14 @@ python3 -m http.server 8000       # 浏览器打开 http://localhost:8000/
 
 ### 方案 A（推荐）：GitHub Actions + GitHub Pages —— 免费、常开、不用自己的电脑
 
-1. 在 GitHub 新建仓库，例如 `coffee-daily`，把本目录全部文件推上去。
+1. 在 GitHub 新建仓库，例如 `coffee-daily`，把 `coffee-daily` 目录**里面的内容**（`index.html`、`data.json`、`update.py`、`README.md`、`crontab.example`，以及**隐藏的 `.github` 文件夹**）放到**仓库根目录**——不要多套一层 `coffee-daily/`，也不要漏掉 `.github`（漏掉它 = 定时任务不会存在）。
 2. 仓库 **Settings → Pages → Build and deployment → Source** 选 **GitHub Actions**。
 3. 仓库 **Settings → Actions → General → Workflow permissions** 选 **Read and write permissions**（工作流要回写 `data.json`）。
 4. 在 **Actions** 页启用 `咖啡情报日报 · 每日更新` 工作流，可点 **Run workflow** 立刻跑一次。
 5. 完成。站点地址：`https://<你的用户名>.github.io/coffee-daily/`
 
-- 时间：`cron: '0 0 * * *'` 是 **UTC 00:00 = 北京时间 08:00**。
-  GitHub 的定时任务偶尔会延迟 5–15 分钟；想更准可把 cron 改成 `50 23 * * *`（07:50 UTC）。
+- 时间：workflow 里有两个 cron —— `30 23 * * *`（UTC 23:30 = **北京时间 07:30**）和 `0 0 * * *`（= **08:00**）。
+  GitHub 定时任务常延迟 5–15 分钟，早的一次当缓冲；当天已更新过的话第二次会自动跳过（`data.json` 的 `snapshot_date == 今天`）。
 - 工作流每次会：`python update.py` → 提交 `data.json` 与 `archive/` → 把 `index.html + data.json` 发布到 Pages。
 - 换域名 / HTTPS：在 Pages 的 Custom domain 填自己的域名即可。
 
@@ -86,6 +86,23 @@ python3 update.py                # 正式抓取并写 data.json + archive/日期
 
 改样式：`index.html` 顶部 `:root { --accent: ...; --bg: ... }` 一组 CSS 变量即可换主题。
 改内容：直接编辑 `data.json` 的 `search_heat / varieties / papers / news` 等字段后刷新页面。
+
+## 排查：今天没有更新怎么办？
+
+按顺序检查（30 秒）：
+
+1. **先确认你打开的是哪个页面**。本地那份 `index.html` 里的快照是写死在文件里的，**不会自己变**；要看到自动更新必须访问部署后的网址（GitHub Pages / 自己的域名）。
+2. 打开仓库的 **Actions** 页（`github.com/<用户名>/<仓库名>/actions`）：
+   - **完全没有运行记录** → workflow 没被识别。确认仓库根目录有 `.github/workflows/daily.yml`（`.github` 是隐藏文件夹，网页上传容易漏）。最快的验证：Actions 页点 **Run workflow** 手动触发。
+   - **有红色 ❌** → 点进最近一次，看红色步骤的报错：
+     - `git push` 403 / permission denied → **Settings → Actions → General → Workflow permissions → 选 Read and write permissions → Save**
+     - `Get Pages site failed` / `Not Found` → **Settings → Pages → Build and deployment → Source → 选 GitHub Actions**
+     - `找不到 update.py` → 把 `coffee-daily` 里的内容（含 `.github`）拖到仓库**根目录**，别套子文件夹
+   - **有绿色 ✅ 但页面没变** → 等 1–2 分钟（Pages 部署 + CDN 缓存）；`Ctrl+Shift+R` 强刷；看仓库里 `data.json` 的 `snapshot_date` 是否已是今天。
+3. **定时任务被停用**：Actions 页有黄色横幅 “scheduled workflow disabled”→ 点 Enable workflow。仓库 60 天无任何活动 GitHub 会禁用 schedule（本流程每天有 commit，不会触发）。
+4. **不是 GitHub 部署（NAS / 服务器 cron）**：看 `update.log`；确认时区 —— `0 8 * * *` 要求系统是北京时间，UTC 的机器要写 `0 0 * * *`；确认 crontab 用户对目录有写权限。
+
+页面顶部现在有黄色「⚠ 数据已 N 天未更新」提示条：超过 30 小时没更新就自动出现，并附上次成功更新时间和指引（`index.html` 新加的 `#staleBanner`）。
 
 ## 说明
 
