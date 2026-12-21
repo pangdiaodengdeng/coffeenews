@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T10:01:48+08:00",
-  "snapshot_date": "2026-12-20",
+  "generated_at": "2026-12-21T09:02:19+08:00",
+  "snapshot_date": "2026-12-21",
   "edition": "第 1 期",
-  "next_update": "2026-12-21T08:00:00+08:00",
+  "next_update": "2026-12-22T08:00:00+08:00",
   "lead": "阿拉比卡在 272 美分/磅附近的五个月低位企稳；气候研究警告咖啡品质溢价承压；新品种与育种管线活跃；消费端 flat white 搜索热度大涨。",
   "overview": [
     {
@@ -39,7 +39,7 @@
     }
   ],
   "search_heat": {
-    "as_of": "2026-12-20",
+    "as_of": "2026-12-21",
     "method": "综合指数 0–100：以 Google Trends 关键词相对热度为主、维基百科近 7 日浏览量为校准，最高者记为 100。首次快照为编辑整理，自动更新脚本将按同一口径重算。",
     "items": [
       {
@@ -51,12 +51,12 @@
         "category": "品种",
         "note": "巴拿马 / 埃塞俄比亚；竞拍与精品咖啡的常青话题",
         "trend": [
-          2,
           1,
           1,
           2,
           0,
-          3
+          3,
+          0
         ]
       },
       {
@@ -68,12 +68,12 @@
         "category": "产区",
         "note": "埃塞俄比亚标志性产区，柑橘花香调",
         "trend": [
-          125,
           107,
           133,
           139,
           137,
-          148
+          148,
+          141
         ]
       },
       {
@@ -121,12 +121,12 @@
         "category": "产区",
         "note": "牙买加经典名品，礼品需求稳定",
         "trend": [
-          66,
           85,
           72,
           77,
           84,
-          66
+          66,
+          72
         ]
       },
       {
@@ -156,12 +156,12 @@
         "category": "产区",
         "note": "夏威夷单一产区，旅游与礼品场景",
         "trend": [
-          62,
           48,
           48,
           81,
           83,
-          60
+          60,
+          59
         ]
       },
       {
@@ -173,12 +173,12 @@
         "category": "商品",
         "note": "猎奇搜索仍多，热度持续回落",
         "trend": [
-          1387,
           1416,
           1403,
           1423,
           1481,
-          1447
+          1447,
+          1392
         ]
       },
       {
@@ -208,12 +208,12 @@
         "category": "品种",
         "note": "古老原生种，科普与育种话题",
         "trend": [
-          11,
           12,
           13,
           3,
           7,
-          1
+          1,
+          7
         ]
       }
     ],
@@ -305,7 +305,7 @@
     }
   ],
   "futures": {
-    "as_of": "2026-12-20",
+    "as_of": "2026-12-21",
     "headline": "阿拉比卡徘徊五个月低位，罗布斯塔小幅走高",
     "quotes": [
       {
@@ -314,9 +314,9 @@
         "short": "Arabica C",
         "price": 279.3,
         "unit": "美分/磅",
-        "change": "-0.59%",
-        "change_abs": "-1.65",
-        "dir": "down",
+        "change": "+1.62%",
+        "change_abs": "+4.45",
+        "dir": "up",
         "month": "-1.0%",
         "year": "-22.7%",
         "range52": [
@@ -422,6 +422,15 @@
     {
       "field": "科研 · 论文",
       "date": "2027-04",
+      "journal": "Dyes and Pigments",
+      "title": "Enhancement of HCl-HCHO-KMnO4 chemiluminescence by Cu-NCDs derived from waste coffee grounds and flow injection analysis with sodium citrate",
+      "title_en": "Enhancement of HCl-HCHO-KMnO4 chemiluminescence by Cu-NCDs derived from waste coffee grounds and flow injection analysis with sodium citrate",
+      "summary": "",
+      "link": "https://doi.org/10.1016/j.dyepig.2026.114464"
+    },
+    {
+      "field": "科研 · 论文",
+      "date": "2027-04",
       "journal": "Journal of Food Engineering",
       "title": "Segment-event acoustic analysis for quantifying coffee crack events in continuous roasting audio",
       "title_en": "Segment-event acoustic analysis for quantifying coffee crack events in continuous roasting audio",
@@ -463,15 +472,6 @@
       "title_en": "Simultaneous dual-task detection of coffee bean origin tracing and damage grading using feature-enhanced dual-branch convolutional neural networks",
       "summary": "",
       "link": "https://doi.org/10.1016/j.foodcont.2026.112724"
-    },
-    {
-      "field": "科研 · 论文",
-      "date": "2027-03",
-      "journal": "Journal of Invertebrate Pathology",
-      "title": "Hhsgs3–1 and Hhsgs3–2 contribute to antifungal defense in the coffee berry borer, Hypothenemus hampei",
-      "title_en": "Hhsgs3–1 and Hhsgs3–2 contribute to antifungal defense in the coffee berry borer, Hypothenemus hampei",
-      "summary": "",
-      "link": "https://doi.org/10.1016/j.jip.2026.108799"
     }
   ],
   "news": [
@@ -493,19 +493,19 @@
     },
     {
       "date": "2026-12-18",
-      "source": "Amherst Indy",
-      "category": "行业",
-      "title": "How Much Does a Small Cup of Coffee Cost in Amherst?",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ2FzTWNCbkhSeVV4ZUhBYks0d1B6VFc2VXFXUjlDWjlNUTU0WFI2MFloOG1EekJjX19QME9pYXF4YlVpOUM2VWtDdXk1czk3RkpwVERoVzBlNjFhZHhNZzFpQk9JY1lISWxCZ1VCMkpsZE9uX3I5c1Y1QmdEQmtQLUM5OEMwbV9QVmxIZVMtamI0U0V5cHc?oc=5"
-    },
-    {
-      "date": "2026-12-18",
       "source": "Fortune",
       "category": "市场",
       "title": "‘We have priced and we will price’: After Nestlé told investors it would shrink coffee packs, Nespresso fans say pods taste watered down",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mbml2NmxyQWd5S1QtRU11blVtY2VHUmNjcFFrS0lwcFQxZUZEQXFFY0diVWNveU40clpmNnJfSnd6R25xWlZBaHlQUWQ5X3BpOXhrOWhIdUFMOW1CVGJLM3g1WkJqLVcxZUVDbFRWYzloSGhHODFHUUVqaDFLbkk?oc=5"
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Perfect Daily Grind",
+      "category": "市场",
+      "title": "Coffee News Recap, 18 Dec: Robusta prices slip to three-year low following Vietnam harvest prediction, MENA coffee market grows over 8% & other stories",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lSW0wLW1PRm1sWUYxd2Qta1NLREFtVEhxckNRWU40UWo4bjgyVGpnTVVPMXRWbmlkOGNNSEdNNzVXR1cyQkRaZG1lMld4S3BZUFNxVEVtQWZhOXhISl9qQXFDZFNZZ18wUFA0QXVxaGhSeFJJYnVUZXBrQncwZw?oc=5"
     },
     {
       "date": "2026-12-17",
@@ -572,6 +572,14 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVGt2cTFMTjBOd3RoTHJtTDhpODhORGlOTk9iVmdleVk1WUItLVM4RlBNX3JjT3RPcnp5ZmNCZWE4QW1FMkx0Q1NlVWgxU3hwb184Z3M4cEJnRHVpYWpWaHA2RDFqbkNneTl6dEN1VUxGNlhtOFY4anljOHp3b1FmSVZCVFBSdjRFMWlfRS1hWU5tNWdqLXc3SG1LSmxnX2Mwb25PVWhDMVZJOG11LVdCcW9uT0k?oc=5"
     },
     {
+      "date": "2026-12-16",
+      "source": "Yahoo Health",
+      "category": "研究",
+      "title": "Another cup of coffee could be key to reducing dementia risk, study finds",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTTZuX2IzM3NiWXQwTXlrblUwNWg4eWQ2VUgyRXNoOGlELS1QS1ViR3NKQzFMUkRZLTFmQ0hXd2NicWJFeDBzNDFPTEhHZDQ2TDNsSGFXd2NDNEd4X0FHV1ZzMG90ZFNTWlVMZGFjWGhwVjE1Q3VIdmpINGNqbFB5dUxFX1l1b08xSEhnWHluOGZRMjkxbVluQ1Vzb3ZqeWNEUW9sZ0J2MFczUm9iSzNN?oc=5"
+    },
+    {
       "date": "2026-12-15",
       "source": "Global Coffee Report",
       "category": "行业",
@@ -586,14 +594,6 @@
       "title": "Coffee Prices Pressured by Adequate Brazilian Rainfall Last Week",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaENtTkN5SktBVEJmY1VjSVNmamJHV1h1aGJYVS14NTh6LWkwSE1uVWtFUG4zX2x4Yzc5T2VtRHlqb3VoU0lmSG1JRHpXVWhBQlFUam1QX2FsT29EYmJ6T2M0SGtQVXJZaExUcG9MaDFmT1hiNzd3dldyUE1wOEQzZFIzUFAxV0tHRWp4cEJxTXlPTnppWUhNNHBmVQ?oc=5"
-    },
-    {
-      "date": "2026-12-15",
-      "source": "KTLA",
-      "category": "研究",
-      "title": "New research finds coffee is good for your gut (and butt) health",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUl9BMGw1UDdtb3kxWWE2WWs1V2JtbXVzVUs2cEdxWnNBaGQ2RzRucEFaVXFFbEQ2NUxiZUN5RWtPQ1dtaTRMOUxBQi03UGludDBDSlZMZlRDbHpGQ0hLUmpIaWduUE5HR2l2QTVOUVBTQzVHTWFDenFueE5Ed0kwZFNuVm1rSXdEUmhicTY1V0lxRFFUUGM0OVFqTQ?oc=5"
     },
     {
       "date": "2026-12-15",
@@ -652,20 +652,20 @@
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16LXdhOTVkbW5Na3FZNEFyZjhwVFlHWlN1VkttYS02MmlqM2FJQnFQWnR1a0dJZ3hXYm9KbkVrekJCSVFyWGNYeUlraENnUlllS2JZblNsOUcxaTB6cFBaZ1pSZ1BEVWRJNk1zcnh0aFJmbXh0YmM3dEdPeGd0dw?oc=5"
     },
     {
+      "date": "2026-12-08",
+      "source": "Nasdaq",
+      "category": "行业",
+      "title": "Keurig's U.S. Coffee Sales Rise 2.7%: Is a Recovery Taking Hold?",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaTVlcmxkTTJfSnpOdWpJUV80RHA5ZWVKYm5SRTQ2RGZjTkhIOEw3T0JPWDdIckRNaDBjQU5uSUtBRVMyc29pX1JoblJTTkV4LWcxeEJoNXFMNDdEQTQtRDhuZVNzVl9VSXR1UnFtQlpjVzBIUElMNjNTZWdOYmJhdWdKMDA0dzFOWnNtMg?oc=5"
+    },
+    {
       "date": "2026-12-07",
       "source": "Harvard T.H. Chan School of Public Health",
       "category": "研究",
       "title": "Why coffee provides a healthier caffeine boost than an energy drink",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbnREazd2dlQwVFVjTlZDTVdadEx5cHBzU1JUSHQzUy0xNGoxVkFLWldJWV8zYXRORUtHaXV1YXp4eGdTbjhCZk95a1M2c3h3UDFHVFo3dHVJUmNnLTVkOG5fX3dkbEtvaE1PcHZpbFYwd1hXZXBTSWZ5anVWV0tlcDJpTkM3V3dIczFJaWhOeVQ2bGpuX3d2V29zcHJiUDA?oc=5"
-    },
-    {
-      "date": "2026-12-06",
-      "source": "MindBodyGreen",
-      "category": "研究",
-      "title": "New Research Reveals A Little-Known Way Coffee Affects The Brain",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMTZvX0V2R2pFS0hkd0hoSktfNjVHMzRtdzdFQzhGT2tNS05aWTFBd0tiRVBLVi0wR0FQbmcxdmxGaWFhNl9ManlvR0NnSzZNV1Y0ZVJmVUplLU4xZXdkNzFmSTFxTEYwSWJyMGFkT0k2UzJqUC0wSDRoLTJmc21NMHVVaVZxVmhOYVVSZENJb0k5MjdIMFhHV0tCWWtGZUNHTGhxOWtxRVZqel9zNlZtYkJEOUp1MXRtdzN6M211OXNPV1Vi?oc=5"
     }
   ],
   "sources": [
