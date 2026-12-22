@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-22T11:59:30+08:00",
-  "snapshot_date": "2026-12-22",
-  "edition": "第 1 期",
-  "next_update": "2026-12-23T08:00:00+08:00",
-  "lead": "阿拉比卡在 272 美分/磅附近的五个月低位企稳；气候研究警告咖啡品质溢价承压；新品种与育种管线活跃；消费端 flat white 搜索热度大涨。",
+  "generated_at": "2026-12-23T02:08:57+08:00",
+  "snapshot_date": "2026-12-23",
+  "edition": "第 9 期",
+  "next_update": "2026-12-24T08:00:00+08:00",
+  "lead": "2026-12-23 自动更新：阿拉比卡 280.60 美分/磅（+2.28%）· 罗布斯塔 2,617 美元/吨（+0.38%）；搜索热度第一 瑰夏；12 篇论文 · 24 条新闻。",
   "overview": [
     {
       "label": "阿拉比卡 · ICE Coffee C 主力",
-      "value": "272.65",
+      "value": "280.60",
       "unit": "美分/磅",
-      "delta": "+0.72%",
+      "delta": "+2.28%",
       "dir": "up",
-      "note": "12-15 · 月 -1.0% / 年 -22.7%"
+      "note": "12-23 · 前收 274.35"
     },
     {
       "label": "罗布斯塔 · ICE 主力",
@@ -19,27 +19,27 @@
       "unit": "美元/吨",
       "delta": "+0.38%",
       "dir": "up",
-      "note": "12-15 · 结算 2,607"
+      "note": "12-23 · 前收 —"
     },
     {
       "label": "搜索热度第一",
       "value": "瑰夏",
-      "unit": "Geisha · 指数 100",
-      "delta": "+14%",
-      "dir": "up",
+      "unit": "Geisha · 指数 0",
+      "delta": "-50%",
+      "dir": "down",
       "note": "周环比"
     },
     {
       "label": "本期收录",
       "value": "6 个",
-      "unit": "品种动态 · 8 篇论文 · 16 条新闻",
+      "unit": "品种动态 · 12 篇论文 · 24 条新闻",
       "delta": "",
       "dir": "flat",
       "note": "每天 08:00 更新"
     }
   ],
   "search_heat": {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "method": "综合指数 0–100：以 Google Trends 关键词相对热度为主、维基百科近 7 日浏览量为校准，最高者记为 100。首次快照为编辑整理，自动更新脚本将按同一口径重算。",
     "items": [
       {
@@ -51,11 +51,11 @@
         "category": "品种",
         "note": "巴拿马 / 埃塞俄比亚；竞拍与精品咖啡的常青话题",
         "trend": [
-          1,
           2,
           0,
           3,
           0,
+          1,
           1
         ]
       },
@@ -68,7 +68,6 @@
         "category": "产区",
         "note": "埃塞俄比亚标志性产区，柑橘花香调",
         "trend": [
-          133,
           139,
           137,
           148,
@@ -122,7 +121,6 @@
         "category": "产区",
         "note": "牙买加经典名品，礼品需求稳定",
         "trend": [
-          72,
           77,
           84,
           66,
@@ -158,7 +156,6 @@
         "category": "产区",
         "note": "夏威夷单一产区，旅游与礼品场景",
         "trend": [
-          48,
           81,
           83,
           60,
@@ -176,7 +173,6 @@
         "category": "商品",
         "note": "猎奇搜索仍多，热度持续回落",
         "trend": [
-          1403,
           1423,
           1481,
           1447,
@@ -207,17 +203,17 @@
         "rank": 10,
         "name": "铁皮卡",
         "en": "Typica",
-        "score": 0,
+        "score": 1,
         "wow": -62,
         "category": "品种",
         "note": "古老原生种，科普与育种话题",
         "trend": [
-          13,
           3,
           7,
           1,
           7,
-          10
+          10,
+          15
         ]
       }
     ],
@@ -309,17 +305,17 @@
     }
   ],
   "futures": {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "headline": "阿拉比卡徘徊五个月低位，罗布斯塔小幅走高",
     "quotes": [
       {
         "id": "arabica",
         "name": "阿拉比卡 · ICE 咖啡 C 主力",
         "short": "Arabica C",
-        "price": 287.8,
+        "price": 280.6,
         "unit": "美分/磅",
-        "change": "+4.71%",
-        "change_abs": "+12.95",
+        "change": "+2.28%",
+        "change_abs": "+6.25",
         "dir": "up",
         "month": "-1.0%",
         "year": "-22.7%",
@@ -328,7 +324,8 @@
           397.5
         ],
         "range_label": "242.70 – 397.50",
-        "note": "前收 270.70 · 历史最高 440.85（2025-02）"
+        "note": "前收 274.35 · 历史最高 440.85（2025-02）",
+        "prev_close": 274.35
       },
       {
         "id": "robusta",
@@ -480,6 +477,14 @@
   ],
   "news": [
     {
+      "date": "2026-12-22",
+      "source": "www.kera.org",
+      "category": "行业",
+      "title": "A thriving coffee culture takes hold in North Texas",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DTUVhVTdzR2NUUlF0RjF6WmtjeEdNNHFDSDZWWGpySWFibzdoenVOSzFsaEFsUkZaRjNnck4wM240UkVMeFJoQkwxbVVSRUV3a1BNamNKSVpGUl9OdHM3OUJueFNCSlhRempj?oc=5"
+    },
+    {
       "date": "2026-12-21",
       "source": "36Kr",
       "category": "行业",
@@ -497,11 +502,11 @@
     },
     {
       "date": "2026-12-19",
-      "source": "NCTV17",
+      "source": "NewsBreak: Local News & Alerts",
       "category": "行业",
-      "title": "New 7 Brew Warrenville drive-thru serves 20,000+ coffee combos",
+      "title": "Coffee Now Costs More Than $9 a Pound, Double What It Cost in 2020",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1prclpDaEhlVlp5UmZpOEhta1JELUJ1eF9reDRhbmdhM1FIaWpVYUg4VUJQRHNmYm9xUUhtUzRxSmVWdmV1QzhYMTdrblhVNTBwQ3lzczdIRnZobHp5SGxFVldrOTJkbnpreXQ1TjcwZFJMcHJwTzFTbGpxMG8yZXhGSVFNRjduXzQ4SFpPWlBJdWF5UWF3U21lY0hRdnVCcEd2NtIBqgFBVV95cUxNZE1GZkpkSUNnX0NDTG0zSndlMi0xcGhjYlRIbFBHYnNITEl0anVLbmJldU5BQkk0QWRXX1hMZkZXS0hieUFfdGRWT1lGbHlJaXBrMElkbzI1bUZPR1BFeXZDMDBDU1oxeGlpTzRwcWxqdmlvVHhXeS03VUNSR1Y3NWR4NE53SXpfSkZkVHZsMTV3eE1qTnlrNk9ISmpQazFIVUMxengtS3I1Zw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeFNnbDlHTjdCSHlPRHl1NG9VMkdYdEpTeVI2bm0wWGRjTUluMTdmdlpTZUVyLVlGOWZCc0t0OU12MjJ4SlU3bXdlZkZiYUlkakt4Z2JhYWNPblVMRDFEUXZnZExWX2NjRExWSk54d0lTSjQ4MzlCWVdTcmVmQXJwZmd5Y0RZbU9kaWR1M1JlcFVsQXZyTGpad00yWFc2RHM1ZzB4aDdJeExxajBjVFdsSU16MnpfeDFVM0pENW5ZVmVkZ0E0c1I0OE1qLW5DbmtHb0E?oc=5"
     },
     {
       "date": "2026-12-18",
@@ -576,6 +581,14 @@
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaFc3M056MXdoWFVQRjlVek53UWRGZkFaaWRyZnBuekxNZlI3SWZkNVUtczBPbEJ4YkJ2SVA5VkZxLW9OSWNnank4U3BnUHhlOV9YdnNsbFppaDJTUWVPejFfWGhBNFplRFduVTdsNU5fOTdsMm1wUkRvWDJNSG5YSk11UGwyaHRPcnNFYkxNckJlQWx1NzlMSkNNUnI1dXpHSjhMczBVQnNEaGE4ZmRyX2dCeXBvUHROMXR1MWM4V0xKNUxaZWc?oc=5"
     },
     {
+      "date": "2026-12-17",
+      "source": "Health.com",
+      "category": "行业",
+      "title": "4 Ways Drinking Coffee May Affect Your Skin",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82SEFqSGM5emZHNVExRWNSTzRuYVFVTU9aNFBmRkQ2aERKek9EN3JucVpXMmllakV1eGRSUHo3ZVZCdzY5V0lyVFIxbDNqQ3RLdUdVYWNnVXhiS005TUZUOWh5MGhtZXJ2a3JN?oc=5"
+    },
+    {
       "date": "2026-12-16",
       "source": "Voyage ATL",
       "category": "行业",
@@ -590,14 +603,6 @@
       "title": "The wellness economy is creating a new market for coffee",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53OVBGWHdRVHowZDRHVlBaa0V6ZEYxSk5oSVpBeGVIQWo5YW95bWxCblk4TXJYWHlLczRzZkFCVWNHbVVhX0pPNzFjMDRULXFQQ3BxWW9YV2VpODdDMDFJX2gyUjYyZFRvYTJz?oc=5"
-    },
-    {
-      "date": "2026-12-16",
-      "source": "Nasdaq",
-      "category": "市场",
-      "title": "Dollar Weakness Spurs Short Covering in Coffee Futures",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNVdHZnV5VWw5YmUyOEdCRUtwamhuMjA3TkVkcEdDVVZvWDBsc3J5T2VjNDNDRWEwTFJrOFNXYUtOQllvbC1fWUNWZWZ4WlZKbGVCLVdGRGkwU1dpS3lwVnFSQlNNS0FjT0dTRmJsUHI3VURRMmtJcGZVdlBGcjJQSUFXTDVNUG5PaEdFUEZn?oc=5"
     },
     {
       "date": "2026-12-16",
@@ -617,11 +622,11 @@
     },
     {
       "date": "2026-12-15",
-      "source": "Yahoo Finance",
+      "source": "Nasdaq",
       "category": "市场",
       "title": "Coffee Prices Edge Higher on Mild Short Covering",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVg0UlFkRktNRk9XMUV2M1VuaFBkOXZhQS1LcXA3N2pkRzdrYXo4VzFpeE42dFNybTk3dnZzVi1NSE1DWDl6Qkd3Qlk2NTR0bHF1ZlJBci1LNUpVMWg0M19YaVRzQThqMXd5ZlFOMkhEeGgyZWNxYkE2b0s5RlFJelI1LS1zb3U5cm95TElZWVNNWXAwYzRFZFlnWmxFaW5IbGc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX0ozZmdwR0J3RVdpQWpLeFVjVnJOWlg3YXR5amZ0aG9hX2NHOFBxSXRYOE9lOU9reGIyRnIyQllmM2lRZzFnRUc4aTFIX0RDT25GWUh4NmdFZ3M5ZEx0b1VuaDlIUnFicS02Nld4TTI4UzJINW9UNFo0cEQwYWVPVjF4RQ?oc=5"
     },
     {
       "date": "2026-12-15",
@@ -662,14 +667,6 @@
       "title": "Study: how much we enjoy coffee depends on more than the quality of the bean",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16LXdhOTVkbW5Na3FZNEFyZjhwVFlHWlN1VkttYS02MmlqM2FJQnFQWnR1a0dJZ3hXYm9KbkVrekJCSVFyWGNYeUlraENnUlllS2JZblNsOUcxaTB6cFBaZ1pSZ1BEVWRJNk1zcnh0aFJmbXh0YmM3dEdPeGd0dw?oc=5"
-    },
-    {
-      "date": "2026-12-08",
-      "source": "Nasdaq",
-      "category": "行业",
-      "title": "Keurig's U.S. Coffee Sales Rise 2.7%: Is a Recovery Taking Hold?",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaTVlcmxkTTJfSnpOdWpJUV80RHA5ZWVKYm5SRTQ2RGZjTkhIOEw3T0JPWDdIckRNaDBjQU5uSUtBRVMyc29pX1JoblJTTkV4LWcxeEJoNXFMNDdEQTQtRDhuZVNzVl9VSXR1UnFtQlpjVzBIUElMNjNTZWdOYmJhdWdKMDA0dzFOWnNtMg?oc=5"
     }
   ],
   "sources": [
@@ -678,5 +675,12 @@
     "World Coffee Research · Scientific Reports · Frontiers in Plant Science · Nature Communications · European Heart Journal",
     "Google Trends 公开报道 · Wikimedia Pageviews · Crossref"
   ],
-  "disclaimer": "仅为公开信息汇总，不构成投资建议。数据快照 2026-12-15 08:00（北京时间）。"
+  "disclaimer": "仅为公开信息汇总，不构成投资建议。数据快照 2026-12-15 08:00（北京时间）。",
+  "last_run": {
+    "at": "2026-12-23T02:08:57+08:00",
+    "futures": true,
+    "news": true,
+    "papers": true,
+    "search_heat": true
+  }
 }
