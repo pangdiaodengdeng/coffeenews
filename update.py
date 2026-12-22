@@ -27,7 +27,7 @@ import sys
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -70,12 +70,37 @@ def _stooq_quote(symbol: str):
     prev_close = float(prev["Close"])
     if prev_close == 0:
         raise ValueError("stooq prev_close=0")
-    return {
-        "price": close,
-        "change_abs": close - prev_close,
-        "change_pct": (close - prev_close) / prev_close * 100.0,
-        "date": last.get("Date", ""),
-    }
+    try:
+        lastdate = datetime.strptime(last.get("Date", ""), "%Y-%m-%d")
+
+        def _pct(days: int):
+            target = (lastdate - timedelta(days=days)).strftime("%Y-%m-%d")
+            cand = [r for r in rows if r.get("Date") and r["Date"] <= target and r.get("Close")]
+            if not cand:
+                return None
+            c0 = float(cand[-1]["Close"])
+            return (close - c0) / c0 * 100.0 if c0 else None
+
+        tail = rows[-252:]
+        lows = [float(r["Close"]) for r in tail if r.get("Close")]
+        out = {
+            "price": close,
+            "change_abs": close - prev_close,
+            "change_pct": (close - prev_close) / prev_close * 100.0,
+            "date": last.get("Date", ""),
+            "month_pct": _pct(30),
+            "year_pct": _pct(365),
+            "low52": min(lows) if lows else None,
+            "high52": max(lows) if lows else None,
+        }
+        return out
+    except Exception:  # noqa: BLE001
+        return {
+            "price": close,
+            "change_abs": close - prev_close,
+            "change_pct": (close - prev_close) / prev_close * 100.0,
+            "date": last.get("Date", ""),
+        }
 
 
 def _yahoo_quote(symbol: str):
@@ -135,6 +160,14 @@ def update_futures(data: dict) -> bool:
         q["change_abs"] = ("+" if got["change_abs"] >= 0 else "") + "%.2f" % got["change_abs"]
         q["change"] = "%+.2f%%" % got["change_pct"]
         q["dir"] = "up" if got["change_pct"] >= 0 else "down"
+        q["prev_close"] = round(got["price"] - got["change_abs"], 2)
+        if got.get("month_pct") is not None:
+            q["month"] = "%+.1f%%" % got["month_pct"]
+        if got.get("year_pct") is not None:
+            q["year"] = "%+.1f%%" % got["year_pct"]
+        if got.get("low52") and got.get("high52"):
+            q["range52"] = [round(got["low52"], 2), round(got["high52"], 2)]
+        q["note"] = ("前收 %.2f · 历史最高 440.85（2025-02）" % q["prev_close"]) if qid == "arabica" else ("前收 %.0f" % q["prev_close"])
         changed = True
         print("  [futures] %s = %s (%s, %s)" % (qid, q["price"], q["change"], got["via"]))
     if changed:
@@ -339,6 +372,45 @@ def update_search_heat(data: dict) -> bool:
 # --------------------------------------------------------------------------- #
 # main
 # --------------------------------------------------------------------------- #
+def refresh_overview(data: dict) -> None:
+    """用最新抓到的数据重算首页四张速览卡片（否则卡片会一直停在首期数字）。"""
+    ov = data.get("overview") or []
+    qs = {x.get("id"): x for x in (data.get("futures") or {}).get("quotes", [])}
+    a, r = qs.get("arabica"), qs.get("robusta")
+    day = str(data.get("snapshot_date") or "")[5:]
+    if len(ov) > 0 and a:
+        ov[0]["value"] = "%.2f" % float(a.get("price") or 0)
+        ov[0]["delta"] = a.get("change") or ""
+        ov[0]["dir"] = a.get("dir") or "flat"
+        ov[0]["note"] = "%s · 前收 %s" % (day, a.get("prev_close", "—"))
+    if len(ov) > 1 and r:
+        ov[1]["value"] = "{:,.0f}".format(float(r.get("price") or 0))
+        ov[1]["delta"] = r.get("change") or ""
+        ov[1]["dir"] = r.get("dir") or "flat"
+        ov[1]["note"] = "%s · 前收 %s" % (day, r.get("prev_close", "—"))
+    items = (data.get("search_heat") or {}).get("items") or []
+    if len(ov) > 2 and items:
+        top = items[0]
+        ov[2]["value"] = top.get("name", "")
+        ov[2]["unit"] = "%s · 指数 %s" % (top.get("en", ""), top.get("score", ""))
+        w = top.get("wow", 0) or 0
+        ov[2]["delta"] = "%+d%%" % w
+        ov[2]["dir"] = "up" if w > 0 else ("down" if w < 0 else "flat")
+        ov[2]["note"] = "周环比"
+    if len(ov) > 3:
+        ov[3]["value"] = "%d 个" % len(data.get("varieties") or [])
+        ov[3]["unit"] = "品种动态 · %d 篇论文 · %d 条新闻" % (
+            len(data.get("papers") or []), len(data.get("news") or []))
+    if a and r:
+        data["lead"] = "%s 自动更新：阿拉比卡 %s 美分/磅（%s）· 罗布斯塔 %s 美元/吨（%s）；搜索热度第一 %s；%d 篇论文 · %d 条新闻。" % (
+            data.get("snapshot_date", ""), ov[0].get("value", ""), a.get("change", ""),
+            ov[1].get("value", ""), r.get("change", ""),
+            (items[0].get("name") if items else "-"), len(data.get("papers") or []), len(data.get("news") or []))
+
+
+EDITION_START = date(2026, 12, 15)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -349,27 +421,42 @@ def main() -> int:
     now = datetime.now(CST)
     print("咖啡情报日报 · 更新开始 %s" % now.strftime("%Y-%m-%d %H:%M:%S %z"))
 
+    results = {}
     if not args.no_network:
-        try:
-            update_futures(data)
-        except Exception as e:  # noqa: BLE001
-            warn("update_futures 异常: %s" % e)
-        try:
-            update_news(data)
-        except Exception as e:  # noqa: BLE001
-            warn("update_news 异常: %s" % e)
-        try:
-            update_papers(data)
-        except Exception as e:  # noqa: BLE001
-            warn("update_papers 异常: %s" % e)
-        try:
-            update_search_heat(data)
-        except Exception as e:  # noqa: BLE001
-            warn("update_search_heat 异常: %s" % e)
+        for name, fn in (("futures", update_futures), ("news", update_news),
+                         ("papers", update_papers), ("search_heat", update_search_heat)):
+            try:
+                results[name] = bool(fn(data))
+            except Exception as e:  # noqa: BLE001
+                results[name] = False
+                warn("%s 异常: %s" % (name, e))
 
-    data["generated_at"] = now.isoformat(timespec="seconds")
+    ok_count = sum(1 for v in results.values() if v)
+    if not args.no_network and ok_count == 0:
+        warn("所有数据源都失败：本次不改 snapshot_date / generated_at，保持原样，等下一次重试。")
+        warn("（先确认 runner 能出网；也可以 Actions → Run workflow 再试一次）")
+        return 1
+
+    # 只有真的抓到新数据，才推进日期 / 期号
     data["snapshot_date"] = now.strftime("%Y-%m-%d")
+    try:
+        data["edition"] = "第 %d 期" % ((now.date() - EDITION_START).days + 1)
+    except Exception:  # noqa: BLE001
+        pass
+    try:
+        refresh_overview(data)
+    except Exception as e:  # noqa: BLE001
+        warn("refresh_overview 异常: %s" % e)
+    data["generated_at"] = now.isoformat(timespec="seconds")
     data["next_update"] = (now + timedelta(days=1)).replace(hour=8, minute=0, second=0, microsecond=0).isoformat(timespec="seconds")
+    data["last_run"] = {
+        "at": now.isoformat(timespec="seconds"),
+        "futures": bool(results.get("futures")),
+        "news": bool(results.get("news")),
+        "papers": bool(results.get("papers")),
+        "search_heat": bool(results.get("search_heat")),
+    }
+    print("本轮结果: " + ", ".join("%s=%s" % (k, "ok" if v else "FAIL") for k, v in results.items()))
 
     text = json.dumps(data, ensure_ascii=False, indent=2)
     if args.dry_run:
@@ -382,7 +469,6 @@ def main() -> int:
     (ARCHIVE_DIR / (now.strftime("%Y-%m-%d") + ".json")).write_text(text + "\n", encoding="utf-8")
     print("已写入 %s（%d bytes）" % (DATA_PATH, len(text.encode("utf-8"))))
     return 0
-
 
 if __name__ == "__main__":
     raise SystemExit(main())

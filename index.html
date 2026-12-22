@@ -321,6 +321,7 @@
   <div class="container">
     <p><strong>咖啡情报日报 · Coffee Daily Brief</strong> — 每天 08:00（北京时间）自动更新。本页为离线单文件版，直接双击即可打开。</p>
     <p>数据来源：<span id="sourceLine">TradingEconomics · ICE · Barchart · MarketWatch · Daily Coffee News · Fresh Cup · Perfect Daily Grind · World Coffee Research · Scientific Reports · Nature · Google Trends 公开报道</span></p>
+    <p id="lastRunInfo"></p>
     <p class="disclaimer" id="disclaimer">仅为公开信息汇总，不构成投资建议。</p>
   </div>
 </footer>
@@ -618,6 +619,14 @@
       $('snapTime').textContent = parts[0] + '-' + parts[1] + '-' + parts[2] + ' 08:00';
     }
     $('disclaimer').textContent = DATA.disclaimer || '';
+    var lri = $('lastRunInfo');
+    if (lri) {
+      var lr = DATA.last_run;
+      if (lr) {
+        var mk = function (v) { return v ? '✓' : '✗'; };
+        lri.textContent = '最近一轮抓取 ' + (lr.at || '').replace('T', ' ').slice(0, 16) + '：期货 ' + mk(lr.futures) + ' · 新闻 ' + mk(lr.news) + ' · 论文 ' + mk(lr.papers) + ' · 热度 ' + mk(lr.search_heat);
+      } else { lri.textContent = ''; }
+    }
     var ha = $('heatAsOf'), fa = $('futuresAsOf');
     if (ha) ha.textContent = (DATA.search_heat && DATA.search_heat.as_of) || DATA.snapshot_date || '—';
     if (fa) fa.textContent = (DATA.futures && DATA.futures.as_of) || DATA.snapshot_date || '—';
