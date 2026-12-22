@@ -173,6 +173,24 @@
   .news-src{font-size:11px;color:var(--muted);white-space:nowrap}
   .news-cat{font-size:10px;background:var(--accent-soft);color:var(--accent-2);border-radius:999px;padding:1px 8px;margin-right:6px;vertical-align:1px}
 
+  /* 未读标记 */
+  .readbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 10px;font-size:12px;color:var(--muted)}
+  .readbar .unread-count{font-weight:700;color:var(--ink-2);font-variant-numeric:tabular-nums}
+  .readbar button{border:1px solid var(--line);background:var(--paper);color:var(--ink-2);border-radius:999px;padding:3px 11px;font-size:12px;cursor:pointer;line-height:1.5}
+  .readbar button:hover{border-color:var(--accent);color:var(--accent)}
+  .readbar button.active{background:var(--accent);border-color:var(--accent);color:#fff}
+  .readbar .legend{color:var(--muted);margin-left:auto}
+  .read-dot{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;border:2px solid var(--accent);background:var(--accent);color:#fff;font-size:10px;line-height:1;cursor:pointer;padding:0;flex:none;vertical-align:middle}
+  .read-dot.is-read{background:transparent;border-color:var(--line-2);color:var(--muted)}
+  .read-dot:hover{border-color:var(--accent-2)}
+  .paper .paper-side .read-dot{display:flex;margin:0 0 5px}
+  .news-head{display:flex;align-items:flex-start;gap:8px}
+  .news-head .read-dot{margin-top:3px}
+  .news-head .news-title{flex:1;min-width:0}
+  .paper.is-read,.news-item.is-read{opacity:.5}
+  .paper.is-read h3 a,.news-item.is-read .news-title{color:var(--muted)}
+  .empty-hint{font-size:14px;color:var(--muted);padding:14px 0}
+
   /* footer */
   .footer{margin-top:52px;border-top:1px solid var(--line);background:var(--paper-2);padding:26px 0 34px;font-size:12px;color:var(--muted)}
   .footer strong{color:var(--ink)}
@@ -203,7 +221,7 @@
 <header class="topbar">
   <div class="container topbar-inner">
     <a class="brand" href="#top" aria-label="咖啡情报日报 首页">
-      <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><ellipse cx="16" cy="16" rx="10" ry="14" transform="rotate(32 16 16)" stroke="currentColor" stroke-width="2.4"/><path d="M11 24C14 19 18 13 21 8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><ellipse cx="16" cy="16" rx="10" ry="14" transform="rotate(32 16 16)" stroke="currentColor" stroke-width="2.4" /><path d="M11 24C14 19 18 13 21 8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" /></svg>
       <span><span class="brand-name">咖啡情报日报</span><span class="brand-sub">Coffee Daily Brief</span></span>
     </a>
     <nav class="nav" aria-label="栏目导航">
@@ -240,7 +258,7 @@
       <div class="sec-head">
         <span class="sec-num">01</span>
         <div><h2>搜索量最高的咖啡豆</h2><p class="sec-sub">综合热度指数 0–100 · 近 7 日走势 · 周环比</p></div>
-        <div class="sec-meta">数据日期 2026-12-15<br>Google Trends / Wikimedia Pageviews</div>
+        <div class="sec-meta">数据日期 <span id="heatAsOf">—</span><br>Google Trends / Wikimedia Pageviews</div>
       </div>
       <div class="heat-wrap">
         <ol class="heat-list" id="heatList"></ol>
@@ -261,7 +279,7 @@
       <div class="sec-head">
         <span class="sec-num">03</span>
         <div><h2>咖啡豆期货价格</h2><p class="sec-sub">ICE 阿拉比卡（KC）· 罗布斯塔（RM）· 关键市场信号</p></div>
-        <div class="sec-meta">行情时间 2026-12-15 · 来源 TradingEconomics / ICE</div>
+        <div class="sec-meta">行情时间 <span id="futuresAsOf">—</span> · 来源 TradingEconomics / ICE</div>
       </div>
       <div class="futures-grid" id="futuresGrid"></div>
       <div class="futures-sub">
@@ -282,6 +300,7 @@
         <div><h2>咖啡技术论文</h2><p class="sec-sub">最新咖啡科学研究 · 农艺 · 品质 · 健康</p></div>
         <div class="sec-meta">共 <span id="paperCount2">0</span> 篇 · 按时间倒序</div>
       </div>
+      <div class="readbar" id="paperReadbar"></div>
       <div class="paper-list" id="paperList"></div>
     </section>
 
@@ -291,6 +310,7 @@
         <div><h2>咖啡行业新闻</h2><p class="sec-sub">Daily Coffee News · Fresh Cup · Perfect Daily Grind 等</p></div>
         <div class="sec-meta">近 3 周 · 按日期倒序</div>
       </div>
+      <div class="readbar" id="newsReadbar"></div>
       <div class="news-filters" id="newsFilters" role="group" aria-label="新闻分类筛选"></div>
       <div class="news-list" id="newsList"></div>
     </section>
@@ -414,29 +434,119 @@
     }).join('');
   }
 
+  // ------------------------------------------------------------------ 未读标记
+  var READ_KEY = 'coffee-read-v1';
+  var readSet = {};
+  try { JSON.parse(localStorage.getItem(READ_KEY) || '[]').forEach(function (k) { readSet[k] = 1; }); } catch (e) {}
+  var onlyUnread = { papers: false, news: false };
+  var currentNewsCat = '全部';
+
+  function isRead(link) { return !!readSet[link]; }
+  function saveRead() { try { localStorage.setItem(READ_KEY, JSON.stringify(Object.keys(readSet))); } catch (e) {} }
+  function setRead(link, v) { if (v) readSet[link] = 1; else delete readSet[link]; saveRead(); }
+
+  function readbarHTML(section, items) {
+    var total = items.length;
+    var unread = 0;
+    for (var i = 0; i < items.length; i++) { if (!isRead(items[i].link)) unread++; }
+    return '<span class="unread-count">未读 ' + unread + ' / ' + total + '</span>' +
+      '<button type="button" data-read-act="only-unread" class="' + (onlyUnread[section] ? 'active' : '') + '">' + (onlyUnread[section] ? '✓ 只看未读' : '只看未读') + '</button>' +
+      '<button type="button" data-read-act="all-read">全部标为已读</button>' +
+      '<button type="button" data-read-act="all-unread">全部标为未读</button>' +
+      '<span class="legend">● 未读 · ✓ 已读（点圆点切换；点标题自动标为已读）</span>';
+  }
+
+  function allRead(section, v) {
+    var arr = section === 'papers' ? DATA.papers : DATA.news;
+    for (var i = 0; i < arr.length; i++) { if (v) readSet[arr[i].link] = 1; else delete readSet[arr[i].link]; }
+    saveRead();
+  }
+
+  function bindReadbar(barId, section) {
+    var bar = $(barId);
+    if (!bar) return;
+    Array.prototype.forEach.call(bar.querySelectorAll('button'), function (b) {
+      b.addEventListener('click', function () {
+        var act = b.getAttribute('data-read-act');
+        if (act === 'only-unread') onlyUnread[section] = !onlyUnread[section];
+        else if (act === 'all-read') allRead(section, true);
+        else if (act === 'all-unread') allRead(section, false);
+        rerenderRead();
+      });
+    });
+  }
+
+  function rerenderRead() {
+    renderPapers();
+    renderNews();
+    renderNewsReadbar();
+    renderPaperReadbar();
+  }
+
+  function renderPaperReadbar() {
+    $('paperReadbar').innerHTML = readbarHTML('papers', DATA.papers);
+    bindReadbar('paperReadbar', 'papers');
+  }
+
+  function renderNewsReadbar() {
+    var base = DATA.news.filter(function (n) { return currentNewsCat === '全部' || n.category === currentNewsCat; });
+    $('newsReadbar').innerHTML = readbarHTML('news', base);
+    bindReadbar('newsReadbar', 'news');
+  }
+
   function renderPapers() {
-    $('paperList').innerHTML = DATA.papers.map(function (p) {
-      return '<article class="paper">' +
-        '<div><span class="field">' + esc(p.field) + '</span><span class="pdate">' + esc(p.date) + '</span></div>' +
+    var all = DATA.papers;
+    var items = all.filter(function (p) { return !onlyUnread.papers || !isRead(p.link); });
+    $('paperList').innerHTML = items.length ? items.map(function (p) {
+      var rd = isRead(p.link);
+      return '<article class="paper' + (rd ? ' is-read' : '') + '">' +
+        '<div class="paper-side">' +
+          '<button class="read-dot' + (rd ? ' is-read' : '') + '" type="button" data-read-key="' + esc(p.link) + '" title="' + (rd ? '已读 · 点击标为未读' : '未读 · 点击标为已读') + '" aria-label="' + (rd ? '已读，点击标为未读' : '未读，点击标为已读') + '">' + (rd ? '✓' : '●') + '</button>' +
+          '<span class="field">' + esc(p.field) + '</span><span class="pdate">' + esc(p.date) + '</span>' +
+        '</div>' +
         '<div><h3><a href="' + esc(p.link) + '" target="_blank" rel="noopener">' + esc(p.title) + '</a></h3>' +
         '<span class="en">' + esc(p.title_en) + '</span>' +
         '<p>' + esc(p.summary) + ' <span class="journal">' + esc(p.journal) + '</span></p></div>' +
         '</article>';
-    }).join('');
+    }).join('') : '<p class="empty-hint">没有未读论文 🎉 点「只看未读」取消筛选可看全部。</p>';
+    Array.prototype.forEach.call($('paperList').querySelectorAll('.read-dot'), function (b) {
+      b.addEventListener('click', function (ev) {
+        ev.stopPropagation();
+        setRead(b.getAttribute('data-read-key'), !isRead(b.getAttribute('data-read-key')));
+        rerenderRead();
+      });
+    });
+    Array.prototype.forEach.call($('paperList').querySelectorAll('h3 a'), function (aa) {
+      aa.addEventListener('click', function () { setRead(aa.getAttribute('href'), true); rerenderRead(); });
+    });
     $('paperCount').textContent = DATA.papers.length;
     $('paperCount2').textContent = DATA.papers.length;
   }
 
-  function renderNews(cat) {
-    var items = DATA.news.filter(function (n) { return !cat || cat === '全部' || n.category === cat; });
-    $('newsList').innerHTML = items.map(function (n) {
-      return '<article class="news-item">' +
+  function renderNews() {
+    var base = DATA.news.filter(function (n) { return currentNewsCat === '全部' || n.category === currentNewsCat; });
+    var items = base.filter(function (n) { return !onlyUnread.news || !isRead(n.link); });
+    $('newsList').innerHTML = items.length ? items.map(function (n) {
+      var rd = isRead(n.link);
+      return '<article class="news-item' + (rd ? ' is-read' : '') + '">' +
         '<span class="news-date">' + esc(n.date) + '</span>' +
-        '<div><a class="news-title" href="' + esc(n.link) + '" target="_blank" rel="noopener"><span class="news-cat">' + esc(n.category) + '</span>' + esc(n.title) + '</a>' +
+        '<div><div class="news-head">' +
+          '<button class="read-dot' + (rd ? ' is-read' : '') + '" type="button" data-read-key="' + esc(n.link) + '" title="' + (rd ? '已读 · 点击标为未读' : '未读 · 点击标为已读') + '" aria-label="' + (rd ? '已读，点击标为未读' : '未读，点击标为已读') + '">' + (rd ? '✓' : '●') + '</button>' +
+          '<a class="news-title" href="' + esc(n.link) + '" target="_blank" rel="noopener"><span class="news-cat">' + esc(n.category) + '</span>' + esc(n.title) + '</a></div>' +
         '<p class="news-sum">' + esc(n.summary) + '</p></div>' +
         '<span class="news-src">' + esc(n.source) + '</span>' +
         '</article>';
-    }).join('');
+    }).join('') : '<p class="empty-hint">没有未读新闻 🎉 点「只看未读」取消筛选可看全部。</p>';
+    Array.prototype.forEach.call($('newsList').querySelectorAll('.read-dot'), function (b) {
+      b.addEventListener('click', function (ev) {
+        ev.stopPropagation();
+        setRead(b.getAttribute('data-read-key'), !isRead(b.getAttribute('data-read-key')));
+        rerenderRead();
+      });
+    });
+    Array.prototype.forEach.call($('newsList').querySelectorAll('.news-title'), function (aa) {
+      aa.addEventListener('click', function () { setRead(aa.getAttribute('href'), true); rerenderRead(); });
+    });
   }
 
   function initNewsFilters() {
@@ -449,10 +559,15 @@
       btn.addEventListener('click', function () {
         Array.prototype.forEach.call($('newsFilters').querySelectorAll('.filter-btn'), function (b) { b.classList.remove('active'); });
         btn.classList.add('active');
-        renderNews(btn.getAttribute('data-cat'));
+        currentNewsCat = btn.getAttribute('data-cat');
+        renderNews();
+        renderNewsReadbar();
       });
     });
-    renderNews('全部');
+    currentNewsCat = '全部';
+    renderNews();
+    renderNewsReadbar();
+    renderPaperReadbar();
     $('newsCount').textContent = DATA.news.length;
   }
 
@@ -503,6 +618,9 @@
       $('snapTime').textContent = parts[0] + '-' + parts[1] + '-' + parts[2] + ' 08:00';
     }
     $('disclaimer').textContent = DATA.disclaimer || '';
+    var ha = $('heatAsOf'), fa = $('futuresAsOf');
+    if (ha) ha.textContent = (DATA.search_heat && DATA.search_heat.as_of) || DATA.snapshot_date || '—';
+    if (fa) fa.textContent = (DATA.futures && DATA.futures.as_of) || DATA.snapshot_date || '—';
     updateStaleBanner();
   }
 
