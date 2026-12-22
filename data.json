@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T09:02:19+08:00",
-  "snapshot_date": "2026-12-21",
+  "generated_at": "2026-12-22T11:59:30+08:00",
+  "snapshot_date": "2026-12-22",
   "edition": "第 1 期",
-  "next_update": "2026-12-22T08:00:00+08:00",
+  "next_update": "2026-12-23T08:00:00+08:00",
   "lead": "阿拉比卡在 272 美分/磅附近的五个月低位企稳；气候研究警告咖啡品质溢价承压；新品种与育种管线活跃；消费端 flat white 搜索热度大涨。",
   "overview": [
     {
@@ -39,7 +39,7 @@
     }
   ],
   "search_heat": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "method": "综合指数 0–100：以 Google Trends 关键词相对热度为主、维基百科近 7 日浏览量为校准，最高者记为 100。首次快照为编辑整理，自动更新脚本将按同一口径重算。",
     "items": [
       {
@@ -52,28 +52,29 @@
         "note": "巴拿马 / 埃塞俄比亚；竞拍与精品咖啡的常青话题",
         "trend": [
           1,
-          1,
           2,
           0,
           3,
-          0
+          0,
+          1
         ]
       },
       {
         "rank": 2,
         "name": "耶加雪菲",
         "en": "Yirgacheffe",
-        "score": 9,
-        "wow": 11,
+        "score": 8,
+        "wow": -74,
         "category": "产区",
         "note": "埃塞俄比亚标志性产区，柑橘花香调",
         "trend": [
-          107,
           133,
           139,
           137,
           148,
-          141
+          141,
+          93,
+          35
         ]
       },
       {
@@ -117,16 +118,17 @@
         "name": "蓝山",
         "en": "Blue Mountain",
         "score": 5,
-        "wow": -8,
+        "wow": 14,
         "category": "产区",
         "note": "牙买加经典名品，礼品需求稳定",
         "trend": [
-          85,
           72,
           77,
           84,
           66,
-          72
+          72,
+          67,
+          82
         ]
       },
       {
@@ -151,17 +153,18 @@
         "rank": 7,
         "name": "科纳",
         "en": "Kona",
-        "score": 4,
-        "wow": 59,
+        "score": 5,
+        "wow": 44,
         "category": "产区",
         "note": "夏威夷单一产区，旅游与礼品场景",
         "trend": [
           48,
-          48,
           81,
           83,
           60,
-          59
+          59,
+          56,
+          69
         ]
       },
       {
@@ -169,16 +172,17 @@
         "name": "猫屎咖啡",
         "en": "Kopi Luwak",
         "score": 100,
-        "wow": -8,
+        "wow": -4,
         "category": "商品",
         "note": "猎奇搜索仍多，热度持续回落",
         "trend": [
-          1416,
           1403,
           1423,
           1481,
           1447,
-          1392
+          1392,
+          1372,
+          1344
         ]
       },
       {
@@ -203,17 +207,17 @@
         "rank": 10,
         "name": "铁皮卡",
         "en": "Typica",
-        "score": 1,
+        "score": 0,
         "wow": -62,
         "category": "品种",
         "note": "古老原生种，科普与育种话题",
         "trend": [
-          12,
           13,
           3,
           7,
           1,
-          7
+          7,
+          10
         ]
       }
     ],
@@ -305,17 +309,17 @@
     }
   ],
   "futures": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "headline": "阿拉比卡徘徊五个月低位，罗布斯塔小幅走高",
     "quotes": [
       {
         "id": "arabica",
         "name": "阿拉比卡 · ICE 咖啡 C 主力",
         "short": "Arabica C",
-        "price": 279.3,
+        "price": 287.8,
         "unit": "美分/磅",
-        "change": "+1.62%",
-        "change_abs": "+4.45",
+        "change": "+4.71%",
+        "change_abs": "+12.95",
         "dir": "up",
         "month": "-1.0%",
         "year": "-22.7%",
@@ -476,12 +480,28 @@
   ],
   "news": [
     {
-      "date": "2026-12-18",
-      "source": "Barchart.com",
-      "category": "市场",
-      "title": "Brazilian Real Strength Pushes Coffee Prices Higher",
+      "date": "2026-12-21",
+      "source": "36Kr",
+      "category": "行业",
+      "title": "First-Ever 0.48% Month-on-Month Store Count Decline Marks Tea & Coffee Industry’s Official Entry into Volume Shrinking Era | November Tea & Coffee Industry Report Released",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3p2bHR2WWZHZ0ZwV3BUSjRJRGRRalB6dzMzZWF4VWpMbnFPb3dmV3pCQmZBNjZ2UHZTblR4bWl6U09VeFFYdE16WkxuTXl0R3ZGRzFoelhTYWthYzQyZWhBbXZSeE5SVzhRV3RXTFlsZUhkQl9CLTl6QVdCXzR3ZjRxX1dSM1IzajVHTmR3dHdNZkY4anlaWjFIdw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NVGhKMUhfRWZKbjdPT0hFS1pIQUhPMzRyd0VSUnB4S0hRdjluOVBQMDU4c1NJdHRzLU80LThjaWZDajhtN2NIenpBTnpKZ3NMc0E0?oc=5"
+    },
+    {
+      "date": "2026-12-20",
+      "source": "StyleBlueprint",
+      "category": "行业",
+      "title": "Byway Coffee’s Airstream Trailers Are Showing Up Everywhere. And That’s Exactly the Point",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14WWJRZkI5a3psQjZXUDBKbjlqRHZ4YzBFY1ZpenpCdHYtNy10QldJcFB2VFFjd3NvMlR5UGhEUUxObk9KbFB1MlZhTS1xYWhBanZ2X3ByVmpYNjF5bjZ2c3hfcE1LbzlaaS01VWxhenU?oc=5"
+    },
+    {
+      "date": "2026-12-19",
+      "source": "NCTV17",
+      "category": "行业",
+      "title": "New 7 Brew Warrenville drive-thru serves 20,000+ coffee combos",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1prclpDaEhlVlp5UmZpOEhta1JELUJ1eF9reDRhbmdhM1FIaWpVYUg4VUJQRHNmYm9xUUhtUzRxSmVWdmV1QzhYMTdrblhVNTBwQ3lzczdIRnZobHp5SGxFVldrOTJkbnpreXQ1TjcwZFJMcHJwTzFTbGpxMG8yZXhGSVFNRjduXzQ4SFpPWlBJdWF5UWF3U21lY0hRdnVCcEd2NtIBqgFBVV95cUxNZE1GZkpkSUNnX0NDTG0zSndlMi0xcGhjYlRIbFBHYnNITEl0anVLbmJldU5BQkk0QWRXX1hMZkZXS0hieUFfdGRWT1lGbHlJaXBrMElkbzI1bUZPR1BFeXZDMDBDU1oxeGlpTzRwcWxqdmlvVHhXeS03VUNSR1Y3NWR4NE53SXpfSkZkVHZsMTV3eE1qTnlrNk9ISmpQazFIVUMxengtS3I1Zw?oc=5"
     },
     {
       "date": "2026-12-18",
@@ -493,19 +513,35 @@
     },
     {
       "date": "2026-12-18",
+      "source": "Barchart.com",
+      "category": "市场",
+      "title": "Brazilian Real Strength Pushes Coffee Prices Higher",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3p2bHR2WWZHZ0ZwV3BUSjRJRGRRalB6dzMzZWF4VWpMbnFPb3dmV3pCQmZBNjZ2UHZTblR4bWl6U09VeFFYdE16WkxuTXl0R3ZGRzFoelhTYWthYzQyZWhBbXZSeE5SVzhRV3RXTFlsZUhkQl9CLTl6QVdCXzR3ZjRxX1dSM1IzajVHTmR3dHdNZkY4anlaWjFIdw?oc=5"
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Amherst Indy",
+      "category": "行业",
+      "title": "How Much Does a Small Cup of Coffee Cost in Amherst?",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ2FzTWNCbkhSeVV4ZUhBYks0d1B6VFc2VXFXUjlDWjlNUTU0WFI2MFloOG1EekJjX19QME9pYXF4YlVpOUM2VWtDdXk1czk3RkpwVERoVzBlNjFhZHhNZzFpQk9JY1lISWxCZ1VCMkpsZE9uX3I5c1Y1QmdEQmtQLUM5OEMwbV9QVmxIZVMtamI0U0V5cHc?oc=5"
+    },
+    {
+      "date": "2026-12-18",
+      "source": "TradingView",
+      "category": "市场",
+      "title": "Expectations of Reduced Brazil Coffee Exports Boost Prices",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2E3NE5QNmloMS1meFRSZUtPQVFpUHYwLWdENmF2WXhadXVRa2ozV2tNSjJuU3prM0h2NWdTZGpzQmVLR0psWGxvSEc5azBmVUxHbDFZX3liY2ZqWlVKY192aFhDRlB3ODVheVdWQUNUWDM5WF96NUozTnJZbXBrYWxvNE9XalJiRVQ5T1BUNGVvTHY5czI3THl6aDV4S1V1MGpFTkxEVmRiY3NiQmRtSTAzMENYbTg?oc=5"
+    },
+    {
+      "date": "2026-12-18",
       "source": "Fortune",
       "category": "市场",
       "title": "‘We have priced and we will price’: After Nestlé told investors it would shrink coffee packs, Nespresso fans say pods taste watered down",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mbml2NmxyQWd5S1QtRU11blVtY2VHUmNjcFFrS0lwcFQxZUZEQXFFY0diVWNveU40clpmNnJfSnd6R25xWlZBaHlQUWQ5X3BpOXhrOWhIdUFMOW1CVGJLM3g1WkJqLVcxZUVDbFRWYzloSGhHODFHUUVqaDFLbkk?oc=5"
-    },
-    {
-      "date": "2026-12-18",
-      "source": "Perfect Daily Grind",
-      "category": "市场",
-      "title": "Coffee News Recap, 18 Dec: Robusta prices slip to three-year low following Vietnam harvest prediction, MENA coffee market grows over 8% & other stories",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lSW0wLW1PRm1sWUYxd2Qta1NLREFtVEhxckNRWU40UWo4bjgyVGpnTVVPMXRWbmlkOGNNSEdNNzVXR1cyQkRaZG1lMld4S3BZUFNxVEVtQWZhOXhISl9qQXFDZFNZZ18wUFA0QXVxaGhSeFJJYnVUZXBrQncwZw?oc=5"
     },
     {
       "date": "2026-12-17",
@@ -525,19 +561,11 @@
     },
     {
       "date": "2026-12-17",
-      "source": "Daily Coffee News by Roast Magazine",
+      "source": "www.stonex.com",
       "category": "市场",
-      "title": "Sustainable Harvest Bringing Let’s Talk Coffee to Guatemala in 2027",
+      "title": "Arabica Coffee Prices Down On Supply From Producing Countries, Showers in Brazil",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN3gyT1J6QUdfYXJCRzg3NXFFeFZvUUlnZF9PUjMzaGZTWW9JdS1leHl2eTVtcUk5TzhCbTFDVnBaUV9ZOE5XX0pfZ2VKLWhFa0lqZGV1NDNSSldLX3hBOUc1MzRaRzRQSkFLU2hKTjlVaUxNbXpmY1JkeVpmdEZqME8tTm9CWXlrVGFMUTlBVGY2YVZ5aE5XZDhSbDZGLTJheGRPZFpLNU9QUQ?oc=5"
-    },
-    {
-      "date": "2026-12-17",
-      "source": "Daily Coffee News by Roast Magazine",
-      "category": "市场",
-      "title": "Global Coffee Market Outlook: Record Production, Persistent Risks",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTXBGcmE4OXgzcjc3Nm51N0lxdjB1b24wUlJ3Rk0ySlJ3N2h3MEdCU0UtYjNjZmtPSWtvRTcwR0FPaWdmTC03RXJxVC0wekViTFJ2Qkw5YWJzbEJKZXNjdUo3SlRyOWtlSkNvR3NOTTBaZ01zOHRqb01BSHJFUjh1N0hZTWNobXQySDNCNzJtNG9BaDdJQUFad0U4X1owVjZEaWE0RWt3?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZExnd0ZkcldRLWtSQnkwOTBoTnVZRF9RWkVueU83MHZZeG9wenNRMVNHOTNIUFhwczloTnZFU0FrUnFuNTFKWE9yMjJhYnhMQTB0ZU1ESEd0TXczMkdpUmxJd0pqLWJNblVpbHNqdE5qWDYxVm5TQXk3Mi1iNllQQ1dFRE9zUmJzVTZKTjRMaXRjMFRtam9ld01ZN0ZZTnFMT3BZV2toZEF0cVlld2VhN3VkbXk5RDVNdVE?oc=5"
     },
     {
       "date": "2026-12-17",
@@ -565,11 +593,11 @@
     },
     {
       "date": "2026-12-16",
-      "source": "TradingView",
+      "source": "Nasdaq",
       "category": "市场",
-      "title": "Arabica Coffee Prices Pressured as Supply Concerns Ease",
+      "title": "Dollar Weakness Spurs Short Covering in Coffee Futures",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVGt2cTFMTjBOd3RoTHJtTDhpODhORGlOTk9iVmdleVk1WUItLVM4RlBNX3JjT3RPcnp5ZmNCZWE4QW1FMkx0Q1NlVWgxU3hwb184Z3M4cEJnRHVpYWpWaHA2RDFqbkNneTl6dEN1VUxGNlhtOFY4anljOHp3b1FmSVZCVFBSdjRFMWlfRS1hWU5tNWdqLXc3SG1LSmxnX2Mwb25PVWhDMVZJOG11LVdCcW9uT0k?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNVdHZnV5VWw5YmUyOEdCRUtwamhuMjA3TkVkcEdDVVZvWDBsc3J5T2VjNDNDRWEwTFJrOFNXYUtOQllvbC1fWUNWZWZ4WlZKbGVCLVdGRGkwU1dpS3lwVnFSQlNNS0FjT0dTRmJsUHI3VURRMmtJcGZVdlBGcjJQSUFXTDVNUG5PaEdFUEZn?oc=5"
     },
     {
       "date": "2026-12-16",
@@ -589,11 +617,11 @@
     },
     {
       "date": "2026-12-15",
-      "source": "Nasdaq",
+      "source": "Yahoo Finance",
       "category": "市场",
-      "title": "Coffee Prices Pressured by Adequate Brazilian Rainfall Last Week",
+      "title": "Coffee Prices Edge Higher on Mild Short Covering",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaENtTkN5SktBVEJmY1VjSVNmamJHV1h1aGJYVS14NTh6LWkwSE1uVWtFUG4zX2x4Yzc5T2VtRHlqb3VoU0lmSG1JRHpXVWhBQlFUam1QX2FsT29EYmJ6T2M0SGtQVXJZaExUcG9MaDFmT1hiNzd3dldyUE1wOEQzZFIzUFAxV0tHRWp4cEJxTXlPTnppWUhNNHBmVQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVg0UlFkRktNRk9XMUV2M1VuaFBkOXZhQS1LcXA3N2pkRzdrYXo4VzFpeE42dFNybTk3dnZzVi1NSE1DWDl6Qkd3Qlk2NTR0bHF1ZlJBci1LNUpVMWg0M19YaVRzQThqMXd5ZlFOMkhEeGgyZWNxYkE2b0s5RlFJelI1LS1zb3U5cm95TElZWVNNWXAwYzRFZFlnWmxFaW5IbGc?oc=5"
     },
     {
       "date": "2026-12-15",
@@ -605,35 +633,19 @@
     },
     {
       "date": "2026-12-14",
-      "source": "Comunicaffe International",
-      "category": "行业",
-      "title": "Kenya’s coffee industry at a pivotal moment: building value at origin and mapping the country’s flavour diversity",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZjRxU3VsVTExbDBvUE0wMzlQVWZrbURzeG9CTHVRV3dOU2QybVNJUUhjZ2tVeFJNeVJRNWRKRElsVEFiYlA4QzU2WExRS2RlZlJ0OUhIbUJlZ2dSMDhQaG4zUkhTLUdCNmlDQ2NvZzNXT2s5RmlQeUFKWHloZGdWY2RTV1pmSUJ3UFFPS1hILVNVdTNYVTlmVVlzb1QtU3VlM0UySXNUeDJKQ0JBNWpxMnhBU2hYWTNaR2lz?oc=5"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "The Virginian-Pilot",
-      "category": "行业",
-      "title": "NFL legend Kam Chancellor tackles the coffee business",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iaWEzQk44T25EYmxKYkU1bXFnNDNCdWJ6QWlnR2VKbDl1dktkZXlYTkZFR3FIVHhYUzd3X1N3SlVITkVodUpJU0Fpa0tmbXRUcmdpUER6LTZtRTRmQ3NYNThFMzdndkhsQ3Y5MG9fdzRMcXZ0eTQ5U0NRbjY?oc=5"
-    },
-    {
-      "date": "2026-12-14",
-      "source": "www.stonex.com",
-      "category": "市场",
-      "title": "Arabica Coffee Prices Up Sharply on Speculators",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZWpZeDVVYXZNaGlsRmd2UXcwYnBvR0UyaGp0RHZwUGhBckdVck8wUzdndDM1SzJkblN5VzFnUnZTbjZYazIzZkVCU3BIRjFKYnl3Tlhma2tHRmxpVXpUOGZKSUQtOWZocTJTQ01LVlBpdVZmZVRiRDNmNXJORmR3TThkaFl4MXREc0twekF4Yw?oc=5"
-    },
-    {
-      "date": "2026-12-14",
       "source": "Daily Coffee News by Roast Magazine",
       "category": "市场",
       "title": "Study: Climate Change May Erode Coffee Quality and Price Premiums",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOampfV2NLYkJSWHB5aUxUVjAzM0lQNlB6YkZUSVdLM2tDbWgyb1VTY2F5NHlERHJiVFp3YnlnaW5HUWdTRFdOVzBwcjNQRnFPUklUYWoxZ0c3M1Z4TVNWYnlQTWsxREQ5SGJkWmZqTmtmX1k5eW1WNnJKaHhXTnBCcjRiOWFpQnRsUmQ0dFROc1BxVFo4Ui04bnAtX0piR1U2WjhKbGZXVQ?oc=5"
+    },
+    {
+      "date": "2026-12-13",
+      "source": "Prevention",
+      "category": "行业",
+      "title": "Stroke Numbers Could Double by 2050—Can Drinking This Much Coffee per Day Lower Your Risk?",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaXplV1NjMklYQlAyZW5HOEZHU0dLYlk4WHhsV2xrZVVsSVJhbEZjVGM0dlRuZV9oempzVk83OGJlV2xzU3ZNR1puRG96dEVKOWloRm8zem1rN3BOQmR6MGJaNDNFM2JQcC1GRFBKZVZKRmZpQjdmWjZzd0U3MzJ0S29nNVBGWVFhMWF4WDllZzI?oc=5"
     },
     {
       "date": "2026-12-12",
@@ -658,14 +670,6 @@
       "title": "Keurig's U.S. Coffee Sales Rise 2.7%: Is a Recovery Taking Hold?",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaTVlcmxkTTJfSnpOdWpJUV80RHA5ZWVKYm5SRTQ2RGZjTkhIOEw3T0JPWDdIckRNaDBjQU5uSUtBRVMyc29pX1JoblJTTkV4LWcxeEJoNXFMNDdEQTQtRDhuZVNzVl9VSXR1UnFtQlpjVzBIUElMNjNTZWdOYmJhdWdKMDA0dzFOWnNtMg?oc=5"
-    },
-    {
-      "date": "2026-12-07",
-      "source": "Harvard T.H. Chan School of Public Health",
-      "category": "研究",
-      "title": "Why coffee provides a healthier caffeine boost than an energy drink",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbnREazd2dlQwVFVjTlZDTVdadEx5cHBzU1JUSHQzUy0xNGoxVkFLWldJWV8zYXRORUtHaXV1YXp4eGdTbjhCZk95a1M2c3h3UDFHVFo3dHVJUmNnLTVkOG5fX3dkbEtvaE1PcHZpbFYwd1hXZXBTSWZ5anVWV0tlcDJpTkM3V3dIczFJaWhOeVQ2bGpuX3d2V29zcHJiUDA?oc=5"
     }
   ],
   "sources": [
