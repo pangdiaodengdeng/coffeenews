@@ -1,0 +1,686 @@
+{
+  "generated_at": "2026-12-31T09:58:06+08:00",
+  "snapshot_date": "2026-12-31",
+  "edition": "第 17 期",
+  "next_update": "2027-01-01T08:00:00+08:00",
+  "lead": "2026-12-31 自动更新：阿拉比卡 283.60 美分/磅（+4.00%）· 罗布斯塔 2,617 美元/吨（+0.38%）；搜索热度第一 瑰夏；12 篇论文 · 24 条新闻。",
+  "overview": [
+    {
+      "label": "阿拉比卡 · ICE Coffee C 主力",
+      "value": "283.60",
+      "unit": "美分/磅",
+      "delta": "+4.00%",
+      "dir": "up",
+      "note": "12-31 · 前收 272.7"
+    },
+    {
+      "label": "罗布斯塔 · ICE 主力",
+      "value": "2,617",
+      "unit": "美元/吨",
+      "delta": "+0.38%",
+      "dir": "up",
+      "note": "12-31 · 前收 —"
+    },
+    {
+      "label": "搜索热度第一",
+      "value": "瑰夏",
+      "unit": "Geisha · 指数 0",
+      "delta": "-100%",
+      "dir": "down",
+      "note": "周环比"
+    },
+    {
+      "label": "本期收录",
+      "value": "6 个",
+      "unit": "品种动态 · 12 篇论文 · 24 条新闻",
+      "delta": "",
+      "dir": "flat",
+      "note": "每天 08:00 更新"
+    }
+  ],
+  "search_heat": {
+    "as_of": "2026-12-31",
+    "method": "综合指数 0–100：以 Google Trends 关键词相对热度为主、维基百科近 7 日浏览量为校准，最高者记为 100。首次快照为编辑整理，自动更新脚本将按同一口径重算。",
+    "items": [
+      {
+        "rank": 1,
+        "name": "瑰夏",
+        "en": "Geisha",
+        "score": 0,
+        "wow": -100,
+        "category": "品种",
+        "note": "巴拿马 / 埃塞俄比亚；竞拍与精品咖啡的常青话题",
+        "trend": [
+          1,
+          0,
+          3,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "耶加雪菲",
+        "en": "Yirgacheffe",
+        "score": 5,
+        "wow": 341,
+        "category": "产区",
+        "note": "埃塞俄比亚标志性产区，柑橘花香调",
+        "trend": [
+          34,
+          37,
+          43,
+          100,
+          163,
+          114
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "粉红波旁",
+        "en": "Pink Bourbon",
+        "score": 72,
+        "wow": 21,
+        "category": "品种",
+        "note": "哥伦比亚人气品种，甜感与花香突出",
+        "trend": [
+          48,
+          51,
+          55,
+          60,
+          63,
+          67,
+          72
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "西德拉",
+        "en": "Sidra",
+        "score": 61,
+        "wow": 26,
+        "category": "品种",
+        "note": "比赛新宠，2026 年关注度快速蹿升",
+        "trend": [
+          35,
+          40,
+          45,
+          48,
+          53,
+          57,
+          61
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "蓝山",
+        "en": "Blue Mountain",
+        "score": 5,
+        "wow": 7,
+        "category": "产区",
+        "note": "牙买加经典名品，礼品需求稳定",
+        "trend": [
+          73,
+          113,
+          76,
+          67,
+          76,
+          79
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "曼特宁",
+        "en": "Mandheling",
+        "score": 48,
+        "wow": 3,
+        "category": "产区",
+        "note": "印尼苏门答腊，醇厚草本调",
+        "trend": [
+          44,
+          45,
+          46,
+          47,
+          47,
+          48,
+          48
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "科纳",
+        "en": "Kona",
+        "score": 4,
+        "wow": -1,
+        "category": "产区",
+        "note": "夏威夷单一产区，旅游与礼品场景",
+        "trend": [
+          54,
+          86,
+          75,
+          77,
+          69,
+          62
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "猫屎咖啡",
+        "en": "Kopi Luwak",
+        "score": 100,
+        "wow": 31,
+        "category": "商品",
+        "note": "猎奇搜索仍多，热度持续回落",
+        "trend": [
+          1548,
+          2301,
+          1847,
+          1635,
+          1732,
+          1460
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "卡杜拉",
+        "en": "Caturra",
+        "score": 30,
+        "wow": 1,
+        "category": "品种",
+        "note": "中美洲最常见的传统种植品种",
+        "trend": [
+          29,
+          29,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "铁皮卡",
+        "en": "Typica",
+        "score": 1,
+        "wow": 12,
+        "category": "品种",
+        "note": "古老原生种，科普与育种话题",
+        "trend": [
+          28,
+          6,
+          5,
+          8,
+          9,
+          3
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "tag": "Google Trends",
+        "text": "2026 年意大利咖啡相关搜索量创历史新高，8 月达峰值（Comunicaffe，10-01）"
+      },
+      {
+        "tag": "增速榜",
+        "text": "flat white 做法 +140% · café au lait +100% · filter coffee +90% · 燕麦奶 +60%"
+      },
+      {
+        "tag": "口径",
+        "text": "指数为相对值，不代表绝对搜索量；每周一重算，最高者 = 100"
+      }
+    ]
+  },
+  "varieties": [
+    {
+      "type": "新品种",
+      "date": "2026-10-05",
+      "title": "MGS Epamig Amarelão",
+      "subtitle": "巴西 EPAMIG 发布的新阿拉比卡品种",
+      "bullets": [
+        "高产、早熟、黄果",
+        "抗咖啡叶锈病与根结线虫（M. exigua）",
+        "杯测品质佳；四十年育种成果，11 月 SIC 展会正式亮相"
+      ],
+      "source": "Crop Breeding and Applied Biotechnology 26(4) · 2026",
+      "link": "https://periodicos.ufv.br/CBAB/article/view/25079"
+    },
+    {
+      "type": "研究",
+      "date": "2026-11-06",
+      "title": "IMLVT 十年全球品种试验结论",
+      "subtitle": "32 个品种 × 30 个试点 × 17 个国家（Scientific Reports）",
+      "bullets": [
+        "产量前四：EC16（Mundo Maya）、H1 Centroamericano、Parainema、Ruiru 11",
+        "最新一代 IPR107、Catigua MG2、Parainema 产量与抗锈表现最好",
+        "IPR103、Colombia 5、S4808 跨气候最稳定"
+      ],
+      "source": "World Coffee Research · Scientific Reports",
+      "link": "https://worldcoffeeresearch.org/news/ten-years-17-countries-32-varieties-what-the-worlds-largest-coffee-variety-trial-has-taught-us-about-climate-resilience"
+    },
+    {
+      "type": "田间进展",
+      "date": "2026-11",
+      "title": "卢旺达 5 个气候韧性品种进入正式区试",
+      "subtitle": "部分品种产量达到老品种的两倍以上",
+      "bullets": [
+        "IMLVT 数据支撑；面向气候变化的本地化选育"
+      ],
+      "source": "World Coffee Research",
+      "link": "https://worldcoffeeresearch.org/news"
+    },
+    {
+      "type": "育种网络",
+      "date": "2026-11",
+      "title": "Innovea 育种网络首批材料 2027-01 发运",
+      "subtitle": "向加纳、印度等 6 个伙伴国发送克隆苗与组培苗",
+      "bullets": [
+        "全球阿拉比卡下一代气候韧性品种的育种网络"
+      ],
+      "source": "World Coffee Research",
+      "link": "https://worldcoffeeresearch.org/programs/next-generation-f1-hybrid-varieties"
+    },
+    {
+      "type": "研究",
+      "date": "2026",
+      "title": "混种 6 个罗布斯塔品种可增产 86%",
+      "subtitle": "Nestlé 科研团队：混种同时提升杯测品质",
+      "bullets": [
+        "罗布斯塔品种多样性带来的产量与品质红利"
+      ],
+      "source": "Nestlé",
+      "link": "https://www.nestle.com/media/news/robusta-coffee-varieties-yields-increase"
+    },
+    {
+      "type": "技术",
+      "date": "2026-11-16",
+      "title": "WCR 推出更快、更便宜的阿拉比卡育种筛选工具",
+      "subtitle": "用分子标记加速优良单株选择",
+      "bullets": [
+        "降低育种门槛，让更多产区参与品种改良"
+      ],
+      "source": "World Coffee Research",
+      "link": "https://worldcoffeeresearch.org/news"
+    }
+  ],
+  "futures": {
+    "as_of": "2026-12-31",
+    "headline": "阿拉比卡徘徊五个月低位，罗布斯塔小幅走高",
+    "quotes": [
+      {
+        "id": "arabica",
+        "name": "阿拉比卡 · ICE 咖啡 C 主力",
+        "short": "Arabica C",
+        "price": 283.6,
+        "unit": "美分/磅",
+        "change": "+4.00%",
+        "change_abs": "+10.90",
+        "dir": "up",
+        "month": "-1.0%",
+        "year": "-22.7%",
+        "range52": [
+          242.7,
+          397.5
+        ],
+        "range_label": "242.70 – 397.50",
+        "note": "前收 272.70 · 历史最高 440.85（2025-02）",
+        "prev_close": 272.7
+      },
+      {
+        "id": "robusta",
+        "name": "罗布斯塔 · ICE 主力",
+        "short": "Robusta",
+        "price": 2617,
+        "unit": "美元/吨",
+        "change": "+0.38%",
+        "change_abs": "+10",
+        "dir": "up",
+        "month": "",
+        "year": "",
+        "range52": null,
+        "range_label": "",
+        "note": "结算 2,607 · RMH27 2,651（12-14）"
+      }
+    ],
+    "curve": [
+      {
+        "contract": "KCZ26",
+        "name": "阿拉比卡 2026 年 12 月合约",
+        "price": "279.45 美分/磅",
+        "time": "12-14 17:23 ET"
+      },
+      {
+        "contract": "RMH27",
+        "name": "罗布斯塔 2027 年 3 月合约",
+        "price": "2,651 美元/吨",
+        "time": "12-14 17:03 ET"
+      }
+    ],
+    "signals": [
+      "ICE 认证阿拉比卡库存 381,903 袋（12-9），五个半月新高，较 11-16 的 27 年低点翻倍以上",
+      "巴西 2026/27 季咖啡销售进度 62%（去年同期 69%，五年均 73%）",
+      "11 月咖啡价格环比 -6.6%，连续第 4 个月下跌",
+      "巴西主产区降雨改善，2027 年增产预期升温；‘超级厄尔尼诺’或影响 2027 上半年",
+      "TradingEconomics 预测：Q4 271.12；12 个月 237.52 美分/磅"
+    ]
+  },
+  "papers": [
+    {
+      "field": "科研 · 论文",
+      "date": "2027-07-27",
+      "journal": "HORIZON: Indonesian Journal of Multidisciplinary",
+      "title": "Pemanfaatan Instagram Sebagai Media Penyebaran Informasi dan Promosi di Coffee Shop House of Musi",
+      "title_en": "Pemanfaatan Instagram Sebagai Media Penyebaran Informasi dan Promosi di Coffee Shop House of Musi",
+      "summary": "The development of social media has encouraged businesses to utilize Instagram as a marketing communication tool, but its effectiveness in disseminating information and building relationships with consumers still needs to be studied. This study aims to describ",
+      "link": "https://doi.org/10.54373/hijm.v4i4.7097"
+    },
+    {
+      "field": "科研 · 论文",
+      "date": "2027-06",
+      "journal": "Food Hydrocolloids",
+      "title": "High-yield protein-glutaminase production enables deamidation-induced colloidal and functional modification of peanut protein for hot acidic coffee",
+      "title_en": "High-yield protein-glutaminase production enables deamidation-induced colloidal and functional modification of peanut protein for hot acidic coffee",
+      "summary": "",
+      "link": "https://doi.org/10.1016/j.foodhyd.2026.113745"
+    },
+    {
+      "field": "科研 · 论文",
+      "date": "2027-05",
+      "journal": "Food Control",
+      "title": "Quantifiable Coffee Identity (QCI): A four-lens scientific framework for objective coffee identity",
+      "title_en": "Quantifiable Coffee Identity (QCI): A four-lens scientific framework for objective coffee identity",
+      "summary": "",
+      "link": "https://doi.org/10.1016/j.foodcont.2026.112861"
+    },
+    {
+      "field": "科研 · 论文",
+      "date": "2027-05",
+      "journal": "Food Control",
+      "title": "Background-aware three-stage hyperspectral SVM for spatial mapping of adulterants in roasted ground coffee",
+      "title_en": "Background-aware three-stage hyperspectral SVM for spatial mapping of adulterants in roasted ground coffee",
+      "summary": "",
+      "link": "https://doi.org/10.1016/j.foodcont.2026.112789"
+    },
+    {
+      "field": "科研 · 论文",
+      "date": "2027-05",
+      "journal": "Food and Humanity",
+      "title": "Non-destructive spectroscopic screening for coffee quality markers: Reducing chemical waste through machine learning enhanced NIRS",
+      "title_en": "Non-destructive spectroscopic screening for coffee quality markers: Reducing chemical waste through machine learning enhanced NIRS",
+      "summary": "",
+      "link": "https://doi.org/10.1016/j.foohum.2026.101726"
+    },
+    {
+      "field": "科研 · 论文",
+      "date": "2027-05",
+      "journal": "Food and Humanity",
+      "title": "Mixed starter culture of lactic acid bacteria and yeast modulates volatile profile and reduces acrylamide content of Ijen Arabica coffee",
+      "title_en": "Mixed starter culture of lactic acid bacteria and yeast modulates volatile profile and reduces acrylamide content of Ijen Arabica coffee",
+      "summary": "",
+      "link": "https://doi.org/10.1016/j.foohum.2026.101759"
+    },
+    {
+      "field": "科研 · 论文",
+      "date": "2027-05",
+      "journal": "Journal of Food Engineering",
+      "title": "Multi-scale physics of wheat-flour substitution with spent coffee grounds: 1H time-domain NMR mobility and creep–recovery compliance of short doughs",
+      "title_en": "Multi-scale physics of wheat-flour substitution with spent coffee grounds: 1H time-domain NMR mobility and creep–recovery compliance of short doughs",
+      "summary": "",
+      "link": "https://doi.org/10.1016/j.jfoodeng.2026.113460"
+    },
+    {
+      "field": "科研 · 论文",
+      "date": "2027-04",
+      "journal": "Food Hydrocolloids",
+      "title": "Treatment-specific degradation of coffee mucilage pectin during washed fermentation: Multi-level structural fingerprints",
+      "title_en": "Treatment-specific degradation of coffee mucilage pectin during washed fermentation: Multi-level structural fingerprints",
+      "summary": "",
+      "link": "https://doi.org/10.1016/j.foodhyd.2026.113519"
+    },
+    {
+      "field": "科研 · 论文",
+      "date": "2027-04",
+      "journal": "Dyes and Pigments",
+      "title": "Enhancement of HCl-HCHO-KMnO4 chemiluminescence by Cu-NCDs derived from waste coffee grounds and flow injection analysis with sodium citrate",
+      "title_en": "Enhancement of HCl-HCHO-KMnO4 chemiluminescence by Cu-NCDs derived from waste coffee grounds and flow injection analysis with sodium citrate",
+      "summary": "",
+      "link": "https://doi.org/10.1016/j.dyepig.2026.114464"
+    },
+    {
+      "field": "科研 · 论文",
+      "date": "2027-04",
+      "journal": "Journal of Food Engineering",
+      "title": "Segment-event acoustic analysis for quantifying coffee crack events in continuous roasting audio",
+      "title_en": "Segment-event acoustic analysis for quantifying coffee crack events in continuous roasting audio",
+      "summary": "",
+      "link": "https://doi.org/10.1016/j.jfoodeng.2026.113433"
+    },
+    {
+      "field": "科研 · 论文",
+      "date": "2027-04",
+      "journal": "Food Control",
+      "title": "What's in your coffee? Integrating safety and fraud notifications with monitoring and dietary risk evidence",
+      "title_en": "What's in your coffee? Integrating safety and fraud notifications with monitoring and dietary risk evidence",
+      "summary": "",
+      "link": "https://doi.org/10.1016/j.foodcont.2026.112805"
+    },
+    {
+      "field": "科研 · 论文",
+      "date": "2027-04",
+      "journal": "Journal of Food Engineering",
+      "title": "Modelling combined microwave-fluidized bed drying of coffee grains: coupling electromagnetic, bed expansion, and heat and mass transfer phenomena",
+      "title_en": "Modelling combined microwave-fluidized bed drying of coffee grains: coupling electromagnetic, bed expansion, and heat and mass transfer phenomena",
+      "summary": "",
+      "link": "https://doi.org/10.1016/j.jfoodeng.2026.113398"
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-30",
+      "source": "36Kr",
+      "category": "企业",
+      "title": "Behind FountainVest Partners' M Stand Controlling Stake Plan: Coffee Industry Financing Cools, Private Equity Intensifies Track Acquisitions",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1udFZHcVdBYkNRTlRWUjlwR1Z4WUJONjE1VnJERnB1TmlzME9ERVAwZjlNR1Y4b0tFZFZiaEJ5WEs1WlZQeFZfSS03el9IWnM2aG1R?oc=5"
+    },
+    {
+      "date": "2026-12-30",
+      "source": "La Prensa - Noticias de Nicaragua y el mundo",
+      "category": "行业",
+      "title": "How an Israeli entrepreneur built a successful coffee business in Poland amid rising antisemitism - La Prensa",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT0I3S0lnN096SmNEa3NNbl9pZi1tQm40Sm9ZbTdsMVJMQXhRaUY0SUZFZkxHTzJJRkFVTkhBbEtHTEc0N3Q2M2RhUlEycWtoS2IyanJpZ19UT3FIanVnaTQ0cVB0eXhxc19lMFdla3QwS2RPVW1IMkduZHF6Q0ZwM3lUWkY5TUlNUmxjZ2E1Q1FiZHJDaUNfVzRORQ?oc=5"
+    },
+    {
+      "date": "2026-12-30",
+      "source": "Comunicaffe International",
+      "category": "行业",
+      "title": "EU deforestation rules come into force as coffee producers face major traceability test",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMU1Dd1RiUGVUbk9aenNfTV9oZHp5cjJsQXEwRmJuZ3YzNW1WeEdVZFFicnRCUUF4NkdtdE9XZWhISjRNdFc1eG1iNV9yY2lnT2ZKbldtSmc5VTFQOVN6YWJkM0huN3UzRzRmcm1oREZJUHBWbFNiV1dCYUNzS216MmplTUl2YUJSMk04OVVSdmhCV0ZiVWR3NUVGcnd4NWh4Z1dzeHpHRXRaeW5fZTc0?oc=5"
+    },
+    {
+      "date": "2026-12-30",
+      "source": "www.stonex.com",
+      "category": "市场",
+      "title": "Colombian Coffee Prices Close to Hit COP1 Million Amid Sharp Depreciation of Peso",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNjlKZWJVUzBKZUZJQW9Wb0hkdE5MWWdjZGhISzdRcnBOODc4T0h5OHJXY2RPWTc3Qkp5M0ZGbDJ4NXVyUFowOUp4OFNZOVBpZzljMzdhX2tGdFo5Z211QlY5NDVtcnpHeUpGVVQxTXJzTDRBZlNWNWJLZnR6VnRaYXUxWHFwX1hESF9WTWk3aWdKRXE2OGVIOXh5QWtQYUk2RThsRk9fZW5KS3dNU0trdzRGRUlERjNjNkMzWA?oc=5"
+    },
+    {
+      "date": "2026-12-30",
+      "source": "Daily Coffee News by Roast Magazine",
+      "category": "研究",
+      "title": "2026 in Review: Coffee Science Challenges Conventional Wisdom",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObnZrODktNG1rRzZ1UTFnOG5jSWtySG5hTXdBT19QM1dWU3lnbXFiel84ZERUb2FxdHV1QjVxVXFkNVJna2RQM1FzVGJGcHVXUWVOeEQzU3NqTDRRbG9tY2RxdjRZcXlHMVhOQzNlWHdFZzNWVlF4akZvdFRWdnZCOWFNRFh6czRkR2hzU2pCNElvNGFKT1RWQTNHNzVldzRZZHc?oc=5"
+    },
+    {
+      "date": "2026-12-29",
+      "source": "Business Insider",
+      "category": "行业",
+      "title": "Podium Coffee Club Names Utopian Coffee, Roast Magazine's 2027 Macro Roaster of the Year, as January 2027 Roaster",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZHBmOThxb19Ja2ZQc0xMTkZLTExpb0l1TjZlcElnek1TdWo0cEhYTEdWazZkN2pEWVdFdTJXa3J5cTdRa3R3OGlMM25QbVZKZlgyMGloWWZKSXJjcFlYdTVZcGppcktnSVVWd2FoZmNsVENlZTF4ekhSVHhKX0E2ZWhKRC1GSUFwWW5aamhzWWlOLUkycEMwTnZsQ0ZsendUN21XdE15bVQ3SVUtWnF3VTRGY3F3RUF6N2VDSWpzTEtEUTAyVUdWbzZ3Tzg1ZlhZbzFsNTc2Vk1HRnZ5ZkU2V01qTThpcHpjSm52RmpaMDMzdjBV?oc=5"
+    },
+    {
+      "date": "2026-12-29",
+      "source": "Barchart.com",
+      "category": "市场",
+      "title": "Coffee Prices Fall as the Brazilian Real Weakens",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObDE5d3gxeDh0ZEx5a19rV1VOR01XN3NjZnV2Nk1Cb0VmR1UwOEhrNDNtNGtDd1FRdXFQSFc4UjdacFQwSGo1bzZkLVBoQ2NlNEVTeXJTOFVObEtoVnRjVXdPTnJaZWZFRkhOalhZUlc3VXpUd3lpVnNvN3RlZ0ZhcDZzT3RiUVBvM1BBVEYxX1FPeVBIbFJJ?oc=5"
+    },
+    {
+      "date": "2026-12-29",
+      "source": "DNE Africa",
+      "category": "市场",
+      "title": "Coffee prices: Tunisia cuts trade rates up to 24%",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SNWJ3ZHlIcnl4VVFuQ3hXeXVpTWhWa3lfSjVid2lCZGRrWmhncG1ZTU9xQWNfTEFNc1doOGVublNyY0RuczY4Q2NraHNxZjRJN0tmSTBUM3RjQUN5bDQ5SVJSMXdGS28?oc=5"
+    },
+    {
+      "date": "2026-12-29",
+      "source": "Daily Coffee News by Roast Magazine",
+      "category": "行业",
+      "title": "2026 in Review: New Rules, Old Problems in Green Coffee",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOE1kLTRDZlNBeC1sSGNJMEVpNDFOWEFXSUp6emhvY044X0hUQncwWlhFVGJFQmFfaDBLOWF0NTlNVXJ1Z2Y4UHdiMW5rTXRqSWFhalNjZUtScDRrUG5ZU3RFdGhGYWhhTU5UZ1NjUmc1cWxySEo3amtvSjBMaUdaa1FXa1RwRF9YQnZfMW41RDViUFFMbmxBTw?oc=5"
+    },
+    {
+      "date": "2026-12-29",
+      "source": "Marketplace.org",
+      "category": "行业",
+      "title": "How Brazil is working on the coffee of the future",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNai1SV2F0MTVGdmhFMk9SUFBlOE5peDBPQjUyWFJpSjRTLUpxOHdrUU5Ed1g2V19Yb2NidTVURFI3ZzdKUU9ZTnVGZzlBTjhHb1FCX3lDRVdmSXIzYjY0VEphaTczOFRzdTFMaktGMHR0SmdWazE4b2tUWXFZQVhtNmo3V1ZNdG1NWHhPTG5pMElnN000aklVV2h3?oc=5"
+    },
+    {
+      "date": "2026-12-28",
+      "source": "SanDiegoRed",
+      "category": "行业",
+      "title": "Tijuana’s 2006 Café Club, a Coffee Shop Inspired by Soccer and 2000s Nostalgia",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSElQYWFZb2dyN05IZTc2U1Z3X3F0aUFobFBzMTVEQmc2YXFBcnJqMVg2SzRRTm9vRlRYamF2UFNCZ04tV3NuS0Q4cHRwd3BzRFZKRFNRZmFYVWVuVWJIQ1pKZ2t5YnZ1TGNXckpkOFRscXVkZW8tWTRoU1NrWWUyN0I0NFhtQmhZWXhGMTV6VFVrRUdwV0U2OG1pbmpCbFM3M2xrZERMYS1CNGRCVHBtOVVLWQ?oc=5"
+    },
+    {
+      "date": "2026-12-28",
+      "source": "South China Morning Post",
+      "category": "企业",
+      "title": "Starbucks opens more Xinjiang stores as China’s coffee competition heats up",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVlJXa1Zpa18xVEdVNC02Z2N3Z0dhaXQxVHR2Z25pNFhFOFROUnhwbEdYQWpza3ZFNVhXaXQ5c2pzZDZwY01pNllfZllqd0ZQSElaS2dLYmNnWXVlMjIwLWc5QVhrWFVGRTlpa1JKT3JweEtfeDJsU1djTnNjM2NkQ2VmR21FR2NidExNSjVBMkhJNWtPNllqaVEzUmdqLVllZGdrUFJhbE1tWU93dzJfb0JaUWRid2E1OUVKZURENXltZ9IBwgFBVV95cUxOS0NaUjNIdnVCZUdDRHhjNWRNeUlfWGRfSGNyUGU2Y3FEWnoxSVpFRVBCYnYzUHVjSC0xU29Cc1F5NFM0d3VCc3Vob1F5MkhlVTlzbThfa05JOEJzOVZEN19JRTE5ZGQyT0wtXzhxNXk2TXMtQUFndFVNQ2pYOW9rZUxVZ1VWdWFZSHpUQTFBcTFyNDk3Y2dlY0x6cnptOXR4Qmd0dGNmd2xPR3NGMWtTRU9KM01jck1zZFYydk04YjBUUQ?oc=5"
+    },
+    {
+      "date": "2026-12-28",
+      "source": "The Takeout",
+      "category": "行业",
+      "title": "15 Walmart Great Value Coffee Pods, Ranked Worst To Best",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeHNfMEpDdXpiM2lNTjZZQ1h6eHZTLWRFQ01NaEpTQlJULVRfS2tVV283amRpcElSLTZyRHRmSzdzT0ZHYVVtcXZQZFFmYzFFYnNmTEpkV2dJM3lNN0VFQjI5dU1mOV83Y2pRNE9zTW5lbUc1NGpLRjZJaV9oUWZQMGJSQ2lOT3NVWjZKLU43aWZtQQ?oc=5"
+    },
+    {
+      "date": "2026-12-28",
+      "source": "Comunicaffe International",
+      "category": "市场",
+      "title": "Coffee futures consolidate in final pre-Christmas session as El Niño looms over markets",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2FOMU9mcDR0UFpYOGNXemFrVHg4Y2ZzR21RYmRZSVczMGcwQXJvZFhzQ05CdHBYNDdiX0RpNWNfR21jVGZuUzI1TE9xWE5md3YtVGc5TUUzN1o4Z0M0STJhTVRTWks3N3N0bTMtQkVVT1htbDhtdTZjY1FKMThyVERBSnNPOFptaGdQN3lZZ1d4SUs2dnlKb19uTk1MLXRHdDEzQ01XWXVDSW5QR1ZhQ2xYY1IzSHFhT1NuV1hodFoyWXFjamxxT3hReG9QYUgz?oc=5"
+    },
+    {
+      "date": "2026-12-25",
+      "source": "Medical News Today",
+      "category": "行业",
+      "title": "How coffee, pistachios, supplements may influence sleep: 3 takeaways",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVmtSMlFsa2lHcHItcWNJbV9jb2dJV1V4Uld5NXFONXIwcC16bkl3blRYRWJBNVZ4Y3pEXzNzT1pCZ1ZWZFJILWdiVkRtUzhtelg5Szl6NkZwSWppNTVQdWhidHdkT0RMZ1VDV3RRX0pyNGJJZjJyWExZVGs0NGpYcUM4cjlmX3k2Z0Y1SFR4Qjh0MVIyVWVPQ1pkdWFncnh1Y3pMWkxNM3BuZw?oc=5"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Daily Coffee News by Roast Magazine",
+      "category": "行业",
+      "title": "Weekly Coffee News: Coffee Reforestation in Brazil + Nespresso Capsule Weight Backlash",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd1U3ZzZiRUV6eVhNMXZpMWVKdV9YQ1JyeVNIangwbkx4VGJ5TTNkY1NMb0F6Tk1yUjA1Wk5yR05mT3A4dXRSWmpKSkQtaWgzVk1GdHM5WDN0dS1vTTdUNDYteS05M25nTHNhVG5KM19OdFdkc05EQ2dEQzJ4TzZacmVDLTg5aDNJamxpLU5VUTZnN0N3WUZYblZRZVY0RTRYWFl0T21RWnBqQzRGWk8yQTVxdVI5dEp3WHUzVVR4dWE?oc=5"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "ColombiaOne.com",
+      "category": "行业",
+      "title": "Is Colombian Coffee Ready for the EU’s New Deforestation Rules?",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa0lHMkJubFVzdVp3TWp2NjA1V2sxcVVjYnRSalVDX0dqZGV3ZGJLYTNoYWhNNm1JcG1PZDBNWl80MEtrNzdCVW5VcTlLQmJUSGtMTFAyNHdNM0Y1dS1BQzQyYVFuTjJyVVFqQVBJbTdTN2VjektVUGdSNElEcDdSM3luMA?oc=5"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Startup Fortune",
+      "category": "市场",
+      "title": "Coffee Prices Jump 5% as a Dry Brazil Forecast Overshadows a Record Crop",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ0NEUDhUOGREc1RBTnRMT0d5QTVsRkdyOTBXS25LUWJGUmxzei1CRzFTc0dWS0ZmbldjRFpYZXJoTUJCaUxEQ24wbElBYUhTODBFY0VxRkNNQ3hUejF5RGlxZzB6N21kRTA1a0dNblpFUTVvMFpsZnFRYi01SXBLb0NzRXVIX2lpWFN2dTkwSGlTaWJVaVZqcG5MVGhmWW5G?oc=5"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "TradingView",
+      "category": "市场",
+      "title": "Vietnam domestic coffee prices make gains, tracking global market",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc080VnVaY1FZUnQxY1hzZHljNjFKRlBYakRvYTdrZlZXZmt2XzUwTDAyaEY1bXhmaTJOVk9aR0VSNUFyOWFoWjRGemxEVmVWakRFTFpJcGlkZFFqYjZ4Z0NCNkFCNWdlc0lUQjhQZ1ZQcGFQaGhGMGlJb2I4WUJjaE1uZDJnTmJUX1JFNWlRZi1YNkkzRWJaS2JLS0xDaGJ3ZjdhSk96dWdzNkZhcmw1bGJtS1JFWXVmNFdtWTlhTjVOMUc5SF9YNXlOQ3ZmNVU?oc=5"
+    },
+    {
+      "date": "2026-12-22",
+      "source": "Comunicaffe International",
+      "category": "研究",
+      "title": "Coffee’s heart health benefits put to the test at Reading, Volunteers wanted",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUE9vVGpDV1ZMbDR4TmhfdHpQa2twU1JMa2FCZlhSU1VhNEpuQWJSRnlHNkZDVGd6NGVkbmhjeFREYUxJcVB3WUNBUWxRaHRGTzFJMnpzY1k5Vm5DM0pzb1ZSXzJYdklZSmluV1MzaHNZVlBsd1NxR1lNSlQwMl83a0JBTVBXdDBkSGlTVFBhMl85aEJDclljcXo3cVVhLUVHX1cwSFNR?oc=5"
+    },
+    {
+      "date": "2026-12-21",
+      "source": "Northern News Now",
+      "category": "研究",
+      "title": "Pinball tournament raises money for Alzheimer’s research",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMlVfejNpUkdGQ1ZtNUpFYUxRWjJOelliSEV0VEF6cmJtY0NvcGF0TG5nVmpPSzFIdGZTbjJwNWwxNGFEUjhJWkFqWExLQldLaktibENQQTExMkdPQjZZQlJpTHNCLXJHZDZLX0s0bFdZTG5HUDF0eXJDX21VSDVXWXpKaHRpVTdSN2luN2hsOGRGOTNlRnpUSWtLTdIBrwFBVV95cUxPY1VScGxncGFfXzlCX193REc4UXRzWEktMDVVbEY4b2xpSXRVazFRc2dkakp3UnlsV2xEMkFmd1FyLV9taEItQjlaU3Q2cDBEd3VfUnNLNGlMaG5BNGtuY1RZTmdvMlozNDVqYTBNNXdJMnVuYkw5TDUtdUZ1NFR3U0NZSUlCTTFvWEdRclo5TXB0S0ZHMWxuZmRBUUNUWU8tVU9XRm95YVBOQXZtSHlZ?oc=5"
+    },
+    {
+      "date": "2026-12-19",
+      "source": "EatingWell",
+      "category": "行业",
+      "title": "What Happens to Your Cholesterol When You Drink Coffee Every Day",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yUDRDZVNCSFZFUVNCZi1yVG1uSlpkTnUzelZ0N0FWbks0aUhBdU9wbGdVRnJZemNJY3o3ZF9mWkJ4Qm1ZY19yaEl5d2hpR3NEanZFWU0xNHg1VDhiQmVYc2wtdVpUZ2RTR1ljZW9XSFZIeDBE?oc=5"
+    },
+    {
+      "date": "2026-12-17",
+      "source": "News-Medical",
+      "category": "行业",
+      "title": "Older adults who drink more coffee or tea show signs of slower biological aging",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaFc3M056MXdoWFVQRjlVek53UWRGZkFaaWRyZnBuekxNZlI3SWZkNVUtczBPbEJ4YkJ2SVA5VkZxLW9OSWNnank4U3BnUHhlOV9YdnNsbFppaDJTUWVPejFfWGhBNFplRFduVTdsNU5fOTdsMm1wUkRvWDJNSG5YSk11UGwyaHRPcnNFYkxNckJlQWx1NzlMSkNNUnI1dXpHSjhMczBVQnNEaGE4ZmRyX2dCeXBvUHROMXR1MWM4V0xKNUxaZWc?oc=5"
+    },
+    {
+      "date": "2026-12-17",
+      "source": "Health.com",
+      "category": "行业",
+      "title": "4 Ways Drinking Coffee May Affect Your Skin",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82SEFqSGM5emZHNVExRWNSTzRuYVFVTU9aNFBmRkQ2aERKek9EN3JucVpXMmllakV1eGRSUHo3ZVZCdzY5V0lyVFIxbDNqQ3RLdUdVYWNnVXhiS005TUZUOWh5MGhtZXJ2a3JN?oc=5"
+    }
+  ],
+  "sources": [
+    "TradingEconomics · ICE · Barchart · MarketWatch · FT",
+    "Daily Coffee News · Fresh Cup · Perfect Daily Grind · Comunicaffe",
+    "World Coffee Research · Scientific Reports · Frontiers in Plant Science · Nature Communications · European Heart Journal",
+    "Google Trends 公开报道 · Wikimedia Pageviews · Crossref"
+  ],
+  "disclaimer": "仅为公开信息汇总，不构成投资建议。数据快照 2026-12-15 08:00（北京时间）。",
+  "last_run": {
+    "at": "2026-12-31T09:58:06+08:00",
+    "futures": true,
+    "news": true,
+    "papers": true,
+    "search_heat": true
+  }
+}
