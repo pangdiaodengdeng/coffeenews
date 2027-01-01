@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-31T09:58:06+08:00",
-  "snapshot_date": "2026-12-31",
-  "edition": "第 17 期",
-  "next_update": "2027-01-01T08:00:00+08:00",
-  "lead": "2026-12-31 自动更新：阿拉比卡 283.60 美分/磅（+4.00%）· 罗布斯塔 2,617 美元/吨（+0.38%）；搜索热度第一 瑰夏；12 篇论文 · 24 条新闻。",
+  "generated_at": "2027-01-01T08:39:49+08:00",
+  "snapshot_date": "2027-01-01",
+  "edition": "第 18 期",
+  "next_update": "2027-01-02T08:00:00+08:00",
+  "lead": "2027-01-01 自动更新：阿拉比卡 281.45 美分/磅（+3.21%）· 罗布斯塔 2,617 美元/吨（+0.38%）；搜索热度第一 瑰夏；12 篇论文 · 22 条新闻。",
   "overview": [
     {
       "label": "阿拉比卡 · ICE Coffee C 主力",
-      "value": "283.60",
+      "value": "281.45",
       "unit": "美分/磅",
-      "delta": "+4.00%",
+      "delta": "+3.21%",
       "dir": "up",
-      "note": "12-31 · 前收 272.7"
+      "note": "01-01 · 前收 272.7"
     },
     {
       "label": "罗布斯塔 · ICE 主力",
@@ -19,7 +19,7 @@
       "unit": "美元/吨",
       "delta": "+0.38%",
       "dir": "up",
-      "note": "12-31 · 前收 —"
+      "note": "01-01 · 前收 —"
     },
     {
       "label": "搜索热度第一",
@@ -32,14 +32,14 @@
     {
       "label": "本期收录",
       "value": "6 个",
-      "unit": "品种动态 · 12 篇论文 · 24 条新闻",
+      "unit": "品种动态 · 12 篇论文 · 22 条新闻",
       "delta": "",
       "dir": "flat",
       "note": "每天 08:00 更新"
     }
   ],
   "search_heat": {
-    "as_of": "2026-12-31",
+    "as_of": "2027-01-01",
     "method": "综合指数 0–100：以 Google Trends 关键词相对热度为主、维基百科近 7 日浏览量为校准，最高者记为 100。首次快照为编辑整理，自动更新脚本将按同一口径重算。",
     "items": [
       {
@@ -51,29 +51,29 @@
         "category": "品种",
         "note": "巴拿马 / 埃塞俄比亚；竞拍与精品咖啡的常青话题",
         "trend": [
-          1,
           0,
           3,
           1,
           0,
-          1
+          1,
+          2
         ]
       },
       {
         "rank": 2,
         "name": "耶加雪菲",
         "en": "Yirgacheffe",
-        "score": 5,
+        "score": 6,
         "wow": 341,
         "category": "产区",
         "note": "埃塞俄比亚标志性产区，柑橘花香调",
         "trend": [
-          34,
           37,
           43,
           100,
           163,
-          114
+          114,
+          147
         ]
       },
       {
@@ -121,12 +121,12 @@
         "category": "产区",
         "note": "牙买加经典名品，礼品需求稳定",
         "trend": [
-          73,
           113,
           76,
           67,
           76,
-          79
+          79,
+          77
         ]
       },
       {
@@ -156,12 +156,12 @@
         "category": "产区",
         "note": "夏威夷单一产区，旅游与礼品场景",
         "trend": [
-          54,
           86,
           75,
           77,
           69,
-          62
+          62,
+          81
         ]
       },
       {
@@ -173,12 +173,12 @@
         "category": "商品",
         "note": "猎奇搜索仍多，热度持续回落",
         "trend": [
-          1548,
           2301,
           1847,
           1635,
           1732,
-          1460
+          1460,
+          1636
         ]
       },
       {
@@ -203,17 +203,17 @@
         "rank": 10,
         "name": "铁皮卡",
         "en": "Typica",
-        "score": 1,
+        "score": 0,
         "wow": 12,
         "category": "品种",
         "note": "古老原生种，科普与育种话题",
         "trend": [
-          28,
           6,
           5,
           8,
           9,
-          3
+          3,
+          9
         ]
       }
     ],
@@ -305,17 +305,17 @@
     }
   ],
   "futures": {
-    "as_of": "2026-12-31",
+    "as_of": "2027-01-01",
     "headline": "阿拉比卡徘徊五个月低位，罗布斯塔小幅走高",
     "quotes": [
       {
         "id": "arabica",
         "name": "阿拉比卡 · ICE 咖啡 C 主力",
         "short": "Arabica C",
-        "price": 283.6,
+        "price": 281.45,
         "unit": "美分/磅",
-        "change": "+4.00%",
-        "change_abs": "+10.90",
+        "change": "+3.21%",
+        "change_abs": "+8.75",
         "dir": "up",
         "month": "-1.0%",
         "year": "-22.7%",
@@ -477,6 +477,14 @@
   ],
   "news": [
     {
+      "date": "2026-12-31",
+      "source": "Tea & Coffee Trade Journal",
+      "category": "行业",
+      "title": "Qima Café is changing the rules of coffee with AUMA",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUnNURXdLTzdUV3dNM28zUG5sekZuRFI4Ml9aYUVISEFUQzhrTUwxdDY0RXJnQnB2b2ZaWFJtcE1MV3g3c0tPekFDSktQRDRmeUQxUDFrSlprM3Y1b3h1Snl6UDdzMmZVQ3hVQkh5bXV4Rzl4UF93V2FTQklYa2plX0QyUnVxTDBtTkxKaXJ1al84ejBsOGY4?oc=5"
+    },
+    {
       "date": "2026-12-30",
       "source": "36Kr",
       "category": "企业",
@@ -486,19 +494,19 @@
     },
     {
       "date": "2026-12-30",
-      "source": "La Prensa - Noticias de Nicaragua y el mundo",
-      "category": "行业",
-      "title": "How an Israeli entrepreneur built a successful coffee business in Poland amid rising antisemitism - La Prensa",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT0I3S0lnN096SmNEa3NNbl9pZi1tQm40Sm9ZbTdsMVJMQXhRaUY0SUZFZkxHTzJJRkFVTkhBbEtHTEc0N3Q2M2RhUlEycWtoS2IyanJpZ19UT3FIanVnaTQ0cVB0eXhxc19lMFdla3QwS2RPVW1IMkduZHF6Q0ZwM3lUWkY5TUlNUmxjZ2E1Q1FiZHJDaUNfVzRORQ?oc=5"
-    },
-    {
-      "date": "2026-12-30",
       "source": "Comunicaffe International",
       "category": "行业",
       "title": "EU deforestation rules come into force as coffee producers face major traceability test",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMU1Dd1RiUGVUbk9aenNfTV9oZHp5cjJsQXEwRmJuZ3YzNW1WeEdVZFFicnRCUUF4NkdtdE9XZWhISjRNdFc1eG1iNV9yY2lnT2ZKbldtSmc5VTFQOVN6YWJkM0huN3UzRzRmcm1oREZJUHBWbFNiV1dCYUNzS216MmplTUl2YUJSMk04OVVSdmhCV0ZiVWR3NUVGcnd4NWh4Z1dzeHpHRXRaeW5fZTc0?oc=5"
+    },
+    {
+      "date": "2026-12-30",
+      "source": "Theinvestor",
+      "category": "行业",
+      "title": "Vietnam's dairy giant Vinamilk eyes return to coffee business after 16-year hiatus",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSDZGb1lqZjV2YXVtcTYzXzY4V19rWXNpemdDUlBETS1MSWVqWHRqM244d0hiLXZfUGRMbWhnb1Ewd2pRZlFUYjkyc2FLZU1kemJfSzh1ODdhSGRLZ2VLTDFwdmxFcWFReU1mYUtWQnVILWJWdHRTRjNfU3FuM3pKTXE4ZEY5QWY1Q3BUMFFJbG9GSGRHZ2xqbmNXd21CLXU0V3lLMGZ1SzFYV3p6cEYtQ0swN1pYUE0?oc=5"
     },
     {
       "date": "2026-12-30",
@@ -526,6 +534,14 @@
     },
     {
       "date": "2026-12-29",
+      "source": "Daily Coffee News by Roast Magazine",
+      "category": "行业",
+      "title": "2026 in Review: New Rules, Old Problems in Green Coffee",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOE1kLTRDZlNBeC1sSGNJMEVpNDFOWEFXSUp6emhvY044X0hUQncwWlhFVGJFQmFfaDBLOWF0NTlNVXJ1Z2Y4UHdiMW5rTXRqSWFhalNjZUtScDRrUG5ZU3RFdGhGYWhhTU5UZ1NjUmc1cWxySEo3amtvSjBMaUdaa1FXa1RwRF9YQnZfMW41RDViUFFMbmxBTw?oc=5"
+    },
+    {
+      "date": "2026-12-29",
       "source": "Barchart.com",
       "category": "市场",
       "title": "Coffee Prices Fall as the Brazilian Real Weakens",
@@ -539,14 +555,6 @@
       "title": "Coffee prices: Tunisia cuts trade rates up to 24%",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SNWJ3ZHlIcnl4VVFuQ3hXeXVpTWhWa3lfSjVid2lCZGRrWmhncG1ZTU9xQWNfTEFNc1doOGVublNyY0RuczY4Q2NraHNxZjRJN0tmSTBUM3RjQUN5bDQ5SVJSMXdGS28?oc=5"
-    },
-    {
-      "date": "2026-12-29",
-      "source": "Daily Coffee News by Roast Magazine",
-      "category": "行业",
-      "title": "2026 in Review: New Rules, Old Problems in Green Coffee",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOE1kLTRDZlNBeC1sSGNJMEVpNDFOWEFXSUp6emhvY044X0hUQncwWlhFVGJFQmFfaDBLOWF0NTlNVXJ1Z2Y4UHdiMW5rTXRqSWFhalNjZUtScDRrUG5ZU3RFdGhGYWhhTU5UZ1NjUmc1cWxySEo3amtvSjBMaUdaa1FXa1RwRF9YQnZfMW41RDViUFFMbmxBTw?oc=5"
     },
     {
       "date": "2026-12-29",
@@ -574,6 +582,14 @@
     },
     {
       "date": "2026-12-28",
+      "source": "Nasdaq",
+      "category": "市场",
+      "title": "Dry Brazil Weather Supports Coffee Prices",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hNmpnaFhFUkhXNEN3dlVuM2Q1MVFuZFQ4OGYwRHBybDdwMjZyaHNTWnpKTnd0dGxfUFJMd2dkMkFEdkhYLWpjOVkxSlRYUDJGR3RRUWI0c1dCZEdMQ1BHQXYzdGl3ZjFOTWkzbE4yWjhnYlMzVGRjUFhJX0NtZw?oc=5"
+    },
+    {
+      "date": "2026-12-28",
       "source": "The Takeout",
       "category": "行业",
       "title": "15 Walmart Great Value Coffee Pods, Ranked Worst To Best",
@@ -589,6 +605,14 @@
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2FOMU9mcDR0UFpYOGNXemFrVHg4Y2ZzR21RYmRZSVczMGcwQXJvZFhzQ05CdHBYNDdiX0RpNWNfR21jVGZuUzI1TE9xWE5md3YtVGc5TUUzN1o4Z0M0STJhTVRTWks3N3N0bTMtQkVVT1htbDhtdTZjY1FKMThyVERBSnNPOFptaGdQN3lZZ1d4SUs2dnlKb19uTk1MLXRHdDEzQ01XWXVDSW5QR1ZhQ2xYY1IzSHFhT1NuV1hodFoyWXFjamxxT3hReG9QYUgz?oc=5"
     },
     {
+      "date": "2026-12-27",
+      "source": "WIRED",
+      "category": "行业",
+      "title": "Climate Change Is Coming for Your Cup of Coffee",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU0F4bkEtYTB5V2taVnNTcTkyVGl3QmlnTE5Ybk1RU1RhaFVNTEpVN28yN2kyWnE1X21QVGM4ck5CdzlDeXFVLXRyYVdjWVhqT0VvdnB3MzVvX0ZMWF9DVThHUXRaYXZtVWFzOE15eDNCT19qc3ZRbnd1U3VoMjZRNV9R?oc=5"
+    },
+    {
       "date": "2026-12-25",
       "source": "Medical News Today",
       "category": "行业",
@@ -597,36 +621,12 @@
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVmtSMlFsa2lHcHItcWNJbV9jb2dJV1V4Uld5NXFONXIwcC16bkl3blRYRWJBNVZ4Y3pEXzNzT1pCZ1ZWZFJILWdiVkRtUzhtelg5Szl6NkZwSWppNTVQdWhidHdkT0RMZ1VDV3RRX0pyNGJJZjJyWExZVGs0NGpYcUM4cjlmX3k2Z0Y1SFR4Qjh0MVIyVWVPQ1pkdWFncnh1Y3pMWkxNM3BuZw?oc=5"
     },
     {
-      "date": "2026-12-24",
-      "source": "Daily Coffee News by Roast Magazine",
-      "category": "行业",
-      "title": "Weekly Coffee News: Coffee Reforestation in Brazil + Nespresso Capsule Weight Backlash",
+      "date": "2026-12-25",
+      "source": "NDTV",
+      "category": "研究",
+      "title": "Does Coffee Really Make You Poop? Here's What Research Says About Its Effects",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd1U3ZzZiRUV6eVhNMXZpMWVKdV9YQ1JyeVNIangwbkx4VGJ5TTNkY1NMb0F6Tk1yUjA1Wk5yR05mT3A4dXRSWmpKSkQtaWgzVk1GdHM5WDN0dS1vTTdUNDYteS05M25nTHNhVG5KM19OdFdkc05EQ2dEQzJ4TzZacmVDLTg5aDNJamxpLU5VUTZnN0N3WUZYblZRZVY0RTRYWFl0T21RWnBqQzRGWk8yQTVxdVI5dEp3WHUzVVR4dWE?oc=5"
-    },
-    {
-      "date": "2026-12-24",
-      "source": "ColombiaOne.com",
-      "category": "行业",
-      "title": "Is Colombian Coffee Ready for the EU’s New Deforestation Rules?",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa0lHMkJubFVzdVp3TWp2NjA1V2sxcVVjYnRSalVDX0dqZGV3ZGJLYTNoYWhNNm1JcG1PZDBNWl80MEtrNzdCVW5VcTlLQmJUSGtMTFAyNHdNM0Y1dS1BQzQyYVFuTjJyVVFqQVBJbTdTN2VjektVUGdSNElEcDdSM3luMA?oc=5"
-    },
-    {
-      "date": "2026-12-24",
-      "source": "Startup Fortune",
-      "category": "市场",
-      "title": "Coffee Prices Jump 5% as a Dry Brazil Forecast Overshadows a Record Crop",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ0NEUDhUOGREc1RBTnRMT0d5QTVsRkdyOTBXS25LUWJGUmxzei1CRzFTc0dWS0ZmbldjRFpYZXJoTUJCaUxEQ24wbElBYUhTODBFY0VxRkNNQ3hUejF5RGlxZzB6N21kRTA1a0dNblpFUTVvMFpsZnFRYi01SXBLb0NzRXVIX2lpWFN2dTkwSGlTaWJVaVZqcG5MVGhmWW5G?oc=5"
-    },
-    {
-      "date": "2026-12-24",
-      "source": "TradingView",
-      "category": "市场",
-      "title": "Vietnam domestic coffee prices make gains, tracking global market",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc080VnVaY1FZUnQxY1hzZHljNjFKRlBYakRvYTdrZlZXZmt2XzUwTDAyaEY1bXhmaTJOVk9aR0VSNUFyOWFoWjRGemxEVmVWakRFTFpJcGlkZFFqYjZ4Z0NCNkFCNWdlc0lUQjhQZ1ZQcGFQaGhGMGlJb2I4WUJjaE1uZDJnTmJUX1JFNWlRZi1YNkkzRWJaS2JLS0xDaGJ3ZjdhSk96dWdzNkZhcmw1bGJtS1JFWXVmNFdtWTlhTjVOMUc5SF9YNXlOQ3ZmNVU?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUVRXQzlwc1VBRzFGWUphSFZiSmFnQkNBUzJJcGljRlo2aUE3R3d0eGZUQUhPS3BzeDRmd0dBOVBJenVDNkRLUnZoQUhtUjJlZy15LVFBTXlPTlRJRDBQWFg2cVNyTmZRbDJIVjk0WndHNExqOGJsV3FBbWhQdlN4NGpFazN6Tzllc0pXNXlBejZ2bGtYWU5oN3B0OURwajY2QkZvZ0d2TFA1cENkSWprdTU2SEtRLTg5Nl9QaVVLN2ZyckE?oc=5"
     },
     {
       "date": "2026-12-22",
@@ -637,12 +637,12 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUE9vVGpDV1ZMbDR4TmhfdHpQa2twU1JMa2FCZlhSU1VhNEpuQWJSRnlHNkZDVGd6NGVkbmhjeFREYUxJcVB3WUNBUWxRaHRGTzFJMnpzY1k5Vm5DM0pzb1ZSXzJYdklZSmluV1MzaHNZVlBsd1NxR1lNSlQwMl83a0JBTVBXdDBkSGlTVFBhMl85aEJDclljcXo3cVVhLUVHX1cwSFNR?oc=5"
     },
     {
-      "date": "2026-12-21",
-      "source": "Northern News Now",
-      "category": "研究",
-      "title": "Pinball tournament raises money for Alzheimer’s research",
+      "date": "2026-12-22",
+      "source": "Verywell Health",
+      "category": "行业",
+      "title": "Why You Should Drink a Glass of Water Before Your Morning Coffee",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMlVfejNpUkdGQ1ZtNUpFYUxRWjJOelliSEV0VEF6cmJtY0NvcGF0TG5nVmpPSzFIdGZTbjJwNWwxNGFEUjhJWkFqWExLQldLaktibENQQTExMkdPQjZZQlJpTHNCLXJHZDZLX0s0bFdZTG5HUDF0eXJDX21VSDVXWXpKaHRpVTdSN2luN2hsOGRGOTNlRnpUSWtLTdIBrwFBVV95cUxPY1VScGxncGFfXzlCX193REc4UXRzWEktMDVVbEY4b2xpSXRVazFRc2dkakp3UnlsV2xEMkFmd1FyLV9taEItQjlaU3Q2cDBEd3VfUnNLNGlMaG5BNGtuY1RZTmdvMlozNDVqYTBNNXdJMnVuYkw5TDUtdUZ1NFR3U0NZSUlCTTFvWEdRclo5TXB0S0ZHMWxuZmRBUUNUWU8tVU9XRm95YVBOQXZtSHlZ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON3V0MVkyTmVyemY5VTFSYVFnTmRfQXRyeDNOUUYwV2RkV2FCR1RsUUpKbXhqXzdwRVR2OGxZWlVoU29ONEJiWjJ2bTRlRndSSURvdHJhRkZES1NGYU1PYU5wVzhvQ1RsQ2gxLWppc3IyZVR6NVBheEZDU0JMZUV3TFY3WllsZw?oc=5"
     },
     {
       "date": "2026-12-19",
@@ -651,22 +651,6 @@
       "title": "What Happens to Your Cholesterol When You Drink Coffee Every Day",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yUDRDZVNCSFZFUVNCZi1yVG1uSlpkTnUzelZ0N0FWbks0aUhBdU9wbGdVRnJZemNJY3o3ZF9mWkJ4Qm1ZY19yaEl5d2hpR3NEanZFWU0xNHg1VDhiQmVYc2wtdVpUZ2RTR1ljZW9XSFZIeDBE?oc=5"
-    },
-    {
-      "date": "2026-12-17",
-      "source": "News-Medical",
-      "category": "行业",
-      "title": "Older adults who drink more coffee or tea show signs of slower biological aging",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaFc3M056MXdoWFVQRjlVek53UWRGZkFaaWRyZnBuekxNZlI3SWZkNVUtczBPbEJ4YkJ2SVA5VkZxLW9OSWNnank4U3BnUHhlOV9YdnNsbFppaDJTUWVPejFfWGhBNFplRFduVTdsNU5fOTdsMm1wUkRvWDJNSG5YSk11UGwyaHRPcnNFYkxNckJlQWx1NzlMSkNNUnI1dXpHSjhMczBVQnNEaGE4ZmRyX2dCeXBvUHROMXR1MWM4V0xKNUxaZWc?oc=5"
-    },
-    {
-      "date": "2026-12-17",
-      "source": "Health.com",
-      "category": "行业",
-      "title": "4 Ways Drinking Coffee May Affect Your Skin",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82SEFqSGM5emZHNVExRWNSTzRuYVFVTU9aNFBmRkQ2aERKek9EN3JucVpXMmllakV1eGRSUHo3ZVZCdzY5V0lyVFIxbDNqQ3RLdUdVYWNnVXhiS005TUZUOWh5MGhtZXJ2a3JN?oc=5"
     }
   ],
   "sources": [
@@ -677,7 +661,7 @@
   ],
   "disclaimer": "仅为公开信息汇总，不构成投资建议。数据快照 2026-12-15 08:00（北京时间）。",
   "last_run": {
-    "at": "2026-12-31T09:58:06+08:00",
+    "at": "2027-01-01T08:39:49+08:00",
     "futures": true,
     "news": true,
     "papers": true,
