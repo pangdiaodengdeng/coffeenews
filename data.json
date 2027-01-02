@@ -1,17 +1,17 @@
 {
-  "generated_at": "2027-01-01T08:39:49+08:00",
-  "snapshot_date": "2027-01-01",
-  "edition": "第 18 期",
-  "next_update": "2027-01-02T08:00:00+08:00",
-  "lead": "2027-01-01 自动更新：阿拉比卡 281.45 美分/磅（+3.21%）· 罗布斯塔 2,617 美元/吨（+0.38%）；搜索热度第一 瑰夏；12 篇论文 · 22 条新闻。",
+  "generated_at": "2027-01-02T11:33:17+08:00",
+  "snapshot_date": "2027-01-02",
+  "edition": "第 19 期",
+  "next_update": "2027-01-03T08:00:00+08:00",
+  "lead": "2027-01-02 自动更新：阿拉比卡 273.55 美分/磅（+0.31%）· 罗布斯塔 2,617 美元/吨（+0.38%）；搜索热度第一 瑰夏；12 篇论文 · 21 条新闻。",
   "overview": [
     {
       "label": "阿拉比卡 · ICE Coffee C 主力",
-      "value": "281.45",
+      "value": "273.55",
       "unit": "美分/磅",
-      "delta": "+3.21%",
+      "delta": "+0.31%",
       "dir": "up",
-      "note": "01-01 · 前收 272.7"
+      "note": "01-02 · 前收 272.7"
     },
     {
       "label": "罗布斯塔 · ICE 主力",
@@ -19,27 +19,27 @@
       "unit": "美元/吨",
       "delta": "+0.38%",
       "dir": "up",
-      "note": "01-01 · 前收 —"
+      "note": "01-02 · 前收 —"
     },
     {
       "label": "搜索热度第一",
       "value": "瑰夏",
       "unit": "Geisha · 指数 0",
-      "delta": "-100%",
-      "dir": "down",
+      "delta": "+67%",
+      "dir": "up",
       "note": "周环比"
     },
     {
       "label": "本期收录",
       "value": "6 个",
-      "unit": "品种动态 · 12 篇论文 · 22 条新闻",
+      "unit": "品种动态 · 12 篇论文 · 21 条新闻",
       "delta": "",
       "dir": "flat",
       "note": "每天 08:00 更新"
     }
   ],
   "search_heat": {
-    "as_of": "2027-01-01",
+    "as_of": "2027-01-02",
     "method": "综合指数 0–100：以 Google Trends 关键词相对热度为主、维基百科近 7 日浏览量为校准，最高者记为 100。首次快照为编辑整理，自动更新脚本将按同一口径重算。",
     "items": [
       {
@@ -47,33 +47,35 @@
         "name": "瑰夏",
         "en": "Geisha",
         "score": 0,
-        "wow": -100,
+        "wow": 67,
         "category": "品种",
         "note": "巴拿马 / 埃塞俄比亚；竞拍与精品咖啡的常青话题",
         "trend": [
-          0,
           3,
           1,
           0,
           1,
-          2
+          2,
+          3,
+          5
         ]
       },
       {
         "rank": 2,
         "name": "耶加雪菲",
         "en": "Yirgacheffe",
-        "score": 6,
-        "wow": 341,
+        "score": 7,
+        "wow": 256,
         "category": "产区",
         "note": "埃塞俄比亚标志性产区，柑橘花香调",
         "trend": [
-          37,
           43,
           100,
           163,
           114,
-          147
+          147,
+          129,
+          153
         ]
       },
       {
@@ -116,17 +118,17 @@
         "rank": 5,
         "name": "蓝山",
         "en": "Blue Mountain",
-        "score": 5,
+        "score": 4,
         "wow": 7,
         "category": "产区",
         "note": "牙买加经典名品，礼品需求稳定",
         "trend": [
-          113,
           76,
           67,
           76,
           79,
-          77
+          77,
+          76
         ]
       },
       {
@@ -152,16 +154,17 @@
         "name": "科纳",
         "en": "Kona",
         "score": 4,
-        "wow": -1,
+        "wow": 4,
         "category": "产区",
         "note": "夏威夷单一产区，旅游与礼品场景",
         "trend": [
-          86,
           75,
           77,
           69,
           62,
-          81
+          81,
+          75,
+          78
         ]
       },
       {
@@ -169,16 +172,17 @@
         "name": "猫屎咖啡",
         "en": "Kopi Luwak",
         "score": 100,
-        "wow": 31,
+        "wow": -11,
         "category": "商品",
         "note": "猎奇搜索仍多，热度持续回落",
         "trend": [
-          2301,
           1847,
           1635,
           1732,
           1460,
-          1636
+          1636,
+          1584,
+          1635
         ]
       },
       {
@@ -204,16 +208,17 @@
         "name": "铁皮卡",
         "en": "Typica",
         "score": 0,
-        "wow": 12,
+        "wow": 200,
         "category": "品种",
         "note": "古老原生种，科普与育种话题",
         "trend": [
-          6,
           5,
           8,
           9,
           3,
-          9
+          9,
+          5,
+          15
         ]
       }
     ],
@@ -305,17 +310,17 @@
     }
   ],
   "futures": {
-    "as_of": "2027-01-01",
+    "as_of": "2027-01-02",
     "headline": "阿拉比卡徘徊五个月低位，罗布斯塔小幅走高",
     "quotes": [
       {
         "id": "arabica",
         "name": "阿拉比卡 · ICE 咖啡 C 主力",
         "short": "Arabica C",
-        "price": 281.45,
+        "price": 273.55,
         "unit": "美分/磅",
-        "change": "+3.21%",
-        "change_abs": "+8.75",
+        "change": "+0.31%",
+        "change_abs": "+0.85",
         "dir": "up",
         "month": "-1.0%",
         "year": "-22.7%",
@@ -477,12 +482,28 @@
   ],
   "news": [
     {
+      "date": "2027-01-01",
+      "source": "Science Daily",
+      "category": "行业",
+      "title": "Why the world’s best coffee could taste worse in the future",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SVnZ1N0xLNlBMcnZkTmxaRFcxN3VoN2x0cVBlTEtnZkFMbURUc3BUZnNTTGVra0VKSkpybkt6aVBVN2ljazlhWWJnaWRrX2F3YUpJaGdnYTM4NklQXzA5aVZMVlNqZnFYUW4zZ21NUQ?oc=5"
+    },
+    {
       "date": "2026-12-31",
       "source": "Tea & Coffee Trade Journal",
       "category": "行业",
       "title": "Qima Café is changing the rules of coffee with AUMA",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUnNURXdLTzdUV3dNM28zUG5sekZuRFI4Ml9aYUVISEFUQzhrTUwxdDY0RXJnQnB2b2ZaWFJtcE1MV3g3c0tPekFDSktQRDRmeUQxUDFrSlprM3Y1b3h1Snl6UDdzMmZVQ3hVQkh5bXV4Rzl4UF93V2FTQklYa2plX0QyUnVxTDBtTkxKaXJ1al84ejBsOGY4?oc=5"
+    },
+    {
+      "date": "2026-12-30",
+      "source": "Drovers Magazine",
+      "category": "行业",
+      "title": "From Coffee-Shop Talk to Bottom-Line Action: What Ranchers Care About Most",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTmRfcGM3YlBhR1J0UHBYXzBETjhGMmcwejdieHhNTE9sdGljZ2RGOG9fMDFnUDhOWTBVZVJJMnpGODQwajFINEJVQXN2OHFRUmc0RGt0MjNWSW1HX2QyUWE1VUVUVG9CTExtbk9GM1c3M3VFRFdOLWQySVlMQ1M2b3ExbGlwYmFFMGxrQ1FwZzB2YktONGNlRm1uTTJ6VmM1d3c3UEdB?oc=5"
     },
     {
       "date": "2026-12-30",
@@ -494,19 +515,11 @@
     },
     {
       "date": "2026-12-30",
-      "source": "Comunicaffe International",
+      "source": "Reuters",
       "category": "行业",
-      "title": "EU deforestation rules come into force as coffee producers face major traceability test",
+      "title": "What is Europe's anti-deforestation law and how will it affect coffee and cocoa?",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMU1Dd1RiUGVUbk9aenNfTV9oZHp5cjJsQXEwRmJuZ3YzNW1WeEdVZFFicnRCUUF4NkdtdE9XZWhISjRNdFc1eG1iNV9yY2lnT2ZKbldtSmc5VTFQOVN6YWJkM0huN3UzRzRmcm1oREZJUHBWbFNiV1dCYUNzS216MmplTUl2YUJSMk04OVVSdmhCV0ZiVWR3NUVGcnd4NWh4Z1dzeHpHRXRaeW5fZTc0?oc=5"
-    },
-    {
-      "date": "2026-12-30",
-      "source": "Theinvestor",
-      "category": "行业",
-      "title": "Vietnam's dairy giant Vinamilk eyes return to coffee business after 16-year hiatus",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSDZGb1lqZjV2YXVtcTYzXzY4V19rWXNpemdDUlBETS1MSWVqWHRqM244d0hiLXZfUGRMbWhnb1Ewd2pRZlFUYjkyc2FLZU1kemJfSzh1ODdhSGRLZ2VLTDFwdmxFcWFReU1mYUtWQnVILWJWdHRTRjNfU3FuM3pKTXE4ZEY5QWY1Q3BUMFFJbG9GSGRHZ2xqbmNXd21CLXU0V3lLMGZ1SzFYV3p6cEYtQ0swN1pYUE0?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYkJ0ZGFnLTZXa0QyenJDNTB2RERkZlV3WFdrSURBTFl3T05JNFE0c0lwUGlJMjB4WkRCa1REMUVHLTA2WWV1ZkE2TEZXNjFrTHVfbDVYVXJnU2phaDE0WXJ1aFJNcGluWE9iQXRKWWpIVVlsS09XU2tHWmRIaldVVVN6UXpsSE9LcTVZM2xfa0hROUZUbk9vR0Y2S0w2OWF6M3JZTWgtTEtXT0Z2eDhod3JoaGY2bDIyZWhEQW95bHo?oc=5"
     },
     {
       "date": "2026-12-30",
@@ -542,19 +555,11 @@
     },
     {
       "date": "2026-12-29",
-      "source": "Barchart.com",
+      "source": "www.stonex.com",
       "category": "市场",
-      "title": "Coffee Prices Fall as the Brazilian Real Weakens",
+      "title": "CEPEA: Coffee Prices on Brazilian Market Trigger Spot Trading",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObDE5d3gxeDh0ZEx5a19rV1VOR01XN3NjZnV2Nk1Cb0VmR1UwOEhrNDNtNGtDd1FRdXFQSFc4UjdacFQwSGo1bzZkLVBoQ2NlNEVTeXJTOFVObEtoVnRjVXdPTnJaZWZFRkhOalhZUlc3VXpUd3lpVnNvN3RlZ0ZhcDZzT3RiUVBvM1BBVEYxX1FPeVBIbFJJ?oc=5"
-    },
-    {
-      "date": "2026-12-29",
-      "source": "DNE Africa",
-      "category": "市场",
-      "title": "Coffee prices: Tunisia cuts trade rates up to 24%",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SNWJ3ZHlIcnl4VVFuQ3hXeXVpTWhWa3lfSjVid2lCZGRrWmhncG1ZTU9xQWNfTEFNc1doOGVublNyY0RuczY4Q2NraHNxZjRJN0tmSTBUM3RjQUN5bDQ5SVJSMXdGS28?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaEswcHFtcGgwbFY0bHdKTVprM2lCYlRlMHZnWV9zYVlZdTR1VWpocXBYcnMzQmZPb1ROWF9ia2MwNzVMMkZ5QlBUWVBncFFxeW5BR3hxVTN2dkIxalNLZDRHQ1c2VmVNNGpqTjd2QXJFcV9mVVZwdW9WYmFBZy1HVGJNRUFVN3Z6TjB3ZGJvWWdaZHRqenBNVVloaFBCMTBX?oc=5"
     },
     {
       "date": "2026-12-29",
@@ -597,20 +602,20 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeHNfMEpDdXpiM2lNTjZZQ1h6eHZTLWRFQ01NaEpTQlJULVRfS2tVV283amRpcElSLTZyRHRmSzdzT0ZHYVVtcXZQZFFmYzFFYnNmTEpkV2dJM3lNN0VFQjI5dU1mOV83Y2pRNE9zTW5lbUc1NGpLRjZJaV9oUWZQMGJSQ2lOT3NVWjZKLU43aWZtQQ?oc=5"
     },
     {
-      "date": "2026-12-28",
-      "source": "Comunicaffe International",
-      "category": "市场",
-      "title": "Coffee futures consolidate in final pre-Christmas session as El Niño looms over markets",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2FOMU9mcDR0UFpYOGNXemFrVHg4Y2ZzR21RYmRZSVczMGcwQXJvZFhzQ05CdHBYNDdiX0RpNWNfR21jVGZuUzI1TE9xWE5md3YtVGc5TUUzN1o4Z0M0STJhTVRTWks3N3N0bTMtQkVVT1htbDhtdTZjY1FKMThyVERBSnNPOFptaGdQN3lZZ1d4SUs2dnlKb19uTk1MLXRHdDEzQ01XWXVDSW5QR1ZhQ2xYY1IzSHFhT1NuV1hodFoyWXFjamxxT3hReG9QYUgz?oc=5"
-    },
-    {
       "date": "2026-12-27",
       "source": "WIRED",
       "category": "行业",
       "title": "Climate Change Is Coming for Your Cup of Coffee",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU0F4bkEtYTB5V2taVnNTcTkyVGl3QmlnTE5Ybk1RU1RhaFVNTEpVN28yN2kyWnE1X21QVGM4ck5CdzlDeXFVLXRyYVdjWVhqT0VvdnB3MzVvX0ZMWF9DVThHUXRaYXZtVWFzOE15eDNCT19qc3ZRbnd1U3VoMjZRNV9R?oc=5"
+    },
+    {
+      "date": "2026-12-27",
+      "source": "Comunicaffe International",
+      "category": "市场",
+      "title": "Coffee futures consolidate in final pre-Christmas session as El Niño looms over markets",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2FOMU9mcDR0UFpYOGNXemFrVHg4Y2ZzR21RYmRZSVczMGcwQXJvZFhzQ05CdHBYNDdiX0RpNWNfR21jVGZuUzI1TE9xWE5md3YtVGc5TUUzN1o4Z0M0STJhTVRTWks3N3N0bTMtQkVVT1htbDhtdTZjY1FKMThyVERBSnNPOFptaGdQN3lZZ1d4SUs2dnlKb19uTk1MLXRHdDEzQ01XWXVDSW5QR1ZhQ2xYY1IzSHFhT1NuV1hodFoyWXFjamxxT3hReG9QYUgz?oc=5"
     },
     {
       "date": "2026-12-25",
@@ -637,14 +642,6 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUE9vVGpDV1ZMbDR4TmhfdHpQa2twU1JMa2FCZlhSU1VhNEpuQWJSRnlHNkZDVGd6NGVkbmhjeFREYUxJcVB3WUNBUWxRaHRGTzFJMnpzY1k5Vm5DM0pzb1ZSXzJYdklZSmluV1MzaHNZVlBsd1NxR1lNSlQwMl83a0JBTVBXdDBkSGlTVFBhMl85aEJDclljcXo3cVVhLUVHX1cwSFNR?oc=5"
     },
     {
-      "date": "2026-12-22",
-      "source": "Verywell Health",
-      "category": "行业",
-      "title": "Why You Should Drink a Glass of Water Before Your Morning Coffee",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON3V0MVkyTmVyemY5VTFSYVFnTmRfQXRyeDNOUUYwV2RkV2FCR1RsUUpKbXhqXzdwRVR2OGxZWlVoU29ONEJiWjJ2bTRlRndSSURvdHJhRkZES1NGYU1PYU5wVzhvQ1RsQ2gxLWppc3IyZVR6NVBheEZDU0JMZUV3TFY3WllsZw?oc=5"
-    },
-    {
       "date": "2026-12-19",
       "source": "EatingWell",
       "category": "行业",
@@ -661,7 +658,7 @@
   ],
   "disclaimer": "仅为公开信息汇总，不构成投资建议。数据快照 2026-12-15 08:00（北京时间）。",
   "last_run": {
-    "at": "2027-01-01T08:39:49+08:00",
+    "at": "2027-01-02T11:33:17+08:00",
     "futures": true,
     "news": true,
     "papers": true,
